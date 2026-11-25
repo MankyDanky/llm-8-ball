@@ -1,0 +1,7 @@
+[project]
+name = "eight-ball-trajectory"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "trajectory-sdk==0.11.3",
+]

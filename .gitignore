@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.trajectory-state.json
+.trajectory-physics-state.json
+.trajectory-physics-v2-state.json

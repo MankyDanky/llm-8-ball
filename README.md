@@ -15,12 +15,8 @@ In another:
 
 ```sh
 cd web/frontend
-pnpm install
-pnpm dev
+npm ci
+npm run dev
 ```
 
 Open `http://localhost:3000`. Set `TRAJECTORY_API_KEY` in the backend's environment to enable bot turns. See [web/backend/.env.example](web/backend/.env.example) for other settings.
-
-## Deploy
-
-Import the repository root into Vercel and select **Services** as its framework preset. [vercel.json](vercel.json) routes the Next.js frontend and Python API. Add `TRAJECTORY_API_KEY` and a random `POOL_SESSION_SECRET` of at least 32 characters as secret environment variables. Set `ENABLE_EXPERIMENTAL_COREPACK=1` for the pinned pnpm version. Anyone with the link can play; each bot turn uses paid Trajectory inference. The Python backend needs Vercel's Large Functions beta, which new projects are enrolled in automatically. Hosting can fit within Hobby limits; Trajectory inference still consumes credits.

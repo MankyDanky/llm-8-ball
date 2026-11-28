@@ -1,0 +1,29 @@
+[project]
+name = "pool-web-backend"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "numpy<=2.3.5",
+    "panda3d==1.11.0.dev3702; sys_platform == 'linux'",
+    "panda3d==1.10.16; sys_platform == 'darwin'",
+    "pooltool-billiards==0.6.0",
+    "trajectory-sdk==0.11.3",
+]
+
+[dependency-groups]
+dev = ["httpx>=0.27,<1", "pytest>=8,<9", "uvicorn>=0.30,<1"]
+
+[tool.uv]
+environments = [
+    "sys_platform == 'linux' and platform_machine == 'x86_64'",
+    "sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
+
+[[tool.uv.index]]
+name = "panda3d"
+url = "https://archive.panda3d.org/simple"
+explicit = true
+
+[tool.uv.sources]
+panda3d = { index = "panda3d" }

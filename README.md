@@ -1,83 +1,26 @@
-# 8-ball training on Trajectory
+# 8 Ball Against an LLM
 
-**Play now:** run `uv run python -m play.model_control start` in this workspace, then open [the local game](http://127.0.0.1:8769). It serves the v19 step-5 Qwen checkpoint you played through a verified Trajectory test deployment. [PLAY.md](PLAY.md) has the start, status, and stop commands. The [sealed 200-game audit](https://platform.trajectory.ai/sf-hackathon/evaluate/runs/evr_f1fc0e3d62084e6e91dea2ad52e74f84/trajectories) found 80/100 wins against older step 49 and 59/100 against search8. Its frozen promotion gate failed; the deployment is a playable exploratory checkpoint. Older experiments below are retained as dated history.
+Play eight ball against a Qwen model trained on Trajectory. The [Next.js game](web/frontend/) stores each player's game in the browser. The [Python API](web/backend/) runs the same Pooltool physics used in training and calls the deployed model for bot turns. Training code and results are in [trajectory/](trajectory/).
 
-This project trains a Qwen opponent for the [playable pool game](play/index.html). The current shot contract is in [physics_v3](physics_v3/): the model chooses its aim angle, power, side and top spin, cue elevation, cue-ball placement when it has ball in hand, and either a called ball and pocket or a safety. The player interface exposes those same controls. [physics_v4](physics_v4/) uses the same prompt, action parser, rules, reward, and Pooltool simulation, with a larger set of reachable training positions. Its 300 held-out positions are identical to v3's. The [v5 prompt experiments](physics_v5/) performed worse in full games and are not used by the playable bot. [Physics v6](physics_v6/) is an offline, stratified candidate with varied racks and a position-aware reward; it has not been uploaded or trained. When launched, Trajectory training and evaluation jobs run in the cloud and continue while this computer is closed.
+## Run locally
 
-Pooltool models ball motion, cushions, and six pockets. The rules include group assignment, legal first contact, scratches, called pockets, ball in hand, and 8-ball wins and losses. The simulator and house rules are not calibrated to GamePigeon's proprietary game, and Pooltool 0.6.0 does not simulate airborne jump shots. The shot controls still map directly between training and this playable game.
-
-## Current result
-
-The older step-49 Qwen won **76/100** varied-break full games against [Claude Sonnet 5.5](https://platform.trajectory.ai/sf-hackathon/evaluate/runs/evr_0bcc3a1b53dd4f01b1f6688e069d19d6/trajectories) and **76/100** against [GPT-6.1 Sol](https://platform.trajectory.ai/sf-hackathon/evaluate/runs/evr_03230d00180740d78e910745de26f821/trajectories), with both starting seats and no rollout failures. The later 100-step self-play continuation did not show a reliable gain: its selected step-75 checkpoint won 401/800 fresh post-break games versus 400/800 for step 49, with a paired 95% difference interval of −3.125 to +3.375 percentage points. Step 49 remains available in the older port-8767 game. The [strict replication report](replication_gate_v12_report.json) and [run record](RUNS.md) contain the complete audits.
-
-The newer [10-step v4 post-break pilot](https://platform.trajectory.ai/sf-hackathon/models/trn_b07b1d247325418f84588877df4d80e2) and [20-step continuation](https://platform.trajectory.ai/sf-hackathon/models/trn_9ed4c854167c4ebfa5bcb15b7c52bcfd) both completed with optimizer-updated checkpoints. With both players using `prompt-v14` and a 1,024 output-token cap per shot, the pilot's step-10 checkpoint won **116–84** against the frozen step-49 checkpoint in a [200-game full-game evaluation](https://platform.trajectory.ai/sf-hackathon/evaluate/runs/evr_6a41743ee0dc44d8aa681387f70225f5/trajectories), with 200/200 native games, zero failed rollouts, and a paired-rack 95% score interval of **0.51–0.65**. Its [strict physical replay report](hybrid_checkpoint_gate_v14_confirm_report.json) passed the predeclared v14 checkpoint gate under those settings, including both seat and opening-cohort floors, invalid-shot and foul-rate checks, and no draws. The older port-8767 game still uses step 49 with `league-v4` and a 4,096 output-token cap per shot. An exact-live-protocol comparison is still needed before replacing it; the pilot candidate has not been deployed to the game or compared with Claude and GPT under its v14 prompt. The continuation used all 20 steps and 531 completed native training trajectories, but its eight held-out shot states declined from 0.6160 at step 0 to 0.6136 at step 10 and 0.5090 at step 20. Its step-10 checkpoint is pinned for a separate full-game test and has **not** shown better full-game play. The user reported **542.04 credits remaining** in the `sf-hackathon` wallet at 00:56:55 UTC on 2026-11-27; that quote is stale for new paid submissions. [The current budget](CREDIT_BUDGET_2026_11_27.md) protects a 150-credit margin and separate evaluation reserves.
-
-The pilot confirmation report SHA-256 is `a54f0c984f6987b95855b4351dfffa38e01048e31ce447dcebb4fc1f36c3c098`. Its posted evaluation charge was **1.2051223135 credits at 02:50:22 UTC**, subject to later settlement. The earlier 48-task v3 continuation spec and one-decision experiments below are historical. Its fixed-continuation reward was later found to overreward some first-shot fouls and was replaced by the guarded v4 reward. The [200-game v12 prompt comparison](https://platform.trajectory.ai/sf-hackathon/evaluate/runs/evr_8948727661ab45cd868b897781b84adb/trajectories) found 49/100 wins for v12 versus 50/100 for the current v4 prompt, so v4 remains active.
-
-The [v17 live-protocol gate](hybrid_live_protocol_gate_v17_run.py) is staged offline with 16 development games and 200 sealed confirmation games; **no paid v17 resource has been submitted**. It compares the pilot candidate using `prompt-v14` with the frozen step-49 bot using the then-playable `league-v4` observation. Both receive the full v3 shot controls with temperature zero, thinking off, and a 4,096-token cap per shot. The playable port-8767 server was restarted at **2026-11-26 19:11:44 PST** as PID **85646**, serving step 49 with `--shot-spec v3 --bot-prompt league-v4`; its `play/server.py` SHA-256 (`040d103f0741c847023cf245cbef749eac5b0838911f4620883c17aa7550ee45`) matches both staged v17 runtimes. The gate limits a game to **80 shots** and can score a draw at that limit; the browser game has no shot cap. No v17 skill result exists yet.
-
-The [one-decision training harness](decision_v11/) sends one full-control shot to the trainable Qwen, then uses the frozen playable bot to finish both sides of the game. All 30 cloud diagnostics and the [four-task smoke evaluation](https://platform.trajectory.ai/sf-hackathon/evaluate/runs/evr_50628ba6c5d04d0fb0d2c18b230d8974/trajectories) completed cleanly. The [75-task step-49 baseline](https://platform.trajectory.ai/sf-hackathon/evaluate/runs/evr_075e4fdc1345479f8e15fc435c33d004/trajectories) passed with mean reward 0.4251. The [pilot](https://platform.trajectory.ai/sf-hackathon/models/trn_fbef1751165a44ce9f1b6a61fcdc2031) was stopped after 11/20 steps when its step-ten validation fell to 0.4213. No checkpoint from this older one-decision experiment was promoted. Check with `uv run python decision_v11_run.py status`.
-
-The follow-up [matched shot calibration](RUNS.md#new-pilot-game-gates-staged-2026-11-26) found only 4/15 states with materially different native rewards at safe sampling temperatures; temperature 2.0 truncated 46/120 responses. An [offline denser-reward replay](decision_v12/README.md) did not add material training signal. A [two-probe preflight](decision_probe_managed_r2_report.json) gave the model two non-mutating physics previews before one unrestricted final shot, but only 7/15 scenarios had materially varying valid final rewards. The completed [120-case cloud replication](https://platform.trajectory.ai/sf-hackathon/evaluate/runs/evr_7df0ecd8c7cb442cafe7b19df5149271/trajectories) passed its preliminary signal gate: all 120 native cases and final shots were valid, final reward averaged 0.4845 versus 0.3313 for the first preview, and 10/15 scenarios had material valid-action reward variation. The [strict report](decision_probe_managed_r8_report.json) audits the exact dialogue, physics, and rewards. This is a source-model evaluation, not a trained checkpoint gain or a full-game promotion. The latest posted Trajectory run charges were $481.05 against the user's stated $1,000 start; additional charges may post later.
-
-Any future checkpoint selected on development positions must pass [400 fresh post-break racks](decision_game_gate_v13/README.md) and [100 fresh varied-break racks](decision_game_break_gate_v13/README.md), each in both seats. Those evaluation gates are prepared and tested locally; no candidate or cloud evaluation has been submitted yet.
-
-A separate [200-game search-opponent evaluation](https://platform.trajectory.ai/sf-hackathon/evaluate/runs/evr_c21aea372ec244e2bbc222905cd92374/trajectories) completed on 50 fresh post-break and 50 fresh varied-break racks in both seats. The fixed 24-simulation physics search won **136/200** against the playable step-49 Qwen, with 200 native `ENV_DONE` games and zero failed rollouts. Its [strict report](search_teacher_gate_v1_report.json) establishes search as a stronger policy in this simulator; it does not establish that any Qwen training method has learned that policy.
-
-## Play
-
-Install the pinned Python dependencies with `uv sync`, then start the game against the user-played v19 step-5 checkpoint:
+In one terminal:
 
 ```sh
-uv run python -m play.model_control start
+cd web/backend
+uv run --group dev uvicorn main:app --host 127.0.0.1 --port 8018
 ```
 
-Open `http://127.0.0.1:8769`. This bot receives the v19 `prompt-v14` public-state observation and complete v3 shot controls. The older step-49 game remains available on port 8767. You can aim, set power and spin, choose cue elevation, place the cue ball when allowed, call a ball and pocket, or choose a safety. The page animates each shot and shows both players' groups, turn changes, the winner, and a compact move list with calls and outcomes. The `?` button opens a scrollable rules and controls guide with an optional detailed shot log.
-
-The playable game uses strict called-shot house rules. On a legal break, pocketing any object ball keeps the turn; no pocket call is needed. After the break, either player keeps shooting only when their called ball enters their called pocket without a foul. Another ball or pocket can go in without a foul, but the turn passes. Fouls include a cue-ball scratch, missing every object ball, hitting a ball outside the legal targets first, or failing to pocket an object ball or reach a rail after first contact. A dry break is illegal unless four distinct object balls reach a rail. On regular shots, an early 8-ball, an 8-ball in an uncalled or wrong pocket, or an 8-ball pocketed on a foul loses the game. The interface requires an explicit ball and pocket choice, highlights the call, and shows outcomes in the move list. Longer turn-change and foul details remain available in the shot log under `?`.
-
-These are not complete official or GamePigeon rules. In particular, this house ruleset treats an 8-ball on the break as an immediate win or loss and gives unrestricted ball in hand after a break foul; [WPA 8-ball rules](https://www.wpapool.com/wp-content/uploads/2026/01/2026.01.02-WPA-Rules.pdf) instead offer spotting or re-breaking and different break-foul choices. On an open table, WPA also permits a rare temporary claim of a group already cleared to shoot the 8 while the other group remains; this game waits until all non-8 balls are gone. The simulation does not model referee-enforced physical fouls. Both players use the same house rules, preserving parity with the bot's training game.
-
-The game page and pool simulation run locally; trained-model inference uses the exact v19 Trajectory test deployment verified by `play.model_control`. On 2026-11-27, the `sf-hackathon` organization returned `403 beta_not_enabled` for checkpoint export, so the trained weights could not be downloaded for fully local inference.
-
-New game builds a legal rack with seed-dependent ball order and physical geometry using the shared `play/rack.py` generator. The seed remains in `/api/state` and can be passed as `{"rack_seed":12345}` to `/api/reset` for reproducible games, but is hidden from the player interface. The varied-break evaluation uses this same generator and its own frozen seed set.
-
-The live port-8767 server now uses the [v8 cushion guard](physics_v8/guard.py) for simulation and scoring. It ignores separating cushion detections that have no impulse, including a reproduced shot that previously caused Pooltool to assert. The v3 shot controls, league-v4 bot observation, and animation are unchanged. The uploaded v8 league and direct-match runtimes use their separately pinned copies, so this live server edit does not change their spec hashes.
-
-The port-8767 server was started as the local `launchctl` job `ai.openai.codex.8ball-v3-step49`, so it can keep serving after this chat turn ends. To stop that separate older game, run `launchctl remove ai.openai.codex.8ball-v3-step49`. Port 8766 is the separate `ai.openai.codex.8ball-v3` job.
-
-An opt-in `--bot-prompt prompt-v14` mode sends the same public-state observation used by the post-break v4 training candidate, with the full v3 shot parser. The pilot step-10 checkpoint passed its pinned `prompt-v14` match at 1,024 output tokens per shot for both sides. The running port-8767 game still uses step 49 on `league-v4` with a 4,096-token cap, so an exact-live-protocol comparison remains necessary before replacement.
-
-An optional `--bot-protocol two-probe` mode uses the same two guarded previews and final v3 shot as the experimental calibration. It requires `--shot-spec v3 --bot-prompt league-v4` and a model deployment or local model. The current port-8767 game remains on the verified one-shot protocol pending a full-game comparison for any trained candidate.
-
-For a different v3/v4 checkpoint that passes its full held-out evaluation, use its deployment ID:
+In another:
 
 ```sh
-uv run python play/server.py --shot-spec v3 --deployment-id dpy_YOUR_DEPLOYMENT_ID --port 8768
+cd web/frontend
+pnpm install
+pnpm dev
 ```
 
-The older v2 deployment `dpy_b6af484f3bf8492e98937494448b8014` uses `--shot-spec v2`; it does not understand the new called-shot contract. Model downloads and merged exports are currently unavailable to this Trajectory organization, so the cloud test deployment is the way to play the trained weights.
+Open `http://localhost:3000`. Set `TRAJECTORY_API_KEY` in the backend's environment to enable bot turns. See [web/backend/.env.example](web/backend/.env.example) for other settings.
 
-## Cloud runs and evaluation
+## Deploy
 
-The Trajectory organization is `sf-hackathon`. The [run record](RUNS.md) links the exact benchmark versions, Qwen checkpoints, Claude/GPT evaluations, direct full-game comparisons, and billed costs. Use the idempotent launchers and their local state files to inspect or continue work:
-
-The [training plan](TRAINING_PLAN.md) records the checkpoint, full-game, self-play, and credit gates. The 5,000-step shot-only stage was stopped at step 204 after its step-200 quality gate showed no full-game gain.
-
-```sh
-uv run python physics_v3_run.py status
-uv run python physics_v4_run.py status
-uv run python league_v4_run.py status
-uv run python physics_v3_run.py costs
-uv run python analysis_v3.py evr_EVALUATION_ID
-```
-
-`physics_v3_deploy.py` verifies a selected Qwen checkpoint on all 300 held-out shots before creating a test deployment. On the [guarded v8 full-game benchmark](match_cloud_v8/README.md), the then-playable step-49 Qwen won [79/100 against Claude Sonnet 5.5](https://platform.trajectory.ai/sf-hackathon/evaluate/runs/evr_a2a19ac6edab4430af5ce5bcf7176a64/trajectories) and [74/100 against GPT-6.1 Sol](https://platform.trajectory.ai/sf-hackathon/evaluate/runs/evr_ec4130d5661444759483be1297e8e170/trajectories). Each comparison used the same 50 post-break states in both seat orders, 100 native `ENV_DONE` grades, and zero failed rollouts. The earlier [unguarded v6 matches](match_cloud_v6/README.md) gave 88/100 and 73/100 with the same observation; 44/50 Claude-first shots differed before physics despite identical prompts, so the score change cannot be assigned to the guard alone. These are simulator results and do not establish GamePigeon parity.
-
-The [post-break league v4 spec](https://platform.trajectory.ai/sf-hackathon/agents/agt_3cba480f6c9941af8108360e76ac4be5/benchmarks/bm_9b55b7a1c6574d5f979d160ecf4c3a35) trains through complete games against a frozen checkpoint. Its 10-step pilot won 46/80 held-out games against the frozen step-49 bot, versus the baseline's 40/80; the 50-step continuation won 38/80 and was not promoted. [RUNS.md](RUNS.md) records the older break-start exploit, prompt ablations, checkpoint gates, cost snapshots, and all match audits.
-
-The new [guarded v8 league](league_v8/README.md) handles a reproduced Pooltool cushion assertion while keeping the full shot controls and game rules. Its eight cloud diagnostics passed and its 80-game incoming-checkpoint baseline finished 40–40. The [50-step, lower-learning-rate cloud stage](https://platform.trajectory.ai/sf-hackathon/models/trn_728232a028e340c4ab36b7cc9795e38d) succeeded, but its [final checkpoint](https://platform.trajectory.ai/sf-hackathon/evaluate/runs/evr_f74efa7862154ad6addbc34c2b064c2c/trajectories) won only 41/80 held-out games versus 40/80 for the baseline. The gain is inconclusive, so no v8 checkpoint was promoted and that older game remained on step 49.
-
-## Earlier experiments
-
-The first four-choice proxy is in [runtime](runtime/) and [trajectory_run.py](trajectory_run.py). Later physics experiments are in [physics](physics/), [physics_v2](physics_v2/), and their matching launchers. Their results and limitations are recorded in [RUNS.md](RUNS.md); the current training path uses v3/v4.
+Import the repository root into Vercel and select **Services** as its framework preset. [vercel.json](vercel.json) routes the Next.js frontend and Python API. Add `TRAJECTORY_API_KEY`, a random `POOL_SESSION_SECRET` of at least 32 characters, and `GAME_ACCESS_CODE` as secret environment variables. Set `ENABLE_EXPERIMENTAL_COREPACK=1` for the pinned pnpm version. Keep the access code private: each bot turn uses paid Trajectory inference. The Python backend needs Vercel's Large Functions beta, which new projects are enrolled in automatically. Hosting can fit within Hobby limits; Trajectory inference still consumes credits.

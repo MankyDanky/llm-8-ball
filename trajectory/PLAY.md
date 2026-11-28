@@ -1,6 +1,6 @@
 # Play against the trained pool bot
 
-From this workspace, run:
+From the `trajectory/` directory, run:
 
 ```bash
 uv run python -m play.model_control start

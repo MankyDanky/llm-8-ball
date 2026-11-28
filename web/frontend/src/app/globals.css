@@ -65,6 +65,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visi
 .field input[type=number],select{width:100%;min-width:0;padding:10px;border:1px solid #52725f;border-radius:9px;background:#193629;color:#f9f5e9}
 .safety-field{margin:3px 0 10px}.safety-field label{display:flex;align-items:center;gap:8px;color:#d7e6da;font-size:.83rem;cursor:pointer}.safety-field input{accent-color:#f2cc77;width:16px;height:16px;margin:0}
 .shoot-button{width:100%;font-size:1rem;min-height:48px;margin-top:11px}
+.shoot-button.pending{opacity:.82}
 .error{color:#ffb8a9;font-size:.81rem;line-height:1.35;margin:8px 0 0;min-height:0}
 .secondary-tools{display:flex;gap:12px;align-items:center;margin:12px 0 0;min-height:24px}
 .text-button{background:none;color:#cbdccc;padding:2px 0;font-size:.79rem;text-decoration:underline;text-decoration-color:#7d9c82;text-underline-offset:3px}

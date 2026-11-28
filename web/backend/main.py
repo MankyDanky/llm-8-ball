@@ -6,6 +6,10 @@ import json
 import logging
 import os
 
+# Compiling Pooltool's Numba kernels can stall the first shot on a fresh
+# serverless instance. These small games run quickly in Python without JIT.
+os.environ.setdefault("NUMBA_DISABLE_JIT", "1")
+
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import JSONResponse
 from starlette.concurrency import run_in_threadpool

@@ -5,6 +5,7 @@ let sideSpin = 0;
 let topSpin = 0;
 let busy = false;
 let resetting = false;
+let turnRequest = null;
 let dragging = null;
 let botThinking = false;
 let lastBotShot = null;
@@ -561,7 +562,7 @@ function updateBotShotStatus() {
   status.classList.toggle('thinking', false);
   status.hidden = !shot?.action;
   if (!shot?.action) return;
-  title.textContent = current ? 'Bot shot' : 'Last bot shot';
+  title.textContent = current ? 'Bot shot · rolling…' : 'Last bot shot';
   grid.hidden = false;
   const action = shot.action;
   function detail(label, value, wide = false) {
@@ -620,6 +621,7 @@ function update() {
   const announcement = state.winner !== null ?
     `${state.winner === 0 ? 'You won' : 'Bot won'}. ${state.message || ''}` :
     playback ? `${visiblePlayer === 0 ? 'You are' : 'Bot is'} shooting.` :
+      turnRequest === 'shot' && busy ? 'Simulating your shot.' :
       botThinking ? 'Bot is choosing a shot.' :
         `${state.turn === 0 ? 'Your' : 'Bot'} turn. ${state.message || ''}`;
   if (byId('announcement').textContent !== announcement)
@@ -640,10 +642,19 @@ function update() {
   }
   const humanCanShoot = state.turn === 0 && state.winner === null;
   if (!humanCanShoot) setCallMenu(false);
-  byId('shotControls').hidden = !humanCanShoot || busy;
+  byId('shotControls').hidden = !humanCanShoot || (busy && turnRequest !== 'shot');
   byId('aimReadout').hidden = !humanCanShoot || busy;
   byId('options').hidden = !humanCanShoot || busy;
-  byId('shoot').disabled = busy || state.turn !== 0 || state.winner !== null;
+  const pendingHumanShot = turnRequest === 'shot' && busy;
+  const shootButton = byId('shoot');
+  shootButton.disabled = busy || !humanCanShoot;
+  shootButton.textContent = pendingHumanShot ?
+    (playback ? 'Rolling…' : 'Simulating…') : 'Shoot';
+  shootButton.classList.toggle('pending', pendingHumanShot);
+  byId('callToggle').disabled = busy;
+  byId('callBall').disabled = busy;
+  byId('callPocket').disabled = busy;
+  byId('safety').disabled = busy;
   byId('bot').hidden = state.turn !== 1 || state.winner !== null || busy ||
     !byId('error').textContent;
   byId('replay').hidden = !lastAnimation || (!humanCanShoot && state.winner === null);
@@ -871,8 +882,10 @@ async function playTurn(path, payload = {}) {
   if (busy || !state) return;
   const token = generation;
   busy = true;
+  turnRequest = path;
   botThinking = path === 'bot';
   lastBotShot = null;
+  if (path === 'shot') setCallMenu(false);
   byId('error').textContent = '';
   update();
   try {
@@ -911,6 +924,7 @@ async function playTurn(path, payload = {}) {
     visualBalls = null;
     playback = null;
     busy = false;
+    turnRequest = null;
     update();
     scheduleBot(token);
   } catch (error) {
@@ -926,6 +940,7 @@ async function playTurn(path, payload = {}) {
     playback = null;
     visualBalls = null;
     busy = false;
+    turnRequest = null;
     update();
   }
 }
@@ -936,6 +951,7 @@ async function newGame(payload = {}, notice = '') {
   playback = null;
   visualBalls = null;
   botThinking = false;
+  turnRequest = null;
   lastBotShot = null;
   busy = true;
   resetting = true;

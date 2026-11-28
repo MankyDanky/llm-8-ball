@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import logging
 import secrets
 
 import pooltool as pt
@@ -15,6 +16,7 @@ POCKET_NAMES = {
     "lb": "bottom-left pocket", "lc": "middle-left pocket", "lt": "top-left pocket",
     "rb": "bottom-right pocket", "rc": "middle-right pocket", "rt": "top-right pocket",
 }
+logger = logging.getLogger(__name__)
 
 
 def free_cue_position(balls: list[dict]) -> tuple[float, float]:
@@ -137,20 +139,29 @@ class Game:
         action = Action.parse(raw, task)
         system = simulate(task, action)
         _, details = score(task, action, system)
-        animation = shot_animation(system, self.turn, action) if include_animation else None
         potted = set(details["pocketed"])
+        final_balls = [{"id": name, "x": round(float(ball.state.rvw[0][0]), 5),
+                        "y": round(float(ball.state.rvw[0][1]), 5)}
+                       for name, ball in system.balls.items() if name not in potted]
+        animation = None
+        if include_animation:
+            try:
+                animation = shot_animation(system, self.turn, action)
+            except Exception:
+                # The physics result is already complete. Playback sampling is
+                # optional and must not discard a legal turn.
+                logger.exception("Shot playback sampling failed")
         old_turn = self.turn
         was_break = self.phase == "break"
         if self.phase == "break":
             self.phase = "regular"
         if "8" in potted:
             self.winner = old_turn if not details["foul"] else 1 - old_turn
-        self.balls = [{"id": name, "x": round(float(ball.state.rvw[0][0]), 5),
-                       "y": round(float(ball.state.rvw[0][1]), 5)}
-                      for name, ball in system.balls.items() if name not in potted]
+        self.balls = final_balls
         if "cue" in potted:
             x, y = free_cue_position(self.balls)
-            self.balls.append({"id": "cue", "x": round(x, 5), "y": round(y, 5)})
+            self.balls.append({"id": "cue", "x": round(float(x), 5),
+                               "y": round(float(y), 5)})
         if self.groups[old_turn] == "open" and self.phase == "regular" and not details["foul"]:
             if details["called_pot"] and action.call_ball != "8":
                 group = "solids" if int(action.call_ball) < 8 else "stripes"
@@ -282,8 +293,15 @@ class Game:
         task = self.task() if task is None else task
         if task != self.task():
             raise ValueError("Bot prompt task differs from the current game state")
-        from prompt_v14 import observation
-        return observation(self, len(self.history))
+        try:
+            from prompt_v14 import observation
+            return observation(self, len(self.history))
+        except Exception:
+            # The searched examples are optional. Keep the bot playable when
+            # a candidate physics probe fails on an unusual table layout.
+            logger.exception("Bot advice failed; using base observation")
+            from league_v4.harness import observation as base_observation
+            return base_observation(self, len(self.history))
 
     def bot_action(self, task: dict | None = None, *, user_prompt: str | None = None) -> dict:
         """Use the exact v19 one-shot v3 deployment request."""
@@ -295,22 +313,43 @@ class Game:
         messages = [{"role": "system", "content": v3_system},
                     {"role": "user", "content": user_prompt if user_prompt is not None
                      else self.bot_user_prompt(task)}]
-        client = Client()
-        deployment = client.deployments.retrieve(self.deployment_id)
-        if deployment.status != "DEPLOYED":
-            raise RuntimeError("Bot deployment is not ready")
-        tid = client.trajectories.create().tid
+        client = Client(max_retries=1)
+        tid = None
+        stage = "deployment lookup"
+
+        def finish_trace(reason: str) -> None:
+            if tid is None:
+                return
+            try:
+                client.trajectories.complete(tid, termination_reason=reason,
+                                             timeout=5)
+            except Exception:
+                # A telemetry failure after a valid reply must not discard the
+                # shot and cause another paid inference on browser retry.
+                logger.exception("Bot trajectory completion failed")
+
         try:
+            deployment = client.deployments.retrieve(self.deployment_id,
+                                                     timeout=15)
+            if deployment.status != "DEPLOYED":
+                raise RuntimeError("Bot deployment is not ready")
+            stage = "trajectory creation"
+            tid = client.trajectories.create(timeout=15).tid
+            stage = "model completion"
             completion = client.deployments.create_chat_completion(
                 self.deployment_id, model=deployment.test_model_slug,
                 messages=messages,
                 x_trajectory_id=tid, disable_thinking=True,
                 temperature=0.0, top_p=1.0, max_tokens=4096,
+                timeout=45,
             )
+            stage = "reply parsing"
             try:
                 choice = completion.choices[0]
                 if choice.finish_reason in {"length", "max_tokens"}:
                     raise InvalidBotShot("model response was truncated")
+                if choice.finish_reason not in (None, "stop"):
+                    raise InvalidBotShot("model response did not finish normally")
                 if not isinstance(choice.message.content, str):
                     raise InvalidBotShot("invalid chat response")
                 action = parse_shot(choice.message.content, task).action
@@ -318,11 +357,12 @@ class Game:
                 if isinstance(exc, InvalidBotShot):
                     raise
                 raise InvalidBotShot(f"invalid shot ({exc})") from exc
-            client.trajectories.complete(tid, termination_reason="ENV_DONE")
+            finish_trace("ENV_DONE")
             return {key: value for key, value in action.__dict__.items() if value is not None}
         except InvalidBotShot:
-            client.trajectories.complete(tid, termination_reason="ENV_DONE")
+            finish_trace("ENV_DONE")
             raise
         except Exception:
-            client.trajectories.complete(tid, termination_reason="ERROR")
+            logger.exception("Bot action failed during %s", stage)
+            finish_trace("ERROR")
             raise

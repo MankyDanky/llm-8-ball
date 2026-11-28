@@ -54,6 +54,8 @@ class Action:
             obj = candidates[-1]
         if not isinstance(obj, dict):
             raise ValueError("Shot must be a JSON object")
+        if not {"angle_deg", "power"} <= obj.keys():
+            raise ValueError("Shot requires angle_deg and power")
         values = [obj[key] for key in ("angle_deg", "power")]
         values += [obj.get(key, 0.0) for key in ("side_spin", "top_spin", "elevation_deg")]
         if any(isinstance(value, bool) or not isinstance(value, (int, float)) or
@@ -68,8 +70,11 @@ class Action:
         has_cue = "cue_x" in obj or "cue_y" in obj
         if placement == "none":
             has_cue = False  # Extra placement values cannot move a fixed cue ball.
-        cue_x = float(obj["cue_x"]) if has_cue and "cue_x" in obj else None
-        cue_y = float(obj["cue_y"]) if has_cue and "cue_y" in obj else None
+        try:
+            cue_x = float(obj["cue_x"]) if has_cue and "cue_x" in obj else None
+            cue_y = float(obj["cue_y"]) if has_cue and "cue_y" in obj else None
+        except (TypeError, ValueError, OverflowError) as exc:
+            raise ValueError("Cue ball coordinates must be finite numbers") from exc
         if placement != "none" and (cue_x is None or cue_y is None):
             cue = next(b for b in task["balls"] if b["id"] == "cue")
             cue_x, cue_y = cue["x"], cue["y"]
@@ -80,6 +85,8 @@ class Action:
         called = "call_ball" in obj or "call_pocket" in obj
         ball = str(obj["call_ball"]) if "call_ball" in obj else None
         pocket = obj.get("call_pocket")
+        if "call_pocket" in obj and not isinstance(pocket, str):
+            raise ValueError("call_pocket must be a pocket ID")
         if task["phase"] == "break" or ball not in legal_targets(task) or pocket not in TABLE.pockets:
             ball, pocket = None, None  # Invalid/missing calls score as an uncalled safety.
         return cls(angle % 360, power, side, top, elevation, cue_x, cue_y, ball, pocket)

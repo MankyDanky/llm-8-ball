@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import logging
 import os
 
 from fastapi import FastAPI, HTTPException, Request
@@ -19,6 +20,7 @@ MAX_ACTION_BYTES = 4096
 DEFAULT_DEPLOYMENT_ID = "dpy_ebf8889f6adb47908d434f812cc0a6de"
 
 app = FastAPI(title="Pool API", docs_url=None, redoc_url=None, openapi_url=None)
+logger = logging.getLogger(__name__)
 
 
 @app.middleware("http")
@@ -113,6 +115,21 @@ async def reset(request: Request) -> dict:
         raise HTTPException(503, str(exc)) from exc
 
 
+@app.post("/api/session")
+async def resume(request: Request) -> dict:
+    payload = await _payload(request)
+    if set(payload) != {"session"}:
+        raise HTTPException(400, "Session requires session")
+    try:
+        session = decode_session(payload["session"])
+    except InvalidSession as exc:
+        raise HTTPException(400, str(exc)) from exc
+    except RuntimeError as exc:
+        raise HTTPException(503, str(exc)) from exc
+    game = Game.from_snapshot(session.snapshot, _deployment_id())
+    return _response(game, session.expires_at)
+
+
 @app.post("/api/shot")
 async def shot(request: Request) -> dict:
     payload = await _payload(request)
@@ -122,10 +139,15 @@ async def shot(request: Request) -> dict:
         session = decode_session(payload["session"])
     except InvalidSession as exc:
         raise HTTPException(400, str(exc)) from exc
+    except RuntimeError as exc:
+        raise HTTPException(503, str(exc)) from exc
     action = payload["action"]
     if not isinstance(action, dict):
         raise HTTPException(400, "Action must be a JSON object")
-    raw = json.dumps(action, separators=(",", ":"), allow_nan=False)
+    try:
+        raw = json.dumps(action, separators=(",", ":"), allow_nan=False)
+    except ValueError as exc:
+        raise HTTPException(400, "Shot fields must be finite numbers") from exc
     if len(raw.encode("utf-8")) > MAX_ACTION_BYTES:
         raise HTTPException(413, "Action too large")
     game = Game.from_snapshot(session.snapshot, _deployment_id())
@@ -135,9 +157,12 @@ async def shot(request: Request) -> dict:
         raise HTTPException(409, "Game has reached its shot limit")
     try:
         state = await run_in_threadpool(game.play, raw)
-        return _response(game, session.expires_at, state=state)
-    except (ValueError, RuntimeError, AssertionError) as exc:
+    except ValueError as exc:
         raise HTTPException(400, str(exc)) from exc
+    except Exception as exc:
+        logger.exception("Human shot simulation failed")
+        raise HTTPException(502, "Shot simulation unavailable") from exc
+    return _response(game, session.expires_at, state=state)
 
 
 @app.post("/api/bot")
@@ -149,6 +174,8 @@ async def bot(request: Request) -> dict:
         session = decode_session(payload["session"])
     except InvalidSession as exc:
         raise HTTPException(400, str(exc)) from exc
+    except RuntimeError as exc:
+        raise HTTPException(503, str(exc)) from exc
     game = Game.from_snapshot(session.snapshot, _deployment_id())
     if game.turn != 1:
         raise HTTPException(400, "It is your turn")
@@ -167,8 +194,9 @@ async def bot(request: Request) -> dict:
             return game.play(json.dumps(action, separators=(",", ":")))
 
         state = await run_in_threadpool(play_bot)
-        return _response(game, session.expires_at, state=state)
     except Exception as exc:
         # SDK and physics errors are server faults. Keep the original session
         # usable so the browser can retry without corrupting the game.
+        logger.exception("Bot turn failed")
         raise HTTPException(502, "Bot service unavailable") from exc
+    return _response(game, session.expires_at, state=state)

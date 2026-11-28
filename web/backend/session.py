@@ -19,6 +19,7 @@ MAX_HISTORY = 160
 MAX_SNAPSHOT_BYTES = 131_072
 MAX_TOKEN_CHARS = 175_000
 SESSION_LIFETIME_SECONDS = 7 * 24 * 60 * 60
+SESSION_CLOCK_SKEW_SECONDS = 60
 _FIELDS = {"revision", "rack_seed", "balls", "phase", "placement", "groups",
            "turn", "winner", "message", "last", "history"}
 _BALL_IDS = {"cue"} | {str(n) for n in range(1, 16)}
@@ -145,7 +146,7 @@ def decode_session(token: object) -> Session:
         expires_at = envelope["expires_at"]
         now = int(time.time())
         if (type(expires_at) is not int or expires_at <= now or
-                expires_at > now + SESSION_LIFETIME_SECONDS):
+                expires_at > now + SESSION_LIFETIME_SECONDS + SESSION_CLOCK_SKEW_SECONDS):
             raise ValueError("Expired session")
         return Session(validate_snapshot(envelope["game"]), expires_at)
     except (ValueError, TypeError, KeyError, UnicodeDecodeError) as exc:

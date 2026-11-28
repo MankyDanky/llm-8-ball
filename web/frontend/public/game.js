@@ -600,7 +600,22 @@ function updateBotShotStatus() {
 }
 
 function update() {
-  if (!state) return;
+  if (!state) {
+    canvas.width = canvas.width;
+    const ballLayer = byId('ballLayer');
+    if (ballLayer) ballLayer.width = ballLayer.width;
+    hideCueOverlay();
+    byId('shotControls').hidden = true;
+    byId('aimReadout').hidden = true;
+    byId('options').hidden = true;
+    byId('shoot').disabled = true;
+    byId('bot').hidden = true;
+    byId('replay').hidden = true;
+    byId('skip').hidden = true;
+    byId('secondaryTools').hidden = true;
+    byId('reset').disabled = resetting;
+    return;
+  }
   const visiblePlayer = playback?.data.player ?? state.turn;
   const announcement = state.winner !== null ?
     `${state.winner === 0 ? 'You won' : 'Bot won'}. ${state.message || ''}` :
@@ -693,13 +708,21 @@ function animate(data, token, replay = false) {
     // duration must never leave the overlay waiting for an impossible time.
     const duration = Number(frames?.[frames.length - 1]?.[0]);
     if (!Array.isArray(frames) || !frames.length || !Number.isFinite(duration) ||
-        duration <= 0 || token !== generation) { resolve(); return; }
+        duration <= 0 || token !== generation || document.hidden) { resolve(); return; }
     const clip = { data, elapsed: 0, replay };
     playback = clip;
-    visualBalls = sampleFrame(frames, 0);
-    update();
+    try {
+      visualBalls = sampleFrame(frames, 0);
+      update();
+    } catch (error) {
+      playback = null;
+      visualBalls = null;
+      reject(error);
+      return;
+    }
     let previous = performance.now();
     let intervalId = null;
+    let watchdogId = null;
     let rafId = null;
     let rafPending = false;
     let finished = false;
@@ -709,6 +732,8 @@ function animate(data, token, replay = false) {
       if (finished) return;
       finished = true;
       clearInterval(intervalId);
+      clearTimeout(watchdogId);
+      document.removeEventListener('visibilitychange', onVisibilityChange);
       if (rafPending && typeof cancelAnimationFrame === 'function')
         cancelAnimationFrame(rafId);
       if (playback === clip) {
@@ -720,6 +745,10 @@ function animate(data, token, replay = false) {
       else resolve();
     }
     clip.finish = finish;
+
+    function onVisibilityChange() {
+      if (document.hidden) finish();
+    }
 
     function queueFrame() {
       if (rafPending || finished) return;
@@ -754,6 +783,8 @@ function animate(data, token, replay = false) {
     // requestAnimationFrame pauses in background tabs. The timer also keeps
     // playback moving when frames are delayed or never resume.
     intervalId = setInterval(tick, 125);
+    watchdogId = setTimeout(() => finish(), 16000);
+    document.addEventListener('visibilitychange', onVisibilityChange);
     queueFrame();
   });
 }
@@ -766,6 +797,11 @@ function saveGame(snapshot) {
   catch (_) { /* Private browsing can disable storage. The current game still works. */ }
 }
 
+function clearSavedGame() {
+  try { localStorage.removeItem(GAME_STORAGE_KEY); }
+  catch (_) { /* Private browsing can disable storage. */ }
+}
+
 function restoreGame() {
   try {
     const snapshot = JSON.parse(localStorage.getItem(GAME_STORAGE_KEY));
@@ -773,28 +809,53 @@ function restoreGame() {
         Array.isArray(snapshot.balls) && Array.isArray(snapshot.history) &&
         Array.isArray(snapshot.groups) &&
         Array.isArray(snapshot.legal_targets_by_player)) return snapshot;
-    localStorage.removeItem(GAME_STORAGE_KEY);
+    clearSavedGame();
   } catch (_) {
-    try { localStorage.removeItem(GAME_STORAGE_KEY); } catch (_) { /* Ignore. */ }
+    clearSavedGame();
   }
   return null;
 }
 
 async function post(path, payload = {}) {
-  const body = path === 'reset' ? payload : path === 'shot' ?
+  const body = path === 'reset' || path === 'session' ? payload : path === 'shot' ?
     { session: state.session, action: payload } : { session: state.session };
-  const response = await fetch(`/api/${path}`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(body),
-  });
-  let data;
-  try { data = await response.json(); }
-  catch (_) { throw new Error(`Request failed (${response.status})`); }
-  if (!response.ok) throw new Error(data?.error ||
-    (typeof data?.detail === 'string' ? data.detail : '') ||
-    `Request failed (${response.status})`);
-  return data;
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), path === 'bot' ? 180000 :
+    path === 'shot' ? 90000 : 30000);
+  try {
+    const response = await fetch(`/api/${path}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
+      signal: controller.signal,
+    });
+    let data;
+    try { data = await response.json(); }
+    catch (_) {
+      const error = new Error(`Request failed (${response.status})`);
+      error.status = response.status;
+      throw error;
+    }
+    if (!response.ok) {
+      const error = new Error((typeof data?.error === 'string' ? data.error :
+        data?.error?.message) ||
+        (typeof data?.detail === 'string' ? data.detail : '') ||
+        `Request failed (${response.status})`);
+      error.status = response.status;
+      throw error;
+    }
+    return data;
+  } catch (error) {
+    if (error.name === 'AbortError') throw new Error('Request timed out. Please retry.');
+    throw error;
+  } finally {
+    clearTimeout(timeout);
+  }
+}
+
+function isInvalidSessionError(error) {
+  return error.status === 400 &&
+    /^Invalid(?: or expired)? game session$/.test(error.message);
 }
 
 function scheduleBot(token) {
@@ -815,9 +876,21 @@ async function playTurn(path, payload = {}) {
   byId('error').textContent = '';
   update();
   try {
-    const result = await post(path, payload);
+    let result;
+    try { result = await post(path, payload); }
+    catch (error) {
+      // A 502 means the server did not return a turn. One retry handles a
+      // transient bot failure while preserving the original signed session.
+      if (path !== 'bot' || error.status !== 502) throw error;
+      await new Promise((resolve) => setTimeout(resolve, 900));
+      if (token !== generation) return;
+      result = await post(path, payload);
+    }
     if (token !== generation) return;
     botThinking = false;
+    // The server already completed the turn. Preserve it before playback so a
+    // refresh during the animation resumes from the correct table state.
+    saveGame(result);
     if (path === 'bot' && result.animation?.action)
       lastBotShot = { action: result.animation.action, phase: state.phase };
     if (result.animation) {
@@ -842,6 +915,12 @@ async function playTurn(path, payload = {}) {
     scheduleBot(token);
   } catch (error) {
     if (token !== generation) return;
+    if (isInvalidSessionError(error)) {
+      clearSavedGame();
+      state = null;
+      await newGame({}, 'Game session expired. A new game has started.');
+      return;
+    }
     byId('error').textContent = error.message;
     botThinking = false;
     playback = null;
@@ -851,7 +930,7 @@ async function playTurn(path, payload = {}) {
   }
 }
 
-async function newGame(payload = {}) {
+async function newGame(payload = {}, notice = '') {
   const token = ++generation;
   dragging = null;
   playback = null;
@@ -883,12 +962,42 @@ async function newGame(payload = {}) {
     byId('callBall').value = '';
     byId('callPocket').value = '';
     setCallMenu(false);
+    byId('error').textContent = notice;
   } catch (error) {
     if (token === generation) byId('error').textContent = error.message;
   } finally {
     if (token === generation) {
       busy = false;
       resetting = false;
+      update();
+    }
+  }
+}
+
+async function resumeGame(snapshot) {
+  const token = generation;
+  busy = true;
+  resetting = true;
+  byId('announcement').textContent = 'Resuming game.';
+  update();
+  try {
+    const verified = await post('session', { session: snapshot.session });
+    if (token !== generation) return;
+    state = verified;
+    saveGame(state);
+    busy = false;
+    resetting = false;
+    update();
+    scheduleBot(token);
+  } catch (error) {
+    if (token !== generation) return;
+    busy = false;
+    resetting = false;
+    if (isInvalidSessionError(error)) {
+      clearSavedGame();
+      await newGame({}, 'Saved game expired. A new game has started.');
+    } else {
+      byId('error').textContent = `Could not resume game: ${error.message}`;
       update();
     }
   }
@@ -1026,8 +1135,11 @@ byId('replay').onclick = async () => {
   if (busy || !lastAnimation) return;
   const token = generation;
   busy = true;
-  await animate(lastAnimation, token, true);
-  if (token === generation) { busy = false; update(); }
+  try { await animate(lastAnimation, token, true); }
+  catch (error) { console.error('Shot replay failed:', error); }
+  finally {
+    if (token === generation) { busy = false; update(); }
+  }
 };
 byId('helpOpen').onclick = () => byId('helpDialog').showModal();
 byId('helpClose').onclick = () => byId('helpDialog').close();
@@ -1042,9 +1154,7 @@ window.addEventListener('error', (event) => {
 
 const restoredGame = restoreGame();
 if (restoredGame) {
-  state = restoredGame;
-  update();
-  scheduleBot(generation);
+  resumeGame(restoredGame);
 } else {
   newGame();
 }

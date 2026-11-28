@@ -8,6 +8,7 @@ import types
 
 from fastapi.testclient import TestClient
 
+import session as session_module
 from main import app
 from play.server import Game, free_cue_position
 from session import InvalidSession, decode_session, encode_session
@@ -50,6 +51,45 @@ def test_reset_and_shot_match_game_transition(monkeypatch):
         expected_state = expected.play(json.dumps(action))
         assert _without_session(shot.json()) == expected_state
         assert "animation" not in decode_session(shot.json()["session"]).snapshot
+
+
+def test_scratch_can_be_saved_and_resumed(monkeypatch):
+    monkeypatch.setenv("POOL_SESSION_SECRET", "offline-tests-use-this-long-secret-12345")
+    with TestClient(app) as client:
+        reset = client.post("/api/reset", json={"rack_seed": 13}).json()
+        action = _break_action(reset) | {"power": 0.75}
+        shot = client.post("/api/shot", json={"session": reset["session"],
+                                               "action": action})
+        assert shot.status_code == 200, shot.text
+        result = shot.json()
+        assert result["last"]["scratch"] is True
+        cue = next(ball for ball in result["balls"] if ball["id"] == "cue")
+        assert type(cue["x"]) is float and type(cue["y"]) is float
+        resumed = client.post("/api/session", json={"session": result["session"]})
+        assert resumed.status_code == 200, resumed.text
+        assert resumed.json() == {key: value for key, value in result.items()
+                                  if key != "animation"}
+
+
+def test_bot_scratch_does_not_become_service_error(monkeypatch):
+    monkeypatch.setenv("POOL_SESSION_SECRET", "offline-tests-use-this-long-secret-12345")
+    monkeypatch.setenv("TRAJECTORY_API_KEY", "unit-test-placeholder")
+    monkeypatch.setattr(Game, "bot_user_prompt", lambda self, task: "test")
+    monkeypatch.setattr(Game, "bot_action", lambda self, task, *, user_prompt: {
+        "angle_deg": 225, "power": 0.5, "side_spin": 0, "top_spin": 0,
+        "elevation_deg": 0, "cue_x": 0.25, "cue_y": 0.25,
+    })
+    with TestClient(app) as client:
+        reset = client.post("/api/reset", json={"rack_seed": 13}).json()
+        human = client.post("/api/shot", json={
+            "session": reset["session"], "action": _break_action(reset) | {"power": 0.75},
+        })
+        assert human.status_code == 200, human.text
+        assert human.json()["turn"] == 1
+        bot = client.post("/api/bot", json={"session": human.json()["session"]})
+        assert bot.status_code == 200, bot.text
+        assert bot.json()["last"]["scratch"] is True
+        assert decode_session(bot.json()["session"]).snapshot["turn"] == 0
 
 
 def test_independent_games_and_multishot_round_trip(monkeypatch):
@@ -113,6 +153,27 @@ def test_tamper_bad_seed_and_invalid_bot_session(monkeypatch):
         })
         assert response.status_code == 400
         assert "session" in response.json()["error"].lower()
+        assert client.post("/api/session", json={"session": tampered}).status_code == 400
+
+        bad_cue = client.post("/api/shot", json={
+            "session": token,
+            "action": _break_action(reset) | {"cue_x": None},
+        })
+        assert bad_cue.status_code == 400
+        assert "coordinates" in bad_cue.json()["error"]
+        assert client.post("/api/shot", json={
+            "session": token, "action": {},
+        }).status_code == 400
+        regular_reset = client.post("/api/reset", json={"rack_seed": 0}).json()
+        regular = client.post("/api/shot", json={
+            "session": regular_reset["session"],
+            "action": _break_action(regular_reset) | {"power": 0.75},
+        }).json()
+        assert regular["turn"] == 0
+        assert client.post("/api/shot", json={
+            "session": regular["session"],
+            "action": _regular_action() | {"call_ball": "1", "call_pocket": []},
+        }).status_code == 400
 
     with TestClient(app) as client:
         bad_token = client.post("/api/bot", json={"session": "bad"})
@@ -125,12 +186,14 @@ def test_bot_uses_deployed_v3_completion_without_network(monkeypatch):
     records = {"completions": [], "endings": []}
 
     class Deployments:
-        def retrieve(self, deployment_id):
+        def retrieve(self, deployment_id, *, timeout):
             assert deployment_id == DEPLOYMENT
+            assert timeout <= 15
             return types.SimpleNamespace(status="DEPLOYED", test_model_slug="test-v19")
 
         def create_chat_completion(self, deployment_id, **kwargs):
             assert deployment_id == DEPLOYMENT
+            assert kwargs["timeout"] <= 45
             records["completions"].append(kwargs)
             reply = {**_regular_action(), "intent": "safety", **records["cue_placement"]}
             choice = types.SimpleNamespace(
@@ -138,14 +201,19 @@ def test_bot_uses_deployed_v3_completion_without_network(monkeypatch):
             return types.SimpleNamespace(choices=[choice])
 
     class Trajectories:
-        def create(self):
+        def create(self, *, timeout):
+            assert timeout <= 15
             return types.SimpleNamespace(tid="offline-trajectory")
 
-        def complete(self, tid, *, termination_reason):
+        def complete(self, tid, *, termination_reason, timeout):
+            assert timeout <= 5
             records["endings"].append((tid, termination_reason))
+            if records.get("fail_trace_completion"):
+                raise RuntimeError("telemetry unavailable")
 
     class FakeClient:
-        def __init__(self):
+        def __init__(self, *, max_retries):
+            assert max_retries == 1
             self.deployments = Deployments()
             self.trajectories = Trajectories()
 
@@ -166,6 +234,18 @@ def test_bot_uses_deployed_v3_completion_without_network(monkeypatch):
         assert bot.status_code == 200, bot.text
         assert bot.json()["last"]["player"] == 1
 
+        # The model's shot remains playable if only trace completion fails.
+        second = client.post("/api/reset", json={"rack_seed": 43}).json()
+        second_human = client.post("/api/shot", json={
+            "session": second["session"], "action": _break_action(second),
+        }).json()
+        x, y = free_cue_position(second_human["balls"])
+        records["cue_placement"] = {"cue_x": x, "cue_y": y}
+        records["fail_trace_completion"] = True
+        second_bot = client.post("/api/bot", json={"session": second_human["session"]})
+        assert second_bot.status_code == 200, second_bot.text
+        assert second_bot.json()["last"]["player"] == 1
+
     call = records["completions"][0]
     assert call["model"] == "test-v19"
     assert call["messages"][1] == {"role": "user", "content": "public v14 prompt"}
@@ -174,7 +254,7 @@ def test_bot_uses_deployed_v3_completion_without_network(monkeypatch):
     assert call["temperature"] == 0.0
     assert call["top_p"] == 1.0
     assert call["max_tokens"] == 4096
-    assert records["endings"] == [("offline-trajectory", "ENV_DONE")]
+    assert records["endings"] == [("offline-trajectory", "ENV_DONE")] * 2
 
 
 def test_production_requires_session_secret_but_is_public(monkeypatch):
@@ -198,6 +278,12 @@ def test_session_expiry_and_size_bounds(monkeypatch):
         assert False, "expired session was accepted"
     except InvalidSession:
         pass
+
+    # Two serverless instances can disagree slightly about wall-clock time.
+    monkeypatch.setattr(session_module.time, "time", lambda: 1_000_000)
+    fresh = encode_session(game.snapshot())
+    monkeypatch.setattr(session_module.time, "time", lambda: 999_990)
+    assert decode_session(fresh).snapshot == game.snapshot()
     oversized = game.snapshot()
     oversized["history"] = [{}] * 161
     oversized["revision"] = 162

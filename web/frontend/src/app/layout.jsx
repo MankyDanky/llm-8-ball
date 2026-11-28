@@ -1,8 +1,15 @@
 import './globals.css';
 
+const title = '8 Ball Against an LLM';
+const description = 'Play 8-ball against a language model. Aim, set power and spin, and take your shot.';
+
 export const metadata = {
-  title: '8 Ball Against an LLM',
-  description: 'Play eight ball against a trained pool bot.',
+  metadataBase: new URL('https://llm-8-ball.vercel.app'),
+  title,
+  description,
+  alternates: { canonical: '/' },
+  openGraph: { title, description, type: 'website', siteName: title, url: '/' },
+  twitter: { card: 'summary_large_image', title, description },
 };
 
 export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#10271e' };

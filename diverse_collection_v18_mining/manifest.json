@@ -1,0 +1,1012 @@
+{
+  "audit": {
+    "test_tables_used_for_ranking": 0,
+    "train_strata": 15,
+    "train_tables": 120,
+    "unique_physical_geometries": 120,
+    "unique_racks": 120,
+    "unique_states": 120
+  },
+  "candidate_ids_by_scenario": {
+    "bih_open": [
+      12087,
+      13039,
+      13879,
+      9777,
+      12367,
+      5049,
+      13655,
+      11597
+    ],
+    "bih_solids": [
+      475,
+      10534,
+      11430,
+      265,
+      1615,
+      13782,
+      10856,
+      8924
+    ],
+    "bih_stripes": [
+      13657,
+      7121,
+      14091,
+      3521,
+      14049,
+      431,
+      1466,
+      611
+    ],
+    "break": [
+      8913,
+      89,
+      4544,
+      9837,
+      10719,
+      6449,
+      6269,
+      8269
+    ],
+    "broad_open": [
+      5205,
+      1515,
+      17368,
+      20608,
+      20736,
+      23946,
+      21396,
+      11294
+    ],
+    "broad_solids": [
+      23176,
+      14639,
+      17111,
+      16217,
+      20195,
+      7613,
+      23485,
+      16187
+    ],
+    "broad_stripes": [
+      10176,
+      6977,
+      22430,
+      21938,
+      19566,
+      13928,
+      23132,
+      15270
+    ],
+    "eight_solids": [
+      15469,
+      3348,
+      16543,
+      8091,
+      108,
+      18589,
+      10163,
+      13075
+    ],
+    "eight_stripes": [
+      16424,
+      17150,
+      19988,
+      1294,
+      1159,
+      18548,
+      15002,
+      649
+    ],
+    "hard_cut": [
+      688,
+      22047,
+      17643,
+      16743,
+      3058,
+      6523,
+      15699,
+      16437
+    ],
+    "hard_no_clear": [
+      1677,
+      2397,
+      7242,
+      7077,
+      2727,
+      2967,
+      1077,
+      3762
+    ],
+    "last1_solids": [
+      10725,
+      13315,
+      7460,
+      4295,
+      9535,
+      7295,
+      10291,
+      14099
+    ],
+    "last1_stripes": [
+      9746,
+      3081,
+      12910,
+      9368,
+      7898,
+      1881,
+      486,
+      6396
+    ],
+    "last2_solids": [
+      2917,
+      12519,
+      3007,
+      6142,
+      3712,
+      3412,
+      12309,
+      7913
+    ],
+    "last2_stripes": [
+      12688,
+      10882,
+      11778,
+      9818,
+      13122,
+      10826,
+      7564,
+      2918
+    ]
+  },
+  "source_sha256": {
+    "diverse_collection_v1/manifest.json": "230d70b97fa1a0ed0e16fbfde688caa544200ba68f86e038e7399a9749dc234b",
+    "diverse_collection_v1/tasks.jsonl": "f9687f448a5a655f83987c377c6088535a2807d5fb35b8d79a3e2c946d22475f",
+    "physics_v6/tasks.index.json": "8dc593eef8b0e6f708c9e6893677854629c020fcdc012483e927dae330fea80a",
+    "physics_v6/tasks.jsonl": "77485f0267200ef0831231f81ff788f910b10e78347b81b2721655914e4e69dd"
+  },
+  "tables": [
+    {
+      "rack_seed": 405434000,
+      "scenario": "broad_open",
+      "source": "v6",
+      "source_task_id": 5205,
+      "state_sha256": "66413ce93837cb103d7feef5cf741c6fc927a4782e8d27d54fb75409cdb9ebce"
+    },
+    {
+      "rack_seed": 405270002,
+      "scenario": "broad_open",
+      "source": "v6",
+      "source_task_id": 1515,
+      "state_sha256": "f964d0a6249547f41f08e48fa97e994369b92488cebe4161852ab197abe085ab"
+    },
+    {
+      "rack_seed": 406268000,
+      "scenario": "broad_open",
+      "source": "v6",
+      "source_task_id": 17368,
+      "state_sha256": "4c1a97d8fc42915079d467d29d580e4984f2bb0c44f0ee1233b03865807666e2"
+    },
+    {
+      "rack_seed": 406670000,
+      "scenario": "broad_open",
+      "source": "v6",
+      "source_task_id": 20608,
+      "state_sha256": "29d9191a30af1d5719cd53068c1194f288eccf83e4c321ffb66917c1cc0f9f8f"
+    },
+    {
+      "rack_seed": 406700000,
+      "scenario": "broad_open",
+      "source": "v6",
+      "source_task_id": 20736,
+      "state_sha256": "36334cb47600447d2aa384cb004d1729ae989cd59f4065a6490c82e2e078a0d1"
+    },
+    {
+      "rack_seed": 600000079,
+      "scenario": "broad_open",
+      "source": "v6",
+      "source_task_id": 23946,
+      "state_sha256": "218989b713ab4973bd610874f2eeb515eb33ce1d26b065034791487006306b9e"
+    },
+    {
+      "rack_seed": 406816000,
+      "scenario": "broad_open",
+      "source": "v6",
+      "source_task_id": 21396,
+      "state_sha256": "79193ac31bc82d3215d2131fc92b470f996037596af1c1a75fa3e08f74268a31"
+    },
+    {
+      "rack_seed": 405760000,
+      "scenario": "broad_open",
+      "source": "v6",
+      "source_task_id": 11294,
+      "state_sha256": "0f0623652b69e895ddcee2ee4f3656f4b93611c1e414df4f7f7a1a629a3eb184"
+    },
+    {
+      "rack_seed": 600000158,
+      "scenario": "broad_solids",
+      "source": "v6",
+      "source_task_id": 23176,
+      "state_sha256": "b0409f48d6527ab2fddbb79a572deaf5ef227fa14f7d833bffa1f0d69ea0fdf7"
+    },
+    {
+      "rack_seed": 406184000,
+      "scenario": "broad_solids",
+      "source": "v6",
+      "source_task_id": 14639,
+      "state_sha256": "b5e1a149e2bd35afa876531c0d2e93f738ed71c6846d732fc4f14406a3e4718a"
+    },
+    {
+      "rack_seed": 406600000,
+      "scenario": "broad_solids",
+      "source": "v6",
+      "source_task_id": 17111,
+      "state_sha256": "f0c81cb3250046501989b8f372a8748a5552e7d824fb65e1f16b392bdbdf59d6"
+    },
+    {
+      "rack_seed": 406446000,
+      "scenario": "broad_solids",
+      "source": "v6",
+      "source_task_id": 16217,
+      "state_sha256": "f32ab238d79b22736946fb387a2398b228e4d01c9ac31c8048f80ade73565f37"
+    },
+    {
+      "rack_seed": 407080000,
+      "scenario": "broad_solids",
+      "source": "v6",
+      "source_task_id": 20195,
+      "state_sha256": "03dbf8e4d67f975f381a4a0c938be3bd46d0be3b5a9d88a6a281098f7b06dc2c"
+    },
+    {
+      "rack_seed": 405682000,
+      "scenario": "broad_solids",
+      "source": "v6",
+      "source_task_id": 7613,
+      "state_sha256": "cef1a44fe64c992b83007ec8e0fba8d7e6de0548bcb1c956bff8da7a4098b388"
+    },
+    {
+      "rack_seed": 600000180,
+      "scenario": "broad_solids",
+      "source": "v6",
+      "source_task_id": 23485,
+      "state_sha256": "097bbfe46085fd4b70c4635d8e75e1dd8f623baa035e59735e1e34fc97ef861a"
+    },
+    {
+      "rack_seed": 406444000,
+      "scenario": "broad_solids",
+      "source": "v6",
+      "source_task_id": 16187,
+      "state_sha256": "34b03053856351d0841ff1f8fec042499ddf91faf453bbff7a94920784bd3615"
+    },
+    {
+      "rack_seed": 405868000,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 10176,
+      "state_sha256": "b0a1c88e42893e79a3cf233f54ff2d787b47483e5fb7fd48ca9c147af0c09fbd"
+    },
+    {
+      "rack_seed": 405672000,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 6977,
+      "state_sha256": "ef0dfea4b99722bcdce8a5a0a8872f2a846142ee69b8612032f10211b5d9dae8"
+    },
+    {
+      "rack_seed": 600000088,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 22430,
+      "state_sha256": "cb67333522ea630b792e28589713f65dc77d91358449596a053d2de317f66234"
+    },
+    {
+      "rack_seed": 600000061,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 21938,
+      "state_sha256": "0ecbf542f02153d16de7b167b647d68e96a73618702bb1ea6d3f17802ddc9eee"
+    },
+    {
+      "rack_seed": 406968000,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 19566,
+      "state_sha256": "c3c7fb0370aa529eaa9214fee2aed1ef1c614080d5dd79b9b781bd5956cf91a7"
+    },
+    {
+      "rack_seed": 406130000,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 13928,
+      "state_sha256": "de0be42a65466eb860c23f1f6939ec5256e0dd247ba226f7ce8fcf529bf04901"
+    },
+    {
+      "rack_seed": 600000142,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 23132,
+      "state_sha256": "dd73fb6ece0e31b9a37a0148a3944cbd1a1d0549673ae694fef5a7bf7089e0fb"
+    },
+    {
+      "rack_seed": 406304000,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 15270,
+      "state_sha256": "9121faec440f19bd2a48d6f37fd4f0225887a9e6b01c55b249c5f04894108b7c"
+    },
+    {
+      "rack_seed": 600001207,
+      "scenario": "eight_solids",
+      "source": "v6",
+      "source_task_id": 15469,
+      "state_sha256": "29a9bb37712a2528cdfaaff8a22bca5c40f2655d956529c018b2e16db5619a12"
+    },
+    {
+      "rack_seed": 600000097,
+      "scenario": "eight_solids",
+      "source": "v6",
+      "source_task_id": 3348,
+      "state_sha256": "37d52e984fd64569cc85d57164398cd20f9c446f621ab5de238f4ed98beccb14"
+    },
+    {
+      "rack_seed": 600001417,
+      "scenario": "eight_solids",
+      "source": "v6",
+      "source_task_id": 16543,
+      "state_sha256": "42d31eb8e071236638eddd4d4bf0f0a5102b4ed6767773010ecf906c92e255e6"
+    },
+    {
+      "rack_seed": 600000411,
+      "scenario": "eight_solids",
+      "source": "v6",
+      "source_task_id": 8091,
+      "state_sha256": "17022405867442e8263e871e9a616629e84549d803dcc1172d44e0e37ab8c08b"
+    },
+    {
+      "rack_seed": 405268000,
+      "scenario": "eight_solids",
+      "source": "v6",
+      "source_task_id": 108,
+      "state_sha256": "43294352475dddcaadfef62a2d3df915de3fe99d248cbeaca2b8d81e7d484766"
+    },
+    {
+      "rack_seed": 600001772,
+      "scenario": "eight_solids",
+      "source": "v6",
+      "source_task_id": 18589,
+      "state_sha256": "d4822f3d72d7f88cc80e4d3d2a4d57fbde7264b5a6574094ab716ba9184ca8a6"
+    },
+    {
+      "rack_seed": 600000622,
+      "scenario": "eight_solids",
+      "source": "v6",
+      "source_task_id": 10163,
+      "state_sha256": "bf1f36c4ad06265ccceaa616100b9c173fdb71b38ce45c8151daea2ba3b25791"
+    },
+    {
+      "rack_seed": 600000872,
+      "scenario": "eight_solids",
+      "source": "v6",
+      "source_task_id": 13075,
+      "state_sha256": "33f58aba7d5c3d109433c92b74d6520b02698255c2506f54d51813e1758fc260"
+    },
+    {
+      "rack_seed": 600001302,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 16424,
+      "state_sha256": "70b1776e81644a29a0eba328c36abc4626872368904f3cfec748268781cb0a95"
+    },
+    {
+      "rack_seed": 600001479,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 17150,
+      "state_sha256": "cfe4ce90bb33444f06e0faa81acddddadcadd6dbbd934dc034f092358d8cd99f"
+    },
+    {
+      "rack_seed": 600001912,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 19988,
+      "state_sha256": "a882a973f89a609be37c428149c5db3d23049a9ca7cf1b131c7a168d5f500386"
+    },
+    {
+      "rack_seed": 406908000,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 1294,
+      "state_sha256": "fb40244f24e43c74e889bd0c6486c7c8d8dc08bbc7caf30a3fd5eaef70dd977e"
+    },
+    {
+      "rack_seed": 406730000,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 1159,
+      "state_sha256": "2622feed16f52dbec92994066d554a380010dc1ce505b579b68d05d83ca0b4d0"
+    },
+    {
+      "rack_seed": 600001709,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 18548,
+      "state_sha256": "cf2025089d89075cb6729656dd059c66792a42819baa1e188f81930958292be6"
+    },
+    {
+      "rack_seed": 600001076,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 15002,
+      "state_sha256": "53cde48467601ff383462f9a29b95935a04f898ab253936fa95139ba7ebdcc2b"
+    },
+    {
+      "rack_seed": 406168000,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 649,
+      "state_sha256": "4ac23053c01bd6876e66cdf1e92db788c7749930422621dda58308bd7c7ecb15"
+    },
+    {
+      "rack_seed": 600000413,
+      "scenario": "last1_solids",
+      "source": "v6",
+      "source_task_id": 10725,
+      "state_sha256": "8126530141096f322d5f2a41a818f88227498fb84f365ff1d2388db23ad318f0"
+    },
+    {
+      "rack_seed": 600000552,
+      "scenario": "last1_solids",
+      "source": "v6",
+      "source_task_id": 13315,
+      "state_sha256": "ade900136c725e6c181609bbdcb6a53778d9d5288bd884139da68c9f973394ab"
+    },
+    {
+      "rack_seed": 600000228,
+      "scenario": "last1_solids",
+      "source": "v6",
+      "source_task_id": 7460,
+      "state_sha256": "69865fe7e9853ad512f56aabcc6fd322a02f5b9c49e3a429874a869c07ff0283"
+    },
+    {
+      "rack_seed": 600000063,
+      "scenario": "last1_solids",
+      "source": "v6",
+      "source_task_id": 4295,
+      "state_sha256": "8fc9ab4c312ca5b3e05ce8c629dbf82abc0d40db1469ca310b386a038adc5293"
+    },
+    {
+      "rack_seed": 600000360,
+      "scenario": "last1_solids",
+      "source": "v6",
+      "source_task_id": 9535,
+      "state_sha256": "78588990e4fea6b7a02535cc35988e113fdecad6a47e52c6dc264742f991b420"
+    },
+    {
+      "rack_seed": 600000216,
+      "scenario": "last1_solids",
+      "source": "v6",
+      "source_task_id": 7295,
+      "state_sha256": "f86a305f881a2463275a204c1813719581e91d8a9f900fb6b54885a0b9404a64"
+    },
+    {
+      "rack_seed": 600000398,
+      "scenario": "last1_solids",
+      "source": "v6",
+      "source_task_id": 10291,
+      "state_sha256": "b9cb9e7e1d672db55703342aa79b17f59f516a68cbb93f5139045908b3a0a22d"
+    },
+    {
+      "rack_seed": 600000594,
+      "scenario": "last1_solids",
+      "source": "v6",
+      "source_task_id": 14099,
+      "state_sha256": "1e5b606779ae5b5c0609b2ace8704b67b7c7917cfa62bc43aebff68c7dc0ba77"
+    },
+    {
+      "rack_seed": 600000374,
+      "scenario": "last1_stripes",
+      "source": "v6",
+      "source_task_id": 9746,
+      "state_sha256": "d240528a42cf4e14b8a4a2fc9c8f754f04ff28fbfe88bca892aa8919c9939b04"
+    },
+    {
+      "rack_seed": 600000018,
+      "scenario": "last1_stripes",
+      "source": "v6",
+      "source_task_id": 3081,
+      "state_sha256": "06c5272ee00d4c64c9f4b2688b864f4c0ddcc6be3715cfaa8e921673700293ed"
+    },
+    {
+      "rack_seed": 600000530,
+      "scenario": "last1_stripes",
+      "source": "v6",
+      "source_task_id": 12910,
+      "state_sha256": "3134aaf84c5051b90d6f351807bc2b09486e067074c7a1af578b1c9aeb047704"
+    },
+    {
+      "rack_seed": 600000354,
+      "scenario": "last1_stripes",
+      "source": "v6",
+      "source_task_id": 9368,
+      "state_sha256": "642d3eacf68a2ac0b5500d9acc2b5c5951fe8dddf60402cf41907b48c9ba280d"
+    },
+    {
+      "rack_seed": 600000258,
+      "scenario": "last1_stripes",
+      "source": "v6",
+      "source_task_id": 7898,
+      "state_sha256": "9716f5f5a65deea7483818f3b9ce4e4690154cd76e7d75afded7682d5605be6c"
+    },
+    {
+      "rack_seed": 406482000,
+      "scenario": "last1_stripes",
+      "source": "v6",
+      "source_task_id": 1881,
+      "state_sha256": "c99b49c02f94248e598d8fa07dd8aee372c19b43bf7d788912964c6efe8a3edb"
+    },
+    {
+      "rack_seed": 405512000,
+      "scenario": "last1_stripes",
+      "source": "v6",
+      "source_task_id": 486,
+      "state_sha256": "ccad37a393542684a91125f4008e45df113220c557462d62e97a31223ef66018"
+    },
+    {
+      "rack_seed": 600000191,
+      "scenario": "last1_stripes",
+      "source": "v6",
+      "source_task_id": 6396,
+      "state_sha256": "a61f2bd15ab8a28084ad48b0bc01f9ac1d83ac5248bd172eb2f267e6375b1756"
+    },
+    {
+      "rack_seed": 406734000,
+      "scenario": "last2_solids",
+      "source": "v6",
+      "source_task_id": 2917,
+      "state_sha256": "1955be8005ec4c447468059b8a1370b2a9bc871fb0cfd0459f7fd3516662c50f"
+    },
+    {
+      "rack_seed": 600000436,
+      "scenario": "last2_solids",
+      "source": "v6",
+      "source_task_id": 12519,
+      "state_sha256": "9293aadc76d19ee65b82b1c284af6db8a39744cd1d9b3d1c471e4e2cc663f533"
+    },
+    {
+      "rack_seed": 406796000,
+      "scenario": "last2_solids",
+      "source": "v6",
+      "source_task_id": 3007,
+      "state_sha256": "d42455dfcfa7790e3c5eea879ed6df8d2a8ee31f414da0a99bdd2de540c68f3d"
+    },
+    {
+      "rack_seed": 600000107,
+      "scenario": "last2_solids",
+      "source": "v6",
+      "source_task_id": 6142,
+      "state_sha256": "b686728f60a1471457adabe47adb8eb4198b47b8e5be7f7fe01e1985c14a42af"
+    },
+    {
+      "rack_seed": 407124000,
+      "scenario": "last2_solids",
+      "source": "v6",
+      "source_task_id": 3712,
+      "state_sha256": "f3e4f2044a8b51777ae2bcece28753331bf30632f69f20d4dae8a3a3e7d87ef8"
+    },
+    {
+      "rack_seed": 406980000,
+      "scenario": "last2_solids",
+      "source": "v6",
+      "source_task_id": 3412,
+      "state_sha256": "df18dfb0130920ebccee3485b356a38110e2363396a68855456224c68d0533de"
+    },
+    {
+      "rack_seed": 600000426,
+      "scenario": "last2_solids",
+      "source": "v6",
+      "source_task_id": 12309,
+      "state_sha256": "4ae8d2a3e1840d118673d1d9575954e77108eedd9d7db4b1e87932acf594be35"
+    },
+    {
+      "rack_seed": 600000190,
+      "scenario": "last2_solids",
+      "source": "v6",
+      "source_task_id": 7913,
+      "state_sha256": "d96ee48d21a80e77aa0bbded73d4300df79f71912167e526fa4ea0adc626e392"
+    },
+    {
+      "rack_seed": 600000422,
+      "scenario": "last2_stripes",
+      "source": "v6",
+      "source_task_id": 12688,
+      "state_sha256": "b2ef3773437650c329de610fe60e81f4610494a73da548f88e463c2f7baa3663"
+    },
+    {
+      "rack_seed": 600000329,
+      "scenario": "last2_stripes",
+      "source": "v6",
+      "source_task_id": 10882,
+      "state_sha256": "7b622de34b3b7013bdcf375d8037ea3c0c6706aaaf1765d03734d3e0d9eaa2af"
+    },
+    {
+      "rack_seed": 600000390,
+      "scenario": "last2_stripes",
+      "source": "v6",
+      "source_task_id": 11778,
+      "state_sha256": "0bf241a276ca1e6a44dbccffd8b82eef05dc638ece6776d11d1c5e2bfc3eb8b6"
+    },
+    {
+      "rack_seed": 600000277,
+      "scenario": "last2_stripes",
+      "source": "v6",
+      "source_task_id": 9818,
+      "state_sha256": "7774679321c8d23b78c706b6cb3e642d5b35733d11c245ce0234007f492ce09d"
+    },
+    {
+      "rack_seed": 600000451,
+      "scenario": "last2_stripes",
+      "source": "v6",
+      "source_task_id": 13122,
+      "state_sha256": "8594a5644ecd43661300e3fce2d067373868756c3b15459bbcbd895ef265f0cd"
+    },
+    {
+      "rack_seed": 600000327,
+      "scenario": "last2_stripes",
+      "source": "v6",
+      "source_task_id": 10826,
+      "state_sha256": "fd49175e5e77602ef64408921dc7ba5047951fc242addb26e5135e24c449a08f"
+    },
+    {
+      "rack_seed": 600000160,
+      "scenario": "last2_stripes",
+      "source": "v6",
+      "source_task_id": 7564,
+      "state_sha256": "eb494050218a0fda14ff3ea6e372ff93121ca20340f0848d049f566e02e15317"
+    },
+    {
+      "rack_seed": 406598000,
+      "scenario": "last2_stripes",
+      "source": "v6",
+      "source_task_id": 2918,
+      "state_sha256": "0fd19c146001d8c460ad1d1d6056c04435bab483baabfd2666715ca1e5aa55b4"
+    },
+    {
+      "rack_seed": 600000549,
+      "scenario": "bih_open",
+      "source": "v6",
+      "source_task_id": 12087,
+      "state_sha256": "a4c6b481236d0f05502456c050ee49e5c69377814d24862e7dd577df82d981c4"
+    },
+    {
+      "rack_seed": 600000680,
+      "scenario": "bih_open",
+      "source": "v6",
+      "source_task_id": 13039,
+      "state_sha256": "9e4b06b7dc30aac864503f6314b6c52ff73e1d71501503f2392be4ada4dbe82e"
+    },
+    {
+      "rack_seed": 600000780,
+      "scenario": "bih_open",
+      "source": "v6",
+      "source_task_id": 13879,
+      "state_sha256": "79ca3870a756af7a7ac9d9fc16eb0df981385f8f9034bf14de881fae3d5a75d7"
+    },
+    {
+      "rack_seed": 600000210,
+      "scenario": "bih_open",
+      "source": "v6",
+      "source_task_id": 9777,
+      "state_sha256": "ba4bf7ad527c4f03aebb872fc1e80b51c242c64a894aabe716539fb572a83417"
+    },
+    {
+      "rack_seed": 600000589,
+      "scenario": "bih_open",
+      "source": "v6",
+      "source_task_id": 12367,
+      "state_sha256": "950bca55a0ecc781ee91cdf60db8becb15fa3b51714e968f985b35a8f0a89db9"
+    },
+    {
+      "rack_seed": 406428000,
+      "scenario": "bih_open",
+      "source": "v6",
+      "source_task_id": 5049,
+      "state_sha256": "68817c5a3081829ccfe7f5bff289a157869d1cc7d30a731034af9f786275ab4a"
+    },
+    {
+      "rack_seed": 600000763,
+      "scenario": "bih_open",
+      "source": "v6",
+      "source_task_id": 13655,
+      "state_sha256": "546f78aa288b28b8f0c8fa3341d018dc218463bf88acaa25ffb3be7b3c6043b1"
+    },
+    {
+      "rack_seed": 600000461,
+      "scenario": "bih_open",
+      "source": "v6",
+      "source_task_id": 11597,
+      "state_sha256": "319233a0c0bb6c73171776ba2e7b4550a6d40f0720e1e86d6d90b3fd3b01e63d"
+    },
+    {
+      "rack_seed": 405354000,
+      "scenario": "bih_solids",
+      "source": "v6",
+      "source_task_id": 475,
+      "state_sha256": "ef5973fc45946e3e0078e0ecd772bfa65db046d84953b50f8d42687541ad3fac"
+    },
+    {
+      "rack_seed": 600000209,
+      "scenario": "bih_solids",
+      "source": "v6",
+      "source_task_id": 10534,
+      "state_sha256": "2ed4f5324013c3170b9ec7b18bcca7cef73478b94c4090a2b84cb51045e27202"
+    },
+    {
+      "rack_seed": 600000257,
+      "scenario": "bih_solids",
+      "source": "v6",
+      "source_task_id": 11430,
+      "state_sha256": "88f77b4740fd57f12c7bff9809ff52e5941571de217687a05be207d136fbc488"
+    },
+    {
+      "rack_seed": 405292004,
+      "scenario": "bih_solids",
+      "source": "v6",
+      "source_task_id": 265,
+      "state_sha256": "6fd2107f6f533d90e73f267ee47c1f809ab8bff8173e35ce573232e81161cb7c"
+    },
+    {
+      "rack_seed": 405688000,
+      "scenario": "bih_solids",
+      "source": "v6",
+      "source_task_id": 1615,
+      "state_sha256": "86d7434a89f1efa5a6118817d797b1cfbdca92fe66caed6ef8c843137f03825c"
+    },
+    {
+      "rack_seed": 600000410,
+      "scenario": "bih_solids",
+      "source": "v6",
+      "source_task_id": 13782,
+      "state_sha256": "74f049dfc45ca502f2b1828fdae913ddcb9405eb8a861eea21c48c07f6e6a747"
+    },
+    {
+      "rack_seed": 600000223,
+      "scenario": "bih_solids",
+      "source": "v6",
+      "source_task_id": 10856,
+      "state_sha256": "3adad12533aa64b94ffd41ddcfaa346e891fea1cd6a135f6a2f2656c51f87a24"
+    },
+    {
+      "rack_seed": 600000111,
+      "scenario": "bih_solids",
+      "source": "v6",
+      "source_task_id": 8924,
+      "state_sha256": "354646e61364a94cd12cafe5c706f01061bd1afa7763d37ae5ecc9eb2e6c96cf"
+    },
+    {
+      "rack_seed": 600000348,
+      "scenario": "bih_stripes",
+      "source": "v6",
+      "source_task_id": 13657,
+      "state_sha256": "275f9831b064d3bcc3d1a1e47cd7be66f94a63cf2efe11058bf009ac120dbbdf"
+    },
+    {
+      "rack_seed": 407120000,
+      "scenario": "bih_stripes",
+      "source": "v6",
+      "source_task_id": 7121,
+      "state_sha256": "85364bbc58e4dd3cc34b5b33e2bff5f734b9cb47710bb4b2fcd779a83e2e1f41"
+    },
+    {
+      "rack_seed": 600000376,
+      "scenario": "bih_stripes",
+      "source": "v6",
+      "source_task_id": 14091,
+      "state_sha256": "193a64d279000a7678650c006084099018dd537455af7b86986adbf2cb9de7a6"
+    },
+    {
+      "rack_seed": 406098000,
+      "scenario": "bih_stripes",
+      "source": "v6",
+      "source_task_id": 3521,
+      "state_sha256": "c24642132bb220f86aa6505e77d976cb4ba5b543f96f50946224e2b2119ecfdb"
+    },
+    {
+      "rack_seed": 600000375,
+      "scenario": "bih_stripes",
+      "source": "v6",
+      "source_task_id": 14049,
+      "state_sha256": "4ff213ea1809bfb69e8ae63ee3295a90a05c1a0c0ca8d8d7616242a8dce67fc9"
+    },
+    {
+      "rack_seed": 405298000,
+      "scenario": "bih_stripes",
+      "source": "v6",
+      "source_task_id": 431,
+      "state_sha256": "a23d009c675e61f1c7974cf931c1819ae8a86602ff82b7b8bc4bfad8497ed6fd"
+    },
+    {
+      "rack_seed": 405566000,
+      "scenario": "bih_stripes",
+      "source": "v6",
+      "source_task_id": 1466,
+      "state_sha256": "9f834c5c4c19470dd294230024c6c5990aaaa3177af0c1f20051623a78dddcce"
+    },
+    {
+      "rack_seed": 405348000,
+      "scenario": "bih_stripes",
+      "source": "v6",
+      "source_task_id": 611,
+      "state_sha256": "c739618b619549e79a56beb32f762b1c57471b282dba73235c2d8e6f1665cd3b"
+    },
+    {
+      "rack_seed": 407018000,
+      "scenario": "hard_no_clear",
+      "source": "v6",
+      "source_task_id": 1677,
+      "state_sha256": "3403c617a90757af550d2b3c2d8f7273bfc9516a566179aadcd3a726e1732497"
+    },
+    {
+      "rack_seed": 600000125,
+      "scenario": "hard_no_clear",
+      "source": "v6",
+      "source_task_id": 2397,
+      "state_sha256": "45c1ae87cdba45c16d119bf4b1a50b4c18236887b9bd94edb2d354ee6ae158ee"
+    },
+    {
+      "rack_seed": 600001528,
+      "scenario": "hard_no_clear",
+      "source": "v6",
+      "source_task_id": 7242,
+      "state_sha256": "e8d7da48685092735c0c8bb02afe0179c5b8ef70a3b97a865092a4353124c73e"
+    },
+    {
+      "rack_seed": 600001473,
+      "scenario": "hard_no_clear",
+      "source": "v6",
+      "source_task_id": 7077,
+      "state_sha256": "613268ee25a4997da90dc865eace023aa4ef2d9c5c2d84f56ae5242f99a89c86"
+    },
+    {
+      "rack_seed": 600000199,
+      "scenario": "hard_no_clear",
+      "source": "v6",
+      "source_task_id": 2727,
+      "state_sha256": "08c4d8814cabc3ba8257edc6963741614e84587073e564514f2e031611221ef6"
+    },
+    {
+      "rack_seed": 600000273,
+      "scenario": "hard_no_clear",
+      "source": "v6",
+      "source_task_id": 2967,
+      "state_sha256": "110ef0ab8a32dc221dc4c740fb21ad8f7f7f19da80fa908c5619d56c6aef8f7a"
+    },
+    {
+      "rack_seed": 406292000,
+      "scenario": "hard_no_clear",
+      "source": "v6",
+      "source_task_id": 1077,
+      "state_sha256": "d0c213cb148081b42c25466169436c3cb2ea658a550865df8df0b107b74697cd"
+    },
+    {
+      "rack_seed": 600000517,
+      "scenario": "hard_no_clear",
+      "source": "v6",
+      "source_task_id": 3762,
+      "state_sha256": "f291ff904c71779606006dfa95ee26a72cca8735e6113205d8cad1174743b7f3"
+    },
+    {
+      "rack_seed": 405290000,
+      "scenario": "hard_cut",
+      "source": "v6",
+      "source_task_id": 688,
+      "state_sha256": "5de36a3984d0fb4cfebe792f179ac71a6ab848a515310b8dc6a3307da12db70a"
+    },
+    {
+      "rack_seed": 600000625,
+      "scenario": "hard_cut",
+      "source": "v6",
+      "source_task_id": 22047,
+      "state_sha256": "98091d18f64431706f9cd6e719044c663b27ccb8679527ad6fa163d62ade4541"
+    },
+    {
+      "rack_seed": 600000202,
+      "scenario": "hard_cut",
+      "source": "v6",
+      "source_task_id": 17643,
+      "state_sha256": "e1ef878403af86f91722fabbbfcd10362d33e31515b434cd025c5439ff948f3d"
+    },
+    {
+      "rack_seed": 600000126,
+      "scenario": "hard_cut",
+      "source": "v6",
+      "source_task_id": 16743,
+      "state_sha256": "0e2fac4b78bbf56ca9180e66385b5ecb4064100578d2c8094713d131d287cc93"
+    },
+    {
+      "rack_seed": 405562000,
+      "scenario": "hard_cut",
+      "source": "v6",
+      "source_task_id": 3058,
+      "state_sha256": "d753216f7b8dc4d7bf6f3b7776b53ea07ee583f5b7f1c0361ff2e08016c6a0a9"
+    },
+    {
+      "rack_seed": 405970000,
+      "scenario": "hard_cut",
+      "source": "v6",
+      "source_task_id": 6523,
+      "state_sha256": "9301ebe330977cbda4bec5584de6d57d0a2324e0e88ce7ebe29f1ff9fb7796d5"
+    },
+    {
+      "rack_seed": 600000027,
+      "scenario": "hard_cut",
+      "source": "v6",
+      "source_task_id": 15699,
+      "state_sha256": "68ab8dfa1d4c196df3cc308b0ceea651a3b1c3669651dbf8f603612839a7618a"
+    },
+    {
+      "rack_seed": 600000092,
+      "scenario": "hard_cut",
+      "source": "v6",
+      "source_task_id": 16437,
+      "state_sha256": "3c710e7afd38d816910a7cbafcac4944913ed77f741e7f7fa4e192dd70682417"
+    },
+    {
+      "rack_seed": 600000601,
+      "scenario": "break",
+      "source": "v6",
+      "source_task_id": 8913,
+      "state_sha256": "0a6b59836f99f5dbd3502ce312401913b12c07a1fd254a1ef9068c97f066ab04"
+    },
+    {
+      "rack_seed": 600000005,
+      "scenario": "break",
+      "source": "v6",
+      "source_task_id": 89,
+      "state_sha256": "e9cd85d1f9154153eb7780c90f827aa1d477828f9e7c6fef1e5d18038c13900b"
+    },
+    {
+      "rack_seed": 600000302,
+      "scenario": "break",
+      "source": "v6",
+      "source_task_id": 4544,
+      "state_sha256": "5121a3448b54955f5bd979060e8a227e289df394b5ca20e417ac6afb9ce57685"
+    },
+    {
+      "rack_seed": 600000667,
+      "scenario": "break",
+      "source": "v6",
+      "source_task_id": 9837,
+      "state_sha256": "2556946cd30bb6ab0ea779a86a0cc7052dbc18639cc76180b8d8f930cbbb3cd4"
+    },
+    {
+      "rack_seed": 600000730,
+      "scenario": "break",
+      "source": "v6",
+      "source_task_id": 10719,
+      "state_sha256": "79b1648de486558d61e8a56a138df2c5999dd29fa981b29baa9c98d240b0952a"
+    },
+    {
+      "rack_seed": 600000429,
+      "scenario": "break",
+      "source": "v6",
+      "source_task_id": 6449,
+      "state_sha256": "6bda767d01ae5bbf7fae7a7bf629deb59be528c1e7b219b05ea8f5ba1e54b415"
+    },
+    {
+      "rack_seed": 600000417,
+      "scenario": "break",
+      "source": "v6",
+      "source_task_id": 6269,
+      "state_sha256": "008d60d562c642b96dc5851608e7004a0bcf5f25255f410c9159a2a4091d6516"
+    },
+    {
+      "rack_seed": 600000555,
+      "scenario": "break",
+      "source": "v6",
+      "source_task_id": 8269,
+      "state_sha256": "0279d8efad41f44b76faeedfa52b4c389202a0c868fc46f0d1c59c2bb95d2295"
+    }
+  ],
+  "train_split_only": true,
+  "version": "diverse-v18-train-mining-v1"
+}

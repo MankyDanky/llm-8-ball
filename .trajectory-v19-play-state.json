@@ -1,0 +1,21 @@
+{
+  "deployment": {
+    "deployment_id": "dpy_ebf8889f6adb47908d434f812cc0a6de",
+    "test_model_slug": "eb19-ext-81b7ea9d601b"
+  },
+  "generation": 0,
+  "identity": {
+    "base_model_slug": "Qwen/Qwen3.6-35B-A3B",
+    "checkpoint_id": "cpt_ff4479c7-e765-4c12-bf24-a89ea3a74ade",
+    "checkpoint_step": 5,
+    "organization_key": "sf-hackathon",
+    "project_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+    "training_run_id": "trn_bf507f67e88d44cfa756f441167c1ae3"
+  },
+  "schema": 1,
+  "server": {
+    "pid": 11383,
+    "port": 8769,
+    "started": "Thu Nov 26 23:20:41 2026"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "bench_id": "bm_e4d6563996414d558cdf2d704682d348",
+  "budget_at_submit": {
+    "first_gate_posted_bill_credits": "1.31557859989999967",
+    "headroom_after_forward_holds_credits": null,
+    "pilot_training_posted_bill_credits": "0.6554915731583333",
+    "posted_ledger_drift_since_snapshot_credits": null,
+    "posted_ledger_not_subtracted_twice": true,
+    "posted_old_continuation_credits": "1.27527845835",
+    "posted_old_pilot_train_credits": "0.6554915731583333",
+    "posted_signal_eval_credits": "0.5781512546833334",
+    "protected_floor_credits": "517.3128",
+    "signal_bill_status": "posted",
+    "signal_eval_id": "evr_3b45c559a3d54d13a949568976b1ce94",
+    "stage_projection": {
+      "diagnostic_attempt_allowance": 6,
+      "native_unit_credits": "0.0009473119166666666",
+      "old_train_effective_unit_credits": "0.002455024618570536704119850187",
+      "optimizer_allowance_credits": "10",
+      "price_pad": "3",
+      "projected_stage_credits": "48.4400229544999972948",
+      "provider_dollar_or_rollout_autostop": false,
+      "stage_cap_credits": "50",
+      "train_attempt_allowance": 12800,
+      "validation_attempt_allowance": 720
+    },
+    "training_envelope_credits": "100",
+    "user_waived_wallet_quote": true,
+    "wallet_balance_credits": null,
+    "wallet_checked_at": null,
+    "wallet_mode": "user_waived"
+  },
+  "cloud_runtime_content_hash": "f65f4d39bdf0d130b947def348301b75ff853ae3ae8409beb2cbe84610ddb543",
+  "curriculum_sha256": "d9e18a33bef72439e90206b6b9ce370f07fbda6adf3c59b8dcb0138ae8150e2c",
+  "diagnostics": {
+    "v1:safety": {
+      "diagnostic_id": "bmd_639fe6d84cb143afb965d4ac25eb060a",
+      "last_start_error": "2026-11-27 05:13 UTC: provider HTTP 429 concurrency_limit_exceeded (5/5 active); no diagnostic run accepted",
+      "submitted": true
+    },
+    "v6:bih_solids": {
+      "diagnostic_id": "bmd_c6342305b4f9463e8236f15ee09cc240",
+      "submitted": true
+    },
+    "v6:break": {
+      "diagnostic_id": "bmd_3c926f6e099041759813eeac23df6367",
+      "submitted": true
+    },
+    "v6:broad_open": {
+      "diagnostic_id": "bmd_0091f3ad4c4045209409d06f8e170f96",
+      "submitted": true
+    },
+    "v6:broad_stripes": {
+      "diagnostic_id": "bmd_29d785e981e9460280bcc610e597d39d",
+      "submitted": true
+    },
+    "v6:eight_solids": {
+      "diagnostic_id": "bmd_15daba3e172f4b5ba8d4c347e4abb835",
+      "submitted": true
+    }
+  },
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "options_sha256": "ab5e73f86fc4cee9bed1f27921529af0b738b391dc5e64d3ff79cf75379aa80f",
+  "organization": "sf-hackathon",
+  "parent_checkpoint_id": "cpt_895e7d7b-9b0a-4bfd-b806-2a4e3d376684",
+  "profile": "pilot-v14-4096",
+  "project_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+  "runtime_sha256": "8b21f98c1e717bb30aade8749b4080627fdc2d000111e819ca88a7936ca85fed",
+  "signal_eval_id": "evr_3b45c559a3d54d13a949568976b1ce94",
+  "spec_name": "eight-ball-v19-EXPERIMENTAL-pilot20-pilot-v14-4096-dual-reward",
+  "training_run_id": "trn_bf507f67e88d44cfa756f441167c1ae3",
+  "upload_operation_id": "iop_7ca4c7096880c26b82fc3b43554e3641"
+}

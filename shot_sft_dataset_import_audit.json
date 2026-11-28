@@ -1,0 +1,173 @@
+{
+  "completed_optimizer_steps": 204,
+  "dataset_heldout_member_count_at_audit": 0,
+  "dataset_id": "dset_a17f586721ce6fe0c995996f921fdd3b",
+  "dataset_operation_id": "dso_ca839b53df1c43ab5676416d283e86bd",
+  "dataset_status_at_audit": "draft",
+  "dataset_train_member_count": 11726,
+  "extra_dataset_member_ids": [],
+  "first_missing_step_204_positive_created_at": "2026-11-26 04:21:25.014485+00:00",
+  "interpretation": "All 11 omissions are complete, clean reward-0.78 one-shot attempts in three trailing policy-step-204 task groups after the last imported positive attempt. The import operation reports no skips or source errors. The public SDK does not expose the internal source-attempt eligibility rule, so attribution to cancellation tail grouping is an inference, not a confirmed backend cause. Treat the native dataset's 11,726 members as authoritative.",
+  "last_imported_step_204_positive_created_at": "2026-11-26 04:21:18.428562+00:00",
+  "missing_by_task_id": {
+    "bmt_8f5df24476669ca4f116986971d4b3a4": 4,
+    "bmt_9c7a8277e0aaa64837b91d5056b4133a": 4,
+    "bmt_db9ce633236a13eb1b005cbc7b4193e1": 3
+  },
+  "missing_distinct_task_ids": 3,
+  "missing_trajectory_count": 11,
+  "missing_trajectory_rows": [
+    {
+      "created_at": "2026-11-26 04:21:25.014485+00:00",
+      "num_steps": 1,
+      "policy_step": 204,
+      "reward": 0.78,
+      "task_id": "bmt_8f5df24476669ca4f116986971d4b3a4",
+      "termination_reason": "ENV_DONE",
+      "trajectory_id": "traj_da34eacd40fc481eb051555227cd64de"
+    },
+    {
+      "created_at": "2026-11-26 04:21:25.015122+00:00",
+      "num_steps": 1,
+      "policy_step": 204,
+      "reward": 0.78,
+      "task_id": "bmt_8f5df24476669ca4f116986971d4b3a4",
+      "termination_reason": "ENV_DONE",
+      "trajectory_id": "traj_6db7ae3951714890a0b6f5472537cef5"
+    },
+    {
+      "created_at": "2026-11-26 04:21:25.016155+00:00",
+      "num_steps": 1,
+      "policy_step": 204,
+      "reward": 0.78,
+      "task_id": "bmt_8f5df24476669ca4f116986971d4b3a4",
+      "termination_reason": "ENV_DONE",
+      "trajectory_id": "traj_9ad25f812bb14c219c0d5b486c08b72f"
+    },
+    {
+      "created_at": "2026-11-26 04:21:25.024429+00:00",
+      "num_steps": 1,
+      "policy_step": 204,
+      "reward": 0.78,
+      "task_id": "bmt_8f5df24476669ca4f116986971d4b3a4",
+      "termination_reason": "ENV_DONE",
+      "trajectory_id": "traj_1256e78c616f467b98c2d56e32222c07"
+    },
+    {
+      "created_at": "2026-11-26 04:21:25.027901+00:00",
+      "num_steps": 1,
+      "policy_step": 204,
+      "reward": 0.78,
+      "task_id": "bmt_9c7a8277e0aaa64837b91d5056b4133a",
+      "termination_reason": "ENV_DONE",
+      "trajectory_id": "traj_c2edef50d04a4077826d110883da1909"
+    },
+    {
+      "created_at": "2026-11-26 04:21:25.028212+00:00",
+      "num_steps": 1,
+      "policy_step": 204,
+      "reward": 0.78,
+      "task_id": "bmt_9c7a8277e0aaa64837b91d5056b4133a",
+      "termination_reason": "ENV_DONE",
+      "trajectory_id": "traj_fabde18379424cde8dea275e81fdbbba"
+    },
+    {
+      "created_at": "2026-11-26 04:21:26.674242+00:00",
+      "num_steps": 1,
+      "policy_step": 204,
+      "reward": 0.78,
+      "task_id": "bmt_9c7a8277e0aaa64837b91d5056b4133a",
+      "termination_reason": "ENV_DONE",
+      "trajectory_id": "traj_b33e8b36e3f54ae38d0426795b4188dd"
+    },
+    {
+      "created_at": "2026-11-26 04:21:30.559800+00:00",
+      "num_steps": 1,
+      "policy_step": 204,
+      "reward": 0.78,
+      "task_id": "bmt_9c7a8277e0aaa64837b91d5056b4133a",
+      "termination_reason": "ENV_DONE",
+      "trajectory_id": "traj_b5e7a2eb551c4c329b9627dff509c0b6"
+    },
+    {
+      "created_at": "2026-11-26 04:21:35.990588+00:00",
+      "num_steps": 1,
+      "policy_step": 204,
+      "reward": 0.78,
+      "task_id": "bmt_db9ce633236a13eb1b005cbc7b4193e1",
+      "termination_reason": "ENV_DONE",
+      "trajectory_id": "traj_b0dd1b8d4faa4f48b91a518f27305c79"
+    },
+    {
+      "created_at": "2026-11-26 04:21:35.993881+00:00",
+      "num_steps": 1,
+      "policy_step": 204,
+      "reward": 0.78,
+      "task_id": "bmt_db9ce633236a13eb1b005cbc7b4193e1",
+      "termination_reason": "ENV_DONE",
+      "trajectory_id": "traj_d85763204b54492d9f1702486c6ba8ae"
+    },
+    {
+      "created_at": "2026-11-26 04:21:35.998728+00:00",
+      "num_steps": 1,
+      "policy_step": 204,
+      "reward": 0.78,
+      "task_id": "bmt_db9ce633236a13eb1b005cbc7b4193e1",
+      "termination_reason": "ENV_DONE",
+      "trajectory_id": "traj_82e13712502b45dcb6ffbc580a7f4488"
+    }
+  ],
+  "native_eligible_trajectory_count": 11737,
+  "native_reward_threshold": 0.78,
+  "operation_added_count": 11726,
+  "operation_skipped_count": 0,
+  "operation_source_errors": [],
+  "operation_status": "succeeded",
+  "source_run_status": "cancelled",
+  "source_training_run_id": "trn_189a30e22e514d4585641b085ca1e786",
+  "step_204_imported_positive_count": 40,
+  "step_204_native_positive_count": 51,
+  "step_204_native_summary": {
+    "all_failed_groups": 1,
+    "all_success_groups": 1,
+    "avg_sandbox_start_seconds": 0.533510457943925,
+    "avg_sandbox_teardown_seconds": 0.3963281401869158,
+    "avg_tokens": 89.3551401869159,
+    "avg_turns": 1.0,
+    "completed_count": 107,
+    "completed_groups": 19,
+    "correct_count": 4,
+    "discarded_groups": 4,
+    "error_count": 0,
+    "group_count": 27,
+    "incomplete_count": 0,
+    "incorrect_count": 7,
+    "max_tokens": 113,
+    "max_turns": 1,
+    "min_tokens": 82,
+    "min_turns": 1,
+    "no_signal_groups": 15,
+    "p25_tokens": 84.0,
+    "p25_turns": 1.0,
+    "p50_tokens": 84.0,
+    "p50_turns": 1.0,
+    "p75_tokens": 86.0,
+    "p75_turns": 1.0,
+    "partial_count": 72,
+    "pending_groups": 0,
+    "settled": true,
+    "stale_groups": 0,
+    "step": 204,
+    "termination_reasons": {
+      "CANCELLED": 24,
+      "ENV_DONE": 83
+    },
+    "tool_failure_count": 0,
+    "tool_failure_exec_count": 0,
+    "tool_failure_parse_count": 0,
+    "tool_failure_unk_count": 0,
+    "trajectory_count": 107,
+    "used_groups": 0
+  },
+  "version": "shot-sft-dataset-import-audit-v1"
+}

@@ -1,0 +1,52 @@
+{
+  "bench_id": "bm_55f734a3e9d34ff1afccc161c7d7fc20",
+  "budget_quote": {
+    "decisive_screen_hold_credits": "5",
+    "first_gate_posted_bill_credits": "1.31557859989999967",
+    "fresh_wallet_credits": "536.38",
+    "parallel_mining_hold_credits": "4",
+    "pilot_posted_bill_credits": "0.6554915731583333",
+    "protected_floor_plus_new_hold_credits": "517.3128",
+    "provider_dollar_autostop": false,
+    "snapshot_posted_ledger_drift_credits": "1.64582505406663",
+    "v18_hold_record": {
+      "combined_forward_floor_credits": "517.3128",
+      "hold_credits": "5",
+      "ledger_sha256": "904683604e7d9879fec594a74e899c7fa0c014903ff0caf04c0a5c70cbca7e4c",
+      "mining_hold_credits": "4",
+      "screen": "v18-full1608"
+    },
+    "wallet_checked_at_utc": "2026-11-27T03:25:20Z",
+    "wallet_mode": "bounded_snapshot"
+  },
+  "checkpoint_id": "cpt_895e7d7b-9b0a-4bfd-b806-2a4e3d376684",
+  "cloud_runtime_content_hash": "ced9e22f02d85b216ace5bd09397ff61bf44c2ea884d76bcf6764a8223befc02",
+  "diagnostics": {
+    "v1/safety": {
+      "diagnostic_id": "bmd_dbe3b764d1694fb3ade57b53b5cc2577",
+      "submitted": true
+    },
+    "v6/bih_solids": {
+      "diagnostic_id": "bmd_5026f8d963af4e1fbeebae31ff812779",
+      "submitted": true
+    },
+    "v6/break": {
+      "diagnostic_id": "bmd_46a994c99c2141b684dd739942f79b6e",
+      "submitted": true
+    },
+    "v6/broad_open": {
+      "diagnostic_id": "bmd_a2c8c1a80d5d4ba6baf026b4a71f8fb9",
+      "submitted": true
+    }
+  },
+  "eval_id": "evr_3b45c559a3d54d13a949568976b1ce94",
+  "eval_submitted": true,
+  "manifest_sha256": "451f750c5ad23750b8a41c6351375b71bd1863657c1306821e6e7e01acb778f7",
+  "mode": "full1608",
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "organization": "sf-hackathon",
+  "profile": "pilot-v14-4096",
+  "project_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+  "runtime_sha256": "c53d37b048a57d7a25aac41af6118c5f9f92fff392c69d9cd77108a4209015cd",
+  "spec_name": "eight-ball-v18-full1608-pilot-v14-4096-fixed-prompt-v2"
+}

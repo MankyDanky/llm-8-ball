@@ -1,0 +1,12 @@
+{
+  "bench_id": "bm_d8d99b64d0944de78d49c3d0f2a976b5",
+  "full": {
+    "claude": "evr_082271bc6c314fe5b2514f7d063398e5",
+    "gpt": "evr_f21c9e275bdb42fb90af3ebe0820e2b7"
+  },
+  "runtime_sha256": "7fbf94a50ec76e13eff2b8b188bcff12797fadedb94339e05da8f44a26889c33",
+  "smoke": {
+    "claude": "evr_6f4d5392ff644e5aa709644ff711b1a8",
+    "gpt": "evr_4c8c94a61b1d4d4cbe661da901ae4eb3"
+  }
+}

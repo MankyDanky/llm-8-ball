@@ -1,0 +1,112 @@
+{
+  "operations": {
+    "7a15a39bd176aba253347f2ed1dcf3d12d497bf65e60edcda240a6c1fc92c830": {
+      "idempotency_key": "f0aa61fd-51a6-5621-a1c2-5ae21f59f9a5",
+      "request": {
+        "bench_id": "bm_fb74c5ea00734c2090fb1146825b1974",
+        "checkpoint_id": "cpt_da082c1f-1f08-4f9b-9790-4f4a1e67a009",
+        "kind": "eval",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "project": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "role": "candidate",
+        "selected_candidate_checkpoint_id": "cpt_da082c1f-1f08-4f9b-9790-4f4a1e67a009",
+        "task_count": 800,
+        "task_split": "test"
+      },
+      "run_id": "evr_e65462c871924e96835514d295ad3013"
+    },
+    "7f44284737063f170b290fe938228d99a2c5c18f7b04fd585055f8a0f7f3f33b": {
+      "diagnostic_id": "bmd_63155178c14b42469f435e6d453ec0ce",
+      "idempotency_key": "d9e67886-6685-54f3-85d2-57bf6826c479",
+      "request": {
+        "episode_id": 1,
+        "kind": "diagnostic",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "runtime_digest": "3adff4d8cd0b59e29e63a4e805005007c1a23783a5a76d18e9fde0230eb3fb0d",
+        "seat": 1
+      },
+      "submitted": true
+    },
+    "86c6da7f073ea3cace01226031811180431dc8056f1a85a5fc7d53a18f0d05e0": {
+      "bench_id": "bm_fb74c5ea00734c2090fb1146825b1974",
+      "idempotency_key": "efa64aad-143f-59b9-a8c8-37cff4f2ad37",
+      "operation_id": "iop_8e71605aa86bf6469d689b5bff75866f",
+      "request": {
+        "kind": "upload",
+        "opponent_deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+        "project": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "runtime_digest": "3adff4d8cd0b59e29e63a4e805005007c1a23783a5a76d18e9fde0230eb3fb0d",
+        "spec_name": "eight-ball-step75-replication-v12",
+        "test_games": 800
+      }
+    },
+    "a0065a030d80338ce119572a1afccbfd74e2d0d170e931fc916f03452e31039a": {
+      "diagnostic_id": "bmd_28b8087def20403fbbb57eb2ea86c054",
+      "idempotency_key": "086fad3b-f00a-51d5-8b5b-8e50ccc78486",
+      "request": {
+        "episode_id": 0,
+        "kind": "diagnostic",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "runtime_digest": "3adff4d8cd0b59e29e63a4e805005007c1a23783a5a76d18e9fde0230eb3fb0d",
+        "seat": 0
+      },
+      "submitted": true
+    },
+    "d1e1fe966b982045a2c01317c46b0e7a8d422bf33dbc7fe88043f450b50bab30": {
+      "idempotency_key": "74c9a679-900e-5ab4-b8d1-fd35d6ca8bd4",
+      "request": {
+        "bench_id": "bm_fb74c5ea00734c2090fb1146825b1974",
+        "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+        "kind": "eval",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "project": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "role": "baseline",
+        "selected_candidate_checkpoint_id": "cpt_da082c1f-1f08-4f9b-9790-4f4a1e67a009",
+        "task_count": 800,
+        "task_split": "test"
+      },
+      "run_id": "evr_8b6f59ec1cbe43938353309539310ce8"
+    }
+  },
+  "selection": {
+    "bench_id": "bm_fb74c5ea00734c2090fb1146825b1974",
+    "checkpoint_id": "cpt_da082c1f-1f08-4f9b-9790-4f4a1e67a009",
+    "runtime_digest": "3adff4d8cd0b59e29e63a4e805005007c1a23783a5a76d18e9fde0230eb3fb0d",
+    "training_id": "trn_8926f7ec50144e02932b402d21edb59b"
+  },
+  "specs": {
+    "3adff4d8cd0b59e29e63a4e805005007c1a23783a5a76d18e9fde0230eb3fb0d": "bm_fb74c5ea00734c2090fb1146825b1974"
+  }
+}

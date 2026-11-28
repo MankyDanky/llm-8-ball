@@ -1,0 +1,364 @@
+{
+  "operations": {
+    "0cb237b4faede99a9df52c070cd0fbfd367a7f667e6e88f0910fcfcc76c817e7": {
+      "idempotency_key": "b1e4aa9e-597b-529f-a487-56b30b815c90",
+      "request": {
+        "baseline_id": "evr_2775d94a30d548f79afc0c0f8255f7ae",
+        "bench_id": "bm_d5831492faad42eaa835ab8882005c89",
+        "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+        "kind": "train",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "algorithm": "gspo",
+          "batch_size": 4,
+          "group_size": 4,
+          "learning_rate": 3e-05,
+          "load_weights_only": true,
+          "lr_hold_steps": 8,
+          "lr_warmup_steps": 2,
+          "max_concurrent_trajectories": 20,
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "num_steps": 10,
+          "reasoning_effort": "off",
+          "temperature": 1.0,
+          "trajectory_timeout_seconds": 7200,
+          "val_interval_steps": 5,
+          "val_max_output_tokens_per_trajectory": 81920,
+          "val_max_output_tokens_per_turn": 1024,
+          "val_max_turns_per_trajectory": 200,
+          "val_num_tasks": 80,
+          "val_reasoning_effort": "off",
+          "val_temperature": 0.0,
+          "val_trajectory_timeout_seconds": 7200
+        },
+        "project": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "replicate": "primary",
+        "source_training_id": "trn_6ccf4637e4cf4695a86fa98d10de3278"
+      },
+      "run_id": "trn_319541067e8a401d80bb23f64092e358"
+    },
+    "187b646df9b05c89f2280284a597234699e70472c5a5e4a276c5c05643e5111e": {
+      "idempotency_key": "e8e45b6f-9763-5baa-afd0-82a9dc65a807",
+      "request": {
+        "bench_id": "bm_d5831492faad42eaa835ab8882005c89",
+        "checkpoint_id": "cpt_137844ee-fc0f-412b-ac06-8cf4ece978f8",
+        "kind": "eval",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "project": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "replicate": "primary"
+      },
+      "run_id": "evr_90398a430677474c82c31e7595b6fb56"
+    },
+    "1ae02e49b5819927561e5201d9b3e18bf68cc697e72db6a21f6ee67fdca00b01": {
+      "diagnostic_id": "bmd_4386e5db0afe48d7939da5fedf0007aa",
+      "idempotency_key": "700e8cfd-497a-5076-a6a3-1b2712b4beb1",
+      "request": {
+        "episode_id": 14,
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "opponent": "step150",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "primary",
+        "seat": 0,
+        "spec": {
+          "runtime_digest": "7be4847994990f99afd1deb290d33c45a9398ff0947de48fd94e935f4bf783b6",
+          "search_simulations": 24,
+          "step150_deployment_id": "dpy_985a08d1b4364e8a88cc9fe3659bc532",
+          "step49_deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+          "test_games": 80,
+          "train_games": 1000
+        },
+        "split": "train"
+      },
+      "submitted": true
+    },
+    "1b3aef8529dd5497a53d5d28cd1bf072d257acb15e0ef89a5c322e1ce9a40ec7": {
+      "bench_id": "bm_d5831492faad42eaa835ab8882005c89",
+      "idempotency_key": "a0289239-20e7-59d4-b17c-e8a68c1439d6",
+      "operation_id": "iop_e597b4bec3ea083975aa25d112eb7288",
+      "request": {
+        "kind": "upload",
+        "project": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "spec": {
+          "runtime_digest": "7be4847994990f99afd1deb290d33c45a9398ff0947de48fd94e935f4bf783b6",
+          "search_simulations": 24,
+          "step150_deployment_id": "dpy_985a08d1b4364e8a88cc9fe3659bc532",
+          "step49_deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+          "test_games": 80,
+          "train_games": 1000
+        }
+      }
+    },
+    "26fbd43b884631ee96bd74d5f174f0fe19c0832544a988052e7de4876fdcc016": {
+      "idempotency_key": "2745b702-e5d5-52bd-874c-75f7ede63a29",
+      "request": {
+        "bench_id": "bm_d5831492faad42eaa835ab8882005c89",
+        "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+        "kind": "eval",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "project": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "replicate": "primary"
+      },
+      "run_id": "evr_2775d94a30d548f79afc0c0f8255f7ae"
+    },
+    "43681aa3953d50954df5ba742c4d92a572131bf5b52cff79f3fceab1c6633f90": {
+      "diagnostic_id": "bmd_fd1927b1a41b4224bdfe65078401b2fb",
+      "idempotency_key": "ee5b44cf-87b3-5735-b915-58bcae453987",
+      "request": {
+        "episode_id": 1,
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "opponent": "step49",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "primary",
+        "seat": 1,
+        "spec": {
+          "runtime_digest": "7be4847994990f99afd1deb290d33c45a9398ff0947de48fd94e935f4bf783b6",
+          "search_simulations": 24,
+          "step150_deployment_id": "dpy_985a08d1b4364e8a88cc9fe3659bc532",
+          "step49_deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+          "test_games": 80,
+          "train_games": 1000
+        },
+        "split": "test"
+      },
+      "submitted": true
+    },
+    "5fd05a97193c97be7d7ca79c6bf6193f4fb3bdb776443edc849462af7703ebee": {
+      "diagnostic_id": "bmd_7b8dd148d37f465ca371eb2ae6615d96",
+      "idempotency_key": "507e11f9-2e1c-59b7-a0b7-7c2fddcafddc",
+      "request": {
+        "episode_id": 1,
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "opponent": "step49",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "primary",
+        "seat": 1,
+        "spec": {
+          "runtime_digest": "7be4847994990f99afd1deb290d33c45a9398ff0947de48fd94e935f4bf783b6",
+          "search_simulations": 24,
+          "step150_deployment_id": "dpy_985a08d1b4364e8a88cc9fe3659bc532",
+          "step49_deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+          "test_games": 80,
+          "train_games": 1000
+        },
+        "split": "train"
+      },
+      "submitted": true
+    },
+    "947ccc246229fd2411d6390a4a2bb7cbf4287a25a177a4cff0e3ea11f1249606": {
+      "diagnostic_id": "bmd_768329fb1a234a3585360b4eceeccb6d",
+      "idempotency_key": "5e6f4f72-78a2-5ed8-aaa0-68f1ee99fcb9",
+      "request": {
+        "episode_id": 4,
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "opponent": "physics",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "primary",
+        "seat": 0,
+        "spec": {
+          "runtime_digest": "7be4847994990f99afd1deb290d33c45a9398ff0947de48fd94e935f4bf783b6",
+          "search_simulations": 24,
+          "step150_deployment_id": "dpy_985a08d1b4364e8a88cc9fe3659bc532",
+          "step49_deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+          "test_games": 80,
+          "train_games": 1000
+        },
+        "split": "train"
+      },
+      "submitted": true
+    },
+    "9f59f048035d89982f99bbbda8a4a0c6b2f640f467a10cfd212758b52d41df79": {
+      "diagnostic_id": "bmd_5e07a1c2e74d46cabf8271e7b7b53c60",
+      "idempotency_key": "057ae52a-8a5d-5f48-9271-dffde59996f2",
+      "last_error": "concurrency_limit_exceeded",
+      "request": {
+        "episode_id": 5,
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "opponent": "physics",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "primary",
+        "seat": 1,
+        "spec": {
+          "runtime_digest": "7be4847994990f99afd1deb290d33c45a9398ff0947de48fd94e935f4bf783b6",
+          "search_simulations": 24,
+          "step150_deployment_id": "dpy_985a08d1b4364e8a88cc9fe3659bc532",
+          "step49_deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+          "test_games": 80,
+          "train_games": 1000
+        },
+        "split": "train"
+      },
+      "submitted": true
+    },
+    "d7bac8c45671dd9ce5db56325725a7e7f86b9b87941a66d01fce46cf82d6619e": {
+      "diagnostic_id": "bmd_ae5068b95dbe423cbfde9724227ab2f6",
+      "idempotency_key": "cb10aaaa-eaa5-51a8-aa7e-6c1f326a243a",
+      "request": {
+        "episode_id": 15,
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "opponent": "step150",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "primary",
+        "seat": 1,
+        "spec": {
+          "runtime_digest": "7be4847994990f99afd1deb290d33c45a9398ff0947de48fd94e935f4bf783b6",
+          "search_simulations": 24,
+          "step150_deployment_id": "dpy_985a08d1b4364e8a88cc9fe3659bc532",
+          "step49_deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+          "test_games": 80,
+          "train_games": 1000
+        },
+        "split": "train"
+      },
+      "submitted": true
+    },
+    "df798ca5e154bdea8c32ba0436f2960c2044a102e8d209b65982fb31ecf3a6bf": {
+      "diagnostic_id": "bmd_99fd07127b234b7a898bfb3eae3e9dc4",
+      "idempotency_key": "849b905c-35cb-540d-bc31-f36fc1a7f7c1",
+      "request": {
+        "episode_id": 0,
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "opponent": "step49",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "primary",
+        "seat": 0,
+        "spec": {
+          "runtime_digest": "7be4847994990f99afd1deb290d33c45a9398ff0947de48fd94e935f4bf783b6",
+          "search_simulations": 24,
+          "step150_deployment_id": "dpy_985a08d1b4364e8a88cc9fe3659bc532",
+          "step49_deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+          "test_games": 80,
+          "train_games": 1000
+        },
+        "split": "train"
+      },
+      "submitted": true
+    },
+    "e6cf6ff2997f7a08aef01a410e31298e3a489aa92cc95b72b1158c9a99a292b5": {
+      "idempotency_key": "eff14360-51f1-5a0f-9ed3-5c2121c8b4f3",
+      "request": {
+        "bench_id": "bm_d5831492faad42eaa835ab8882005c89",
+        "checkpoint_id": "cpt_345b3971-66c6-4705-aa92-55a8539e3278",
+        "kind": "eval",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "project": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "replicate": "primary"
+      },
+      "run_id": "evr_643a49aece00440f89ede31d488a2323"
+    },
+    "fc2bfea8f39b7a3c809e98a3368d6d3d742675e7b3fd6196ae2e74fb964aa2f7": {
+      "diagnostic_id": "bmd_658ad4528ff247acbdd9a264835571e0",
+      "idempotency_key": "30125a90-b628-56d2-8fab-6b2799edd167",
+      "request": {
+        "episode_id": 0,
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "opponent": "step49",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "primary",
+        "seat": 0,
+        "spec": {
+          "runtime_digest": "7be4847994990f99afd1deb290d33c45a9398ff0947de48fd94e935f4bf783b6",
+          "search_simulations": 24,
+          "step150_deployment_id": "dpy_985a08d1b4364e8a88cc9fe3659bc532",
+          "step49_deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+          "test_games": 80,
+          "train_games": 1000
+        },
+        "split": "test"
+      },
+      "submitted": true
+    }
+  },
+  "specs": {
+    "007f7eb66d037288fe0161db5cefa79ace64e47d13af4bf2851096d0c02845da": "bm_d5831492faad42eaa835ab8882005c89"
+  }
+}

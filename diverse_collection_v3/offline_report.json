@@ -1,0 +1,950 @@
+{
+  "limitations": [
+    "Clean-shot winner dominance does not prove model skill gain; first-shot fouls are zero and their frozen continuations are replayed only offline.",
+    "Only witness-selected actions were replayed; native model-sample yield is unknown.",
+    "A fixed search24 continuation is not a calibrated human-opponent win probability."
+  ],
+  "protocol": "offline-game-dominant-foul-guard-reward-v2",
+  "rows": [
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 12,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.021179,
+          "tactical_reward": 0.21179
+        },
+        "witness": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 11,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.079241,
+          "tactical_reward": 0.792412
+        }
+      },
+      "ordering": "same_winner",
+      "scenario": "safety",
+      "split": "train",
+      "task_id": 1
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 5,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.943452,
+          "tactical_reward": 0.434524
+        },
+        "witness": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 3,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.084736,
+          "tactical_reward": 0.847356
+        }
+      },
+      "ordering": "agrees",
+      "scenario": "position",
+      "split": "train",
+      "task_id": 2
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 10,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.072745,
+          "tactical_reward": 0.727446
+        },
+        "witness": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 12,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.969626,
+          "tactical_reward": 0.696256
+        }
+      },
+      "ordering": "agrees",
+      "scenario": "safety",
+      "split": "train",
+      "task_id": 4
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 11,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.947978,
+          "tactical_reward": 0.479782
+        },
+        "witness": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 11,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.05791,
+          "tactical_reward": 0.579098
+        }
+      },
+      "ordering": "agrees",
+      "scenario": "position",
+      "split": "train",
+      "task_id": 5
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 4,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.985857,
+          "tactical_reward": 0.858573
+        },
+        "witness": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 6,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.977791,
+          "tactical_reward": 0.777908
+        }
+      },
+      "ordering": "same_winner",
+      "scenario": "safety",
+      "split": "train",
+      "task_id": 7
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 8,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.957631,
+          "tactical_reward": 0.576308
+        },
+        "witness": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 9,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.066752,
+          "tactical_reward": 0.667518
+        }
+      },
+      "ordering": "agrees",
+      "scenario": "position",
+      "split": "train",
+      "task_id": 8
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": false,
+          "first_foul": true,
+          "frozen_continuation_followup_shots": 4,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "first_shot_foul",
+          "graded_continuation_outcome": null,
+          "hybrid_reward": 0.0,
+          "tactical_reward": 0.0
+        },
+        "witness": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 4,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.054546,
+          "tactical_reward": 0.545456
+        }
+      },
+      "ordering": "same_winner",
+      "scenario": "safety",
+      "split": "train",
+      "task_id": 10
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 10,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.957359,
+          "tactical_reward": 0.573587
+        },
+        "witness": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 11,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.075268,
+          "tactical_reward": 0.752679
+        }
+      },
+      "ordering": "agrees",
+      "scenario": "position",
+      "split": "train",
+      "task_id": 11
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": true,
+          "first_foul": true,
+          "frozen_continuation_followup_shots": 5,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "first_shot_foul",
+          "graded_continuation_outcome": null,
+          "hybrid_reward": 0.0,
+          "tactical_reward": 0.0
+        },
+        "witness": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 7,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.951948,
+          "tactical_reward": 0.519475
+        }
+      },
+      "ordering": "same_winner",
+      "scenario": "safety",
+      "split": "train",
+      "task_id": 13
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 7,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.058801,
+          "tactical_reward": 0.588006
+        },
+        "witness": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 8,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.96974,
+          "tactical_reward": 0.697398
+        }
+      },
+      "ordering": "agrees",
+      "scenario": "position",
+      "split": "train",
+      "task_id": 14
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": true,
+          "first_foul": true,
+          "frozen_continuation_followup_shots": 4,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "first_shot_foul",
+          "graded_continuation_outcome": null,
+          "hybrid_reward": 0.0,
+          "tactical_reward": 0.0
+        },
+        "witness": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 3,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.967703,
+          "tactical_reward": 0.677033
+        }
+      },
+      "ordering": "same_winner",
+      "scenario": "safety",
+      "split": "train",
+      "task_id": 16
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 10,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.056298,
+          "tactical_reward": 0.562983
+        },
+        "witness": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 11,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.066377,
+          "tactical_reward": 0.663775
+        }
+      },
+      "ordering": "same_winner",
+      "scenario": "position",
+      "split": "train",
+      "task_id": 17
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 5,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.968199,
+          "tactical_reward": 0.681994
+        },
+        "witness": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 5,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.055187,
+          "tactical_reward": 0.551871
+        }
+      },
+      "ordering": "agrees",
+      "scenario": "safety",
+      "split": "train",
+      "task_id": 19
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 8,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.058511,
+          "tactical_reward": 0.585114
+        },
+        "witness": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 6,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.96804,
+          "tactical_reward": 0.680401
+        }
+      },
+      "ordering": "agrees",
+      "scenario": "position",
+      "split": "train",
+      "task_id": 20
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 12,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.034045,
+          "tactical_reward": 0.340451
+        },
+        "witness": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 9,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.059966,
+          "tactical_reward": 0.59966
+        }
+      },
+      "ordering": "same_winner",
+      "scenario": "safety",
+      "split": "train",
+      "task_id": 22
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 8,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.057048,
+          "tactical_reward": 0.570478
+        },
+        "witness": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 4,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.074703,
+          "tactical_reward": 0.747033
+        }
+      },
+      "ordering": "same_winner",
+      "scenario": "position",
+      "split": "train",
+      "task_id": 23
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 6,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.986428,
+          "tactical_reward": 0.864279
+        },
+        "witness": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 9,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.085928,
+          "tactical_reward": 0.859282
+        }
+      },
+      "ordering": "agrees",
+      "scenario": "safety",
+      "split": "train",
+      "task_id": 25
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 5,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.053333,
+          "tactical_reward": 0.533335
+        },
+        "witness": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 7,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.066649,
+          "tactical_reward": 0.66649
+        }
+      },
+      "ordering": "same_winner",
+      "scenario": "position",
+      "split": "train",
+      "task_id": 26
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 9,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.969487,
+          "tactical_reward": 0.694866
+        },
+        "witness": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 9,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.963891,
+          "tactical_reward": 0.638911
+        }
+      },
+      "ordering": "same_winner",
+      "scenario": "safety",
+      "split": "train",
+      "task_id": 28
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 8,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.960006,
+          "tactical_reward": 0.600064
+        },
+        "witness": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 10,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.976119,
+          "tactical_reward": 0.761188
+        }
+      },
+      "ordering": "same_winner",
+      "scenario": "position",
+      "split": "train",
+      "task_id": 29
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 11,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.948215,
+          "tactical_reward": 0.482148
+        },
+        "witness": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 10,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.994,
+          "tactical_reward": 0.94
+        }
+      },
+      "ordering": "same_winner",
+      "scenario": "safety",
+      "split": "train",
+      "task_id": 31
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 11,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.964942,
+          "tactical_reward": 0.649416
+        },
+        "witness": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 9,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.073932,
+          "tactical_reward": 0.739316
+        }
+      },
+      "ordering": "agrees",
+      "scenario": "position",
+      "split": "train",
+      "task_id": 32
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": false,
+          "first_foul": true,
+          "frozen_continuation_followup_shots": 4,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "first_shot_foul",
+          "graded_continuation_outcome": null,
+          "hybrid_reward": 0.0,
+          "tactical_reward": 0.0
+        },
+        "witness": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 6,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.962769,
+          "tactical_reward": 0.627687
+        }
+      },
+      "ordering": "agrees",
+      "scenario": "safety",
+      "split": "train",
+      "task_id": 34
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 12,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.953273,
+          "tactical_reward": 0.532726
+        },
+        "witness": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 7,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.080726,
+          "tactical_reward": 0.807256
+        }
+      },
+      "ordering": "agrees",
+      "scenario": "position",
+      "split": "train",
+      "task_id": 35
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 6,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.916984,
+          "tactical_reward": 0.169843
+        },
+        "witness": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 3,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.952982,
+          "tactical_reward": 0.529818
+        }
+      },
+      "ordering": "same_winner",
+      "scenario": "safety",
+      "split": "test",
+      "task_id": 1
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 2,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.049795,
+          "tactical_reward": 0.497946
+        },
+        "witness": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 2,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.96908,
+          "tactical_reward": 0.690802
+        }
+      },
+      "ordering": "agrees",
+      "scenario": "position",
+      "split": "test",
+      "task_id": 2
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 9,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.08392,
+          "tactical_reward": 0.839199
+        },
+        "witness": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 11,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.983202,
+          "tactical_reward": 0.832018
+        }
+      },
+      "ordering": "agrees",
+      "scenario": "safety",
+      "split": "test",
+      "task_id": 4
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 12,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.057139,
+          "tactical_reward": 0.571394
+        },
+        "witness": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 14,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.965962,
+          "tactical_reward": 0.659617
+        }
+      },
+      "ordering": "agrees",
+      "scenario": "position",
+      "split": "test",
+      "task_id": 5
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": true,
+          "first_foul": true,
+          "frozen_continuation_followup_shots": 9,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "first_shot_foul",
+          "graded_continuation_outcome": null,
+          "hybrid_reward": 0.0,
+          "tactical_reward": 0.0
+        },
+        "witness": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 11,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.953646,
+          "tactical_reward": 0.536462
+        }
+      },
+      "ordering": "same_winner",
+      "scenario": "safety",
+      "split": "test",
+      "task_id": 7
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 9,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.959359,
+          "tactical_reward": 0.593593
+        },
+        "witness": {
+          "actor_win": true,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 5,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 1.0,
+          "hybrid_reward": 0.97734,
+          "tactical_reward": 0.773402
+        }
+      },
+      "ordering": "same_winner",
+      "scenario": "position",
+      "split": "test",
+      "task_id": 8
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": true,
+          "first_foul": true,
+          "frozen_continuation_followup_shots": 4,
+          "frozen_continuation_winner": 0,
+          "grade_kind": "first_shot_foul",
+          "graded_continuation_outcome": null,
+          "hybrid_reward": 0.0,
+          "tactical_reward": 0.0
+        },
+        "witness": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 7,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.060262,
+          "tactical_reward": 0.602618
+        }
+      },
+      "ordering": "disagrees",
+      "scenario": "safety",
+      "split": "test",
+      "task_id": 10
+    },
+    {
+      "arms": {
+        "counterfactual": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 7,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.062476,
+          "tactical_reward": 0.624762
+        },
+        "witness": {
+          "actor_win": false,
+          "first_foul": false,
+          "frozen_continuation_followup_shots": 7,
+          "frozen_continuation_winner": 1,
+          "grade_kind": "continued_game",
+          "graded_continuation_outcome": 0.0,
+          "hybrid_reward": 0.071917,
+          "tactical_reward": 0.719173
+        }
+      },
+      "ordering": "same_winner",
+      "scenario": "position",
+      "split": "test",
+      "task_id": 11
+    }
+  ],
+  "source_full_game_report": "diverse_collection_v2/game_alignment_search24_report.json",
+  "summary": {
+    "all": {
+      "clean_different_winner_ordered": 14,
+      "clean_different_winner_pairs": 14,
+      "first_shot_foul_actor_win_arms": 4,
+      "first_shot_foul_arms": 6,
+      "ordering": {
+        "agrees": 15,
+        "disagrees": 1,
+        "same_winner": 16
+      },
+      "pairs": 32,
+      "same_winner_material_gap_ge_002": 8,
+      "same_winner_mean_reward_gap": 0.199491
+    },
+    "position": {
+      "clean_different_winner_ordered": 10,
+      "clean_different_winner_pairs": 10,
+      "first_shot_foul_actor_win_arms": 0,
+      "first_shot_foul_arms": 0,
+      "ordering": {
+        "agrees": 10,
+        "same_winner": 6
+      },
+      "pairs": 16,
+      "same_winner_material_gap_ge_002": 0,
+      "same_winner_mean_reward_gap": 0.014097
+    },
+    "safety": {
+      "clean_different_winner_ordered": 4,
+      "clean_different_winner_pairs": 4,
+      "first_shot_foul_actor_win_arms": 4,
+      "first_shot_foul_arms": 6,
+      "ordering": {
+        "agrees": 5,
+        "disagrees": 1,
+        "same_winner": 10
+      },
+      "pairs": 16,
+      "same_winner_material_gap_ge_002": 8,
+      "same_winner_mean_reward_gap": 0.310727
+    }
+  }
+}

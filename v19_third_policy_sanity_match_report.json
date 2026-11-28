@@ -1,0 +1,491 @@
+{
+  "both_seats": true,
+  "games": 24,
+  "interpretation": "Descriptive local policy-strength check; not a reward gate or model test",
+  "pool_game": "play.server.Game(shot_spec='v3')",
+  "pool_server_sha256": "040d103f0741c847023cf245cbef749eac5b0838911f4620883c17aa7550ee45",
+  "position_policy": "v19_third_policy_audit.PositionScoreOpponent(candidates=6)",
+  "position_policy_sha256": "7bff31522fb7c83bc70e1577665a1da9397bd9e093ee17d9c32e8f1cbba445fd",
+  "position_wins": 6,
+  "rack_seeds": [
+    75013041,
+    75013042,
+    75013043,
+    75013044,
+    75013045,
+    75013046,
+    75013047,
+    75013048,
+    75013049,
+    75013050,
+    75013051,
+    75013052
+  ],
+  "racks_disjoint_from_v18_screen": true,
+  "reference_policy": "league_v4.PhysicsSearchOpponent(max_simulations=8)",
+  "reference_policy_sha256": "0653e7b2699b343f1b09ff58b8c3dd8a2aff1fb3ae5d48ece576b2eb731d0966",
+  "reference_wins": 18,
+  "replay_script": "/Users/aakulshresth/Documents/ChatGPT/8-ball/v19_third_policy_sanity_match.py",
+  "replay_script_sha256": "740dccba3fd4d3a1d9e4020d9109ac47fc0edeb969ce13dcf3f957a7888fa35b",
+  "rows": [
+    {
+      "counts": {
+        "position": {
+          "called_pots": 2,
+          "fouls": 0,
+          "shots": 5
+        },
+        "primary": {
+          "called_pots": 4,
+          "fouls": 0,
+          "shots": 6
+        }
+      },
+      "position_seat": 0,
+      "position_won": false,
+      "rack_seed": 75013041,
+      "shots": 11,
+      "winner": 1
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 4,
+          "fouls": 0,
+          "shots": 9
+        },
+        "primary": {
+          "called_pots": 4,
+          "fouls": 1,
+          "shots": 9
+        }
+      },
+      "position_seat": 1,
+      "position_won": false,
+      "rack_seed": 75013041,
+      "shots": 18,
+      "winner": 0
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 2,
+          "fouls": 0,
+          "shots": 6
+        },
+        "primary": {
+          "called_pots": 5,
+          "fouls": 0,
+          "shots": 8
+        }
+      },
+      "position_seat": 0,
+      "position_won": false,
+      "rack_seed": 75013042,
+      "shots": 14,
+      "winner": 1
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 6,
+          "fouls": 0,
+          "shots": 9
+        },
+        "primary": {
+          "called_pots": 3,
+          "fouls": 1,
+          "shots": 7
+        }
+      },
+      "position_seat": 1,
+      "position_won": true,
+      "rack_seed": 75013042,
+      "shots": 16,
+      "winner": 1
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 3,
+          "fouls": 1,
+          "shots": 9
+        },
+        "primary": {
+          "called_pots": 5,
+          "fouls": 0,
+          "shots": 10
+        }
+      },
+      "position_seat": 0,
+      "position_won": false,
+      "rack_seed": 75013043,
+      "shots": 19,
+      "winner": 1
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 2,
+          "fouls": 1,
+          "shots": 7
+        },
+        "primary": {
+          "called_pots": 4,
+          "fouls": 0,
+          "shots": 9
+        }
+      },
+      "position_seat": 1,
+      "position_won": false,
+      "rack_seed": 75013043,
+      "shots": 16,
+      "winner": 0
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 3,
+          "fouls": 0,
+          "shots": 8
+        },
+        "primary": {
+          "called_pots": 6,
+          "fouls": 0,
+          "shots": 10
+        }
+      },
+      "position_seat": 0,
+      "position_won": false,
+      "rack_seed": 75013044,
+      "shots": 18,
+      "winner": 1
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 6,
+          "fouls": 0,
+          "shots": 7
+        },
+        "primary": {
+          "called_pots": 3,
+          "fouls": 0,
+          "shots": 5
+        }
+      },
+      "position_seat": 1,
+      "position_won": true,
+      "rack_seed": 75013044,
+      "shots": 12,
+      "winner": 1
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 1,
+          "fouls": 0,
+          "shots": 3
+        },
+        "primary": {
+          "called_pots": 7,
+          "fouls": 0,
+          "shots": 7
+        }
+      },
+      "position_seat": 0,
+      "position_won": false,
+      "rack_seed": 75013045,
+      "shots": 10,
+      "winner": 1
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 0,
+          "fouls": 0,
+          "shots": 4
+        },
+        "primary": {
+          "called_pots": 6,
+          "fouls": 1,
+          "shots": 10
+        }
+      },
+      "position_seat": 1,
+      "position_won": false,
+      "rack_seed": 75013045,
+      "shots": 14,
+      "winner": 0
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 4,
+          "fouls": 0,
+          "shots": 7
+        },
+        "primary": {
+          "called_pots": 4,
+          "fouls": 0,
+          "shots": 6
+        }
+      },
+      "position_seat": 0,
+      "position_won": true,
+      "rack_seed": 75013046,
+      "shots": 13,
+      "winner": 0
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 0,
+          "fouls": 0,
+          "shots": 1
+        },
+        "primary": {
+          "called_pots": 7,
+          "fouls": 0,
+          "shots": 9
+        }
+      },
+      "position_seat": 1,
+      "position_won": false,
+      "rack_seed": 75013046,
+      "shots": 10,
+      "winner": 0
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 0,
+          "fouls": 0,
+          "shots": 2
+        },
+        "primary": {
+          "called_pots": 2,
+          "fouls": 1,
+          "shots": 4
+        }
+      },
+      "position_seat": 0,
+      "position_won": true,
+      "rack_seed": 75013047,
+      "shots": 6,
+      "winner": 0
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 6,
+          "fouls": 1,
+          "shots": 9
+        },
+        "primary": {
+          "called_pots": 5,
+          "fouls": 0,
+          "shots": 8
+        }
+      },
+      "position_seat": 1,
+      "position_won": false,
+      "rack_seed": 75013047,
+      "shots": 17,
+      "winner": 0
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 3,
+          "fouls": 0,
+          "shots": 6
+        },
+        "primary": {
+          "called_pots": 7,
+          "fouls": 0,
+          "shots": 9
+        }
+      },
+      "position_seat": 0,
+      "position_won": false,
+      "rack_seed": 75013048,
+      "shots": 15,
+      "winner": 1
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 3,
+          "fouls": 0,
+          "shots": 6
+        },
+        "primary": {
+          "called_pots": 7,
+          "fouls": 0,
+          "shots": 10
+        }
+      },
+      "position_seat": 1,
+      "position_won": false,
+      "rack_seed": 75013048,
+      "shots": 16,
+      "winner": 0
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 4,
+          "fouls": 0,
+          "shots": 8
+        },
+        "primary": {
+          "called_pots": 7,
+          "fouls": 1,
+          "shots": 10
+        }
+      },
+      "position_seat": 0,
+      "position_won": false,
+      "rack_seed": 75013049,
+      "shots": 18,
+      "winner": 1
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 6,
+          "fouls": 0,
+          "shots": 7
+        },
+        "primary": {
+          "called_pots": 6,
+          "fouls": 1,
+          "shots": 8
+        }
+      },
+      "position_seat": 1,
+      "position_won": true,
+      "rack_seed": 75013049,
+      "shots": 15,
+      "winner": 1
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 3,
+          "fouls": 2,
+          "shots": 8
+        },
+        "primary": {
+          "called_pots": 3,
+          "fouls": 0,
+          "shots": 7
+        }
+      },
+      "position_seat": 0,
+      "position_won": false,
+      "rack_seed": 75013050,
+      "shots": 15,
+      "winner": 1
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 1,
+          "fouls": 0,
+          "shots": 6
+        },
+        "primary": {
+          "called_pots": 6,
+          "fouls": 2,
+          "shots": 11
+        }
+      },
+      "position_seat": 1,
+      "position_won": false,
+      "rack_seed": 75013050,
+      "shots": 17,
+      "winner": 0
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 5,
+          "fouls": 1,
+          "shots": 9
+        },
+        "primary": {
+          "called_pots": 3,
+          "fouls": 0,
+          "shots": 7
+        }
+      },
+      "position_seat": 0,
+      "position_won": true,
+      "rack_seed": 75013051,
+      "shots": 16,
+      "winner": 0
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 1,
+          "fouls": 1,
+          "shots": 7
+        },
+        "primary": {
+          "called_pots": 4,
+          "fouls": 1,
+          "shots": 10
+        }
+      },
+      "position_seat": 1,
+      "position_won": false,
+      "rack_seed": 75013051,
+      "shots": 17,
+      "winner": 0
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 2,
+          "fouls": 0,
+          "shots": 7
+        },
+        "primary": {
+          "called_pots": 6,
+          "fouls": 2,
+          "shots": 9
+        }
+      },
+      "position_seat": 0,
+      "position_won": false,
+      "rack_seed": 75013052,
+      "shots": 16,
+      "winner": 1
+    },
+    {
+      "counts": {
+        "position": {
+          "called_pots": 4,
+          "fouls": 0,
+          "shots": 8
+        },
+        "primary": {
+          "called_pots": 3,
+          "fouls": 0,
+          "shots": 8
+        }
+      },
+      "position_seat": 1,
+      "position_won": false,
+      "rack_seed": 75013052,
+      "shots": 16,
+      "winner": 0
+    }
+  ],
+  "shot_cap_per_game": 40,
+  "unfinished": 0,
+  "version": "v19-third-policy-sanity-match-v1"
+}

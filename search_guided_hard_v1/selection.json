@@ -1,0 +1,30 @@
+{
+  "version": "search-guided-hard-v1-selection",
+  "source_split": "train",
+  "rule": "SHA256('hard-cal-v1:<scenario>:<state_sha256>') ascending, per scenario and actor-seat quota, rejecting duplicate rack seeds and any held-out full-state, ball-ID, or geometry hash",
+  "scenario_seat_quotas": {
+    "broad_open": [2, 1],
+    "broad_solids": [1, 1],
+    "last2_solids": [1, 1],
+    "last2_stripes": [1, 2],
+    "bih_solids": [1, 1],
+    "bih_stripes": [2, 1]
+  },
+  "entries": [
+    {"id": 0, "pilot_id": 360, "source_id": 23409, "scenario": "broad_open", "seat": 0, "rack_seed": 600000013, "state_sha256": "3d83213542ffbbc46454f7821b0deed6a1c997589c87d7b1aa6d2a28003933ae"},
+    {"id": 1, "pilot_id": 540, "source_id": 23454, "scenario": "broad_open", "seat": 0, "rack_seed": 600000018, "state_sha256": "1ceb80dbd375d80472a009e9151b0e95e16c087c519329241f07fdfd30c1197f"},
+    {"id": 2, "pilot_id": 225, "source_id": 23865, "scenario": "broad_open", "seat": 1, "rack_seed": 600000068, "state_sha256": "3ca48c425d38cf9cd735613fb8f51edf6b09f4b477371c577bf46975607d9f91"},
+    {"id": 3, "pilot_id": 436, "source_id": 20801, "scenario": "broad_solids", "seat": 0, "rack_seed": 600000003, "state_sha256": "933d0d07fa4b14913c62487418b1ae46786d0e89a2a2f3b123a227ccfa415463"},
+    {"id": 4, "pilot_id": 331, "source_id": 22507, "scenario": "broad_solids", "seat": 1, "rack_seed": 600000102, "state_sha256": "54890f9e50740957b1afc516fb9ce695792e40d21e8320ac6e24a49474a9ad05"},
+    {"id": 5, "pilot_id": 142, "source_id": 10209, "scenario": "last2_solids", "seat": 0, "rack_seed": 600000325, "state_sha256": "32a21f161f0c7e5889edd2f62c1e99c00dbdf708c682d25088b490f5588a4155"},
+    {"id": 6, "pilot_id": 607, "source_id": 8627, "scenario": "last2_solids", "seat": 1, "rack_seed": 600000223, "state_sha256": "7871276384e0f6493d8991873513778935749df607d64ff1896b92c07cb89986"},
+    {"id": 7, "pilot_id": 728, "source_id": 10308, "scenario": "last2_stripes", "seat": 0, "rack_seed": 600000298, "state_sha256": "5a1d664c756f9e8f7faed161b9d9ea35d02745a5e2d2fad4b65fa39de0987385"},
+    {"id": 8, "pilot_id": 428, "source_id": 10616, "scenario": "last2_stripes", "seat": 1, "rack_seed": 600000312, "state_sha256": "0c3fe706499c53b53752d5c892916063b556ef68c2aa686c8211255fc81930bc"},
+    {"id": 9, "pilot_id": 233, "source_id": 12870, "scenario": "last2_stripes", "seat": 1, "rack_seed": 600000432, "state_sha256": "7d395b3ea0c86d242ac87e11bff49f7a34991ce8cc8e41b9b694e7845fa9e87b"},
+    {"id": 10, "pilot_id": 355, "source_id": 13670, "scenario": "bih_solids", "seat": 0, "rack_seed": 600000399, "state_sha256": "fe800c5dd09351374e1407b4dca20a6ce736e98cd08b5eef942db5697f63ff44"},
+    {"id": 11, "pilot_id": 475, "source_id": 10940, "scenario": "bih_solids", "seat": 1, "rack_seed": 600000229, "state_sha256": "35da9da9b06ca5856d58ffce9ef68ad5426ebaf83bc0400fe1e0785440fa8655"},
+    {"id": 12, "pilot_id": 311, "source_id": 12929, "scenario": "bih_stripes", "seat": 0, "rack_seed": 600000303, "state_sha256": "4b26089eaac8b25f654c0f0d69e57b1aeab4dc1bcaa5968deab2e782e6b4b8c4"},
+    {"id": 13, "pilot_id": 566, "source_id": 14455, "scenario": "bih_stripes", "seat": 0, "rack_seed": 600000395, "state_sha256": "7ce913a8d5285a6b2bd7056e2ea245fef2d3b45f62357da5db18d4e0e66b8ad2"},
+    {"id": 14, "pilot_id": 116, "source_id": 8771, "scenario": "bih_stripes", "seat": 1, "rack_seed": 600000080, "state_sha256": "0c117737cf846ad8e3120d50cb634ceb58c67b2322b5f86e05a66695e2c80a1a"}
+  ]
+}

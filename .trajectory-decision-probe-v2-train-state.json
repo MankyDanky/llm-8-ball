@@ -1,0 +1,33 @@
+{
+  "baseline_eval_id": "evr_9120d2e550c64a2a8959633d6c8e2e4e",
+  "calibration_report_sha256": "6cbfce7f729aeb6a52f77919bf238bb91979fd25a7beaed7d5bbd585575a8645",
+  "checkpoint_evals": {
+    "cpt_037e3fc3-e1ee-47fd-b6df-665d8da3f780": "evr_b47d81f09fef4bb9b88735dc839411bf"
+  },
+  "diagnostics": {
+    "test-0": {
+      "id": "bmd_818e989d23304b66a1fa29c6290bbe29",
+      "submitted": true
+    },
+    "test-11": {
+      "id": "bmd_3886435208af4ff8872d9eadfb4e07de",
+      "submitted": true
+    },
+    "test-13": {
+      "id": "bmd_2be0a909edd64efab2a9a94fb4c55605",
+      "submitted": true
+    },
+    "train-14": {
+      "id": "bmd_0e8ee057b5d14040ba75623a16db5aaa",
+      "submitted": true
+    }
+  },
+  "eval_bench_id": "bm_843499b030034677ad5b38e500b02df0",
+  "eval_cloud_runtime_content_hash": "6f2f46b78d9cd45cf26d9cd26fff4712111de25a4b9d73ee5d821041eb518490",
+  "eval_operation_id": "iop_74ccec075046a01e7679c8e6ade44d15",
+  "pilot_training_id": "trn_315602968da747ada47f4893276da893",
+  "runtime_digest": "f91a7f3d964c4ba23041c26a33086a73a1998ae53e99715a69d7cd59cb5a0096",
+  "train_bench_id": "bm_b377126f90fa49f98d5831d8de7572e0",
+  "train_cloud_runtime_content_hash": "6f2f46b78d9cd45cf26d9cd26fff4712111de25a4b9d73ee5d821041eb518490",
+  "train_operation_id": "iop_6d210f49d62de2edec260b6e5eb90080"
+}

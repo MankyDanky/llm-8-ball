@@ -1,0 +1,151 @@
+{
+  "parent_deployment": {
+    "deployment_id": "dpy_6640ca9f896946a8813446e1a3f32a95"
+  },
+  "parent_stages": {
+    "dev": {
+      "bench_id": "bm_391df3d950bd4d41a3f7f87eda34e39f",
+      "checkpoint_id": "cpt_ff4479c7-e765-4c12-bf24-a89ea3a74ade",
+      "eval_id": "evr_932a44af5e97421e95b6fd45aacbd5ff",
+      "operation_id": "iop_d3e4bc5b3a7494121b8643a2acd38ef2",
+      "parent_deployment_id": "dpy_6640ca9f896946a8813446e1a3f32a95",
+      "report": {
+        "bench_id": "bm_391df3d950bd4d41a3f7f87eda34e39f",
+        "checkpoint_id": "cpt_ff4479c7-e765-4c12-bf24-a89ea3a74ade",
+        "checks": {
+          "at_least_parity": true,
+          "at_most_one_invalid": true,
+          "complete_native_16": true
+        },
+        "failed_rollouts": 0,
+        "games": 16,
+        "interpretation": "Small direct parent screen only",
+        "native_env_done": 16,
+        "opponents": {
+          "parent": {
+            "candidate_foul_rate": 0.080645,
+            "candidate_fouls": 10,
+            "candidate_score": 0.5625,
+            "candidate_shots": 124,
+            "candidate_wins": 9,
+            "draws": 0,
+            "games": 16,
+            "invalid_candidate_shots": 0,
+            "invalid_opponent_shots": 0,
+            "opening_scores": {
+              "break": 0.625,
+              "post": 0.5
+            },
+            "opponent": "parent",
+            "opponent_foul_rate": 0.094828,
+            "opponent_fouls": 11,
+            "opponent_shots": 116,
+            "opponent_wins": 7,
+            "rack_bootstrap_95_interval": [
+              0.375,
+              0.75
+            ],
+            "racks": 8,
+            "seat_scores": {
+              "0": 0.625,
+              "1": 0.5
+            },
+            "shot_limit_draws": 0
+          }
+        },
+        "run_id": "evr_932a44af5e97421e95b6fd45aacbd5ff",
+        "runtime_content_hash": "2d7c97ffbb358c6122834fa8fddac4650216253933a0005fc06b3103626fdd68",
+        "screen_passed": true,
+        "stage": "dev"
+      },
+      "report_sha256": "f9ed980ddc844bb0ecd009bf1e2296c78f51392595261cd738b9901f5b8448af",
+      "runtime_content_hash": "2d7c97ffbb358c6122834fa8fddac4650216253933a0005fc06b3103626fdd68",
+      "runtime_sha256": "f09e5bcefa015461bd7d322c4ff54232c62614edf228b5b1edba12113cdc4017"
+    }
+  },
+  "selection": {
+    "checkpoint_id": "cpt_ff4479c7-e765-4c12-bf24-a89ea3a74ade",
+    "checkpoint_step": 5,
+    "parent_checkpoint_id": "cpt_895e7d7b-9b0a-4bfd-b806-2a4e3d376684",
+    "playable_checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+    "selection": "max complete 72-state held-out reward; within 0.01 choose earliest nonzero step",
+    "training_id": "trn_bf507f67e88d44cfa756f441167c1ae3",
+    "validation_delta_from_step0": -0.005829083333333318,
+    "validation_scores": {
+      "0": 0.5368106805555555,
+      "10": 0.5363207083333333,
+      "15": 0.5299994444444445,
+      "20": 0.5154971111111111,
+      "5": 0.5309815972222222
+    }
+  },
+  "stages": {
+    "confirm": {
+      "bench_id": "bm_1be2da95a2684d389e0d254a1afd2472",
+      "checkpoint_id": "cpt_ff4479c7-e765-4c12-bf24-a89ea3a74ade",
+      "eval_id": "evr_f1fc0e3d62084e6e91dea2ad52e74f84",
+      "operation_id": "iop_8eade6479257fda65b58299f69384d6e",
+      "runtime_content_hash": "efbf32860c90f3272bfdd8239eeb81cc20990127f305ad07e96bf54344f33c0b",
+      "runtime_sha256": "87900677af1281e07e0629ede2a4b4eff1d6b0a0e92656adc0b1b7cf2ca25918"
+    },
+    "dev": {
+      "bench_id": "bm_3c8d5f6499e646a39bb49e68cc92e698",
+      "checkpoint_id": "cpt_ff4479c7-e765-4c12-bf24-a89ea3a74ade",
+      "eval_id": "evr_bc9f2c75d1404efe8aa69db538b0c9b2",
+      "operation_id": "iop_3de85629a0045ecea5b73d85549f7551",
+      "report": {
+        "bench_id": "bm_3c8d5f6499e646a39bb49e68cc92e698",
+        "checkpoint_id": "cpt_ff4479c7-e765-4c12-bf24-a89ea3a74ade",
+        "checks": {
+          "at_least_parity": true,
+          "at_most_one_invalid": true,
+          "complete_native_16": true,
+          "foul_rate_within_5_points": true
+        },
+        "failed_rollouts": 0,
+        "games": 16,
+        "interpretation": "Small development screen only; no strength claim",
+        "native_env_done": 16,
+        "opponents": {
+          "step49": {
+            "candidate_foul_rate": 0.118056,
+            "candidate_fouls": 17,
+            "candidate_score": 0.8125,
+            "candidate_shots": 144,
+            "candidate_wins": 13,
+            "draws": 0,
+            "games": 16,
+            "invalid_candidate_shots": 0,
+            "invalid_opponent_shots": 0,
+            "opening_scores": {
+              "break": 0.625,
+              "post": 1.0
+            },
+            "opponent": "step49",
+            "opponent_foul_rate": 0.089286,
+            "opponent_fouls": 10,
+            "opponent_shots": 112,
+            "opponent_wins": 3,
+            "rack_bootstrap_95_interval": [
+              0.5625,
+              1.0
+            ],
+            "racks": 8,
+            "seat_scores": {
+              "0": 0.875,
+              "1": 0.75
+            },
+            "shot_limit_draws": 0
+          }
+        },
+        "run_id": "evr_bc9f2c75d1404efe8aa69db538b0c9b2",
+        "runtime_content_hash": "2d7c97ffbb358c6122834fa8fddac4650216253933a0005fc06b3103626fdd68",
+        "screen_passed": true,
+        "stage": "dev"
+      },
+      "report_sha256": "1dbb89696c6869bcb4fba8018af902bd9246224d6a3ebe9a21ca83ec52059dd5",
+      "runtime_content_hash": "2d7c97ffbb358c6122834fa8fddac4650216253933a0005fc06b3103626fdd68",
+      "runtime_sha256": "f09e5bcefa015461bd7d322c4ff54232c62614edf228b5b1edba12113cdc4017"
+    }
+  }
+}

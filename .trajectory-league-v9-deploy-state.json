@@ -1,0 +1,33 @@
+{
+  "deployments": {
+    "1d5d97685e7f2c42d52492de1f81a45bed075e5ba31eaa869ab9cce4fba0c644": {
+      "idempotency_key": "c1d45b3a-7acd-5fb0-88a9-b126998b9d0a",
+      "request": {
+        "base_model_slug": "Qwen/Qwen3.6-35B-A3B",
+        "bench_id": "bm_5f53308b998e4a4fb02108ba442aa81d",
+        "checkpoint_id": "cpt_71d65f28-e9e7-464c-883c-e4120740de80",
+        "eval_id": "evr_7d902380328a4386a1dd619c65828a84",
+        "kind": "league-v9-test-deploy",
+        "project_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "step_index": 5,
+        "training_id": "trn_0c57209a216f4a068e92a1c88b4130ac"
+      },
+      "test_model_slug": "eight-ball-league-v9-1d5d97685e7f"
+    },
+    "ae889bf455795c985c6d777cd35fd58f0975778d3d8aafe5b46638078350502b": {
+      "deployment_id": "dpy_c00ac192e0d54796a9c8b982fa948a56",
+      "idempotency_key": "dba2372c-9e9d-574c-a8ff-f76699ce67ce",
+      "request": {
+        "base_model_slug": "Qwen/Qwen3.6-35B-A3B",
+        "bench_id": "bm_5f53308b998e4a4fb02108ba442aa81d",
+        "checkpoint_id": "cpt_71d65f28-e9e7-464c-883c-e4120740de80",
+        "eval_id": "evr_7d902380328a4386a1dd619c65828a84",
+        "kind": "league-v9-test-deploy-v2",
+        "project_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "step_index": 5,
+        "training_id": "trn_0c57209a216f4a068e92a1c88b4130ac"
+      },
+      "test_model_slug": "eight-ball-v9-ae889bf45579"
+    }
+  }
+}

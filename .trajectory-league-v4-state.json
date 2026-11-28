@@ -1,0 +1,384 @@
+{
+  "operations": {
+    "010b067fdde25667c939c1e01a81dd698ae8ac456df457c851eef4e0132abe7b": {
+      "idempotency_key": "c21d8ad2-117e-5bd3-93f4-8a54bbf6732f",
+      "request": {
+        "bench_id": "bm_9b55b7a1c6574d5f979d160ecf4c3a35",
+        "checkpoint_id": "cpt_625c96ae-80c0-4c9f-809c-50a280e013b2",
+        "kind": "eval",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "resume-step20"
+      },
+      "run_id": "evr_b295d3b5e6134212a2c638006bf80af3"
+    },
+    "2a0b1ae189160c094f72a225afebf5f80756cd01a06c9324345128ddc7969809": {
+      "diagnostic_id": "bmd_cf683f61a6f64fb989f0684c02390052",
+      "idempotency_key": "9bfb30e9-fba2-5331-b8c9-bb6566224904",
+      "request": {
+        "episode_id": 0,
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "primary",
+        "spec": {
+          "deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+          "opponent": "frozen",
+          "runtime_digest": "e691c74c472448319bab9112fdf7efc9e598bc2ecd40eb4130b0d97e59abd8fb",
+          "search_simulations": null,
+          "test_games": 80,
+          "train_games": 1000
+        }
+      },
+      "submitted": true
+    },
+    "4bf4cd4faa66a8c5ffda883657a70e39f33d6072470c83720fe0e238968aa787": {
+      "idempotency_key": "6dad3ad4-7e4c-50bd-913a-1261a3554cac",
+      "request": {
+        "bench_id": "bm_9b55b7a1c6574d5f979d160ecf4c3a35",
+        "checkpoint_id": "cpt_d0bd647c-3deb-4bf0-b3dc-b378467a9981",
+        "kind": "eval",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "step100"
+      },
+      "run_id": "evr_e62c32603a6840f2b02bb73dd026726f"
+    },
+    "5a1dddc96796a9291e3296d0e7af5cafbe47c795a09b4704375d1e11d8d985b0": {
+      "idempotency_key": "933cd519-fb64-5ae9-8baf-f7cf850b4803",
+      "request": {
+        "bench_id": "bm_9b55b7a1c6574d5f979d160ecf4c3a35",
+        "kind": "train",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "algorithm": "gspo",
+          "batch_size": 4,
+          "group_size": 4,
+          "load_dataset": true,
+          "load_optimizer": true,
+          "load_scheduler": true,
+          "load_weights_only": true,
+          "max_concurrent_trajectories": 20,
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "num_steps": 50,
+          "reasoning_effort": "off",
+          "temperature": 1.0,
+          "trajectory_timeout_seconds": 7200,
+          "val_interval_steps": 10,
+          "val_max_output_tokens_per_trajectory": 81920,
+          "val_max_output_tokens_per_turn": 1024,
+          "val_max_turns_per_trajectory": 200,
+          "val_num_tasks": 4,
+          "val_temperature": 0.0,
+          "val_trajectory_timeout_seconds": 7200
+        },
+        "parent_checkpoint_id": "cpt_c1b8da9a-858a-4ffd-b40b-b214b6de6c71",
+        "replicate": "primary",
+        "source_training_id": "trn_849bc86951644e9d8990fb42e0528acc"
+      },
+      "run_id": "trn_0780f93c151d4539b120d62654d86cd0"
+    },
+    "6217eb751cba4d10f232277de35b2ffc90d4d4459cfc7a44919000592ad23744": {
+      "idempotency_key": "475e3caa-719b-577c-9d16-f54ec82458cd",
+      "request": {
+        "bench_id": "bm_9b55b7a1c6574d5f979d160ecf4c3a35",
+        "checkpoint_id": "cpt_24896f23-9c5c-400b-92ca-b8d1c5ac1768",
+        "kind": "eval",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "primary"
+      },
+      "run_id": "evr_6d7d39f7eb28458ea366ce05ef0c6434"
+    },
+    "69dbe42be9065fced5b89dcb2c53e47873dc8a9e20e88b55f51550a5ec0532a4": {
+      "idempotency_key": "c9b8d49d-8707-5ffc-b00f-bebb7c98293e",
+      "request": {
+        "bench_id": "bm_9b55b7a1c6574d5f979d160ecf4c3a35",
+        "checkpoint_id": "cpt_c1b8da9a-858a-4ffd-b40b-b214b6de6c71",
+        "kind": "eval",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "primary"
+      },
+      "run_id": "evr_3dde0bfd67dc44f89b41b3588e55b4f3"
+    },
+    "89cb4cb430a457d529318b98310b1ace72f1a7b115babf113099a53ca9f1edcb": {
+      "diagnostic_id": "bmd_ea292c4d8d504a578854f9b8e2e946e8",
+      "idempotency_key": "f5ff7747-5c2b-5e1e-ad55-ccf1ce339da4",
+      "request": {
+        "episode_id": 1,
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "primary",
+        "spec": {
+          "deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+          "opponent": "frozen",
+          "runtime_digest": "e691c74c472448319bab9112fdf7efc9e598bc2ecd40eb4130b0d97e59abd8fb",
+          "search_simulations": null,
+          "test_games": 80,
+          "train_games": 1000
+        }
+      },
+      "submitted": true
+    },
+    "90c40df05ab428c7805ba4bca0463ea95d4829705ae665da5feb50baf2aef48e": {
+      "bench_id": "bm_9b55b7a1c6574d5f979d160ecf4c3a35",
+      "idempotency_key": "a8cb3bc7-fd8a-5065-b4ab-bd0ad9b3c0a3",
+      "operation_id": "iop_216df2349307e0f185b03860904a5b02",
+      "request": {
+        "kind": "upload",
+        "project": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "spec": {
+          "deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+          "opponent": "frozen",
+          "runtime_digest": "e691c74c472448319bab9112fdf7efc9e598bc2ecd40eb4130b0d97e59abd8fb",
+          "search_simulations": null,
+          "test_games": 80,
+          "train_games": 1000
+        }
+      }
+    },
+    "99e1e731e8ad080971634798a9b04382610bb5448ab4320400a8cd10678cb632": {
+      "idempotency_key": "5bc13f15-0512-5a67-bfa2-5bd3fdddefd0",
+      "request": {
+        "bench_id": "bm_9b55b7a1c6574d5f979d160ecf4c3a35",
+        "checkpoint_id": "cpt_d89168f0-a2dd-4650-94c7-3056b5b321cc",
+        "kind": "eval",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "primary"
+      },
+      "run_id": "evr_bdcfb3d6ea8943aa9cb319f431b507c8"
+    },
+    "bb84f0544242ecdad84dfac26b088886646edf443e5fe6496fd64d334ef93e08": {
+      "idempotency_key": "36f14c00-4f1c-534e-8e53-220d690305eb",
+      "request": {
+        "bench_id": "bm_9b55b7a1c6574d5f979d160ecf4c3a35",
+        "kind": "train",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "algorithm": "gspo",
+          "batch_size": 4,
+          "group_size": 4,
+          "load_weights_only": true,
+          "max_concurrent_trajectories": 20,
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "num_steps": 10,
+          "reasoning_effort": "off",
+          "temperature": 1.0,
+          "trajectory_timeout_seconds": 7200,
+          "val_interval_steps": 10,
+          "val_max_output_tokens_per_trajectory": 81920,
+          "val_max_output_tokens_per_turn": 1024,
+          "val_max_turns_per_trajectory": 200,
+          "val_num_tasks": 4,
+          "val_temperature": 0.0,
+          "val_trajectory_timeout_seconds": 7200
+        },
+        "parent_checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+        "replicate": "primary",
+        "source_training_id": "trn_6ccf4637e4cf4695a86fa98d10de3278"
+      },
+      "run_id": "trn_849bc86951644e9d8990fb42e0528acc"
+    },
+    "d5ac8acff5555680e2056db0e75a7f604dbe85457860d6f9cbefcfca5bcbb56c": {
+      "idempotency_key": "c6b414cb-a029-5202-bb10-d7c91dedc41b",
+      "request": {
+        "bench_id": "bm_9b55b7a1c6574d5f979d160ecf4c3a35",
+        "kind": "train",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "algorithm": "gspo",
+          "batch_size": 4,
+          "group_size": 4,
+          "load_weights_only": false,
+          "max_concurrent_trajectories": 20,
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "num_steps": 50,
+          "reasoning_effort": "off",
+          "temperature": 1.0,
+          "trajectory_timeout_seconds": 7200,
+          "val_interval_steps": 10,
+          "val_max_output_tokens_per_trajectory": 81920,
+          "val_max_output_tokens_per_turn": 1024,
+          "val_max_turns_per_trajectory": 200,
+          "val_num_tasks": 4,
+          "val_temperature": 0.0,
+          "val_trajectory_timeout_seconds": 7200
+        },
+        "parent_checkpoint_id": "cpt_c1b8da9a-858a-4ffd-b40b-b214b6de6c71",
+        "replicate": "primary",
+        "source_training_id": "trn_849bc86951644e9d8990fb42e0528acc"
+      },
+      "run_id": "trn_e24943218f174215b9aede65cdf0b943"
+    },
+    "e681339de4caf3885a9d120f7f9342204db5132943f4defb259080f2a97d0142": {
+      "idempotency_key": "594c49d2-9904-5780-8e2a-f5e9d016de4e",
+      "request": {
+        "bench_id": "bm_9b55b7a1c6574d5f979d160ecf4c3a35",
+        "kind": "train",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "algorithm": "gspo",
+          "batch_size": 4,
+          "group_size": 4,
+          "load_dataset": true,
+          "load_optimizer": true,
+          "load_scheduler": true,
+          "load_weights_only": true,
+          "max_concurrent_trajectories": 20,
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "num_steps": 2,
+          "reasoning_effort": "off",
+          "temperature": 1.0,
+          "trajectory_timeout_seconds": 7200,
+          "val_interval_steps": 10,
+          "val_max_output_tokens_per_trajectory": 81920,
+          "val_max_output_tokens_per_turn": 1024,
+          "val_max_turns_per_trajectory": 200,
+          "val_num_tasks": 4,
+          "val_temperature": 0.0,
+          "val_trajectory_timeout_seconds": 7200
+        },
+        "parent_checkpoint_id": "cpt_c1b8da9a-858a-4ffd-b40b-b214b6de6c71",
+        "replicate": "primary",
+        "source_training_id": "trn_849bc86951644e9d8990fb42e0528acc"
+      },
+      "run_id": "trn_8a6dd9b070ac4302ad87f99edf3a87c5"
+    },
+    "ed44453cd55889f5fbd8a7edb850d40794402d34a911aea5bf82f31845a4abc5": {
+      "idempotency_key": "2ae8c14e-5fcc-5f85-951b-cb9ac3494149",
+      "request": {
+        "bench_id": "bm_9b55b7a1c6574d5f979d160ecf4c3a35",
+        "checkpoint_id": "cpt_a5f4e7b3-a560-4949-94ce-6e457c1f0d06",
+        "kind": "eval",
+        "model": "Qwen/Qwen3.8-27B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "primary"
+      },
+      "run_id": "evr_55d8f9dbadad41ea8bfc0069764a5f75"
+    },
+    "f23a7db3d8b544f98703037da14568d462e14d2332cdd976a2c2e193f6db0095": {
+      "idempotency_key": "6bac538f-59c8-51e5-817f-a4f13faba7ac",
+      "request": {
+        "bench_id": "bm_9b55b7a1c6574d5f979d160ecf4c3a35",
+        "checkpoint_id": "cpt_e0e444a0-22ad-476d-8b3b-f2ffadbe0380",
+        "kind": "eval",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "primary"
+      },
+      "run_id": "evr_c58137f5b4bc483ba81ef45b947051d5"
+    },
+    "f2b21a0bcfa771d1c04c863f557e81894697e375b1058e2f6142abee20b3f3c7": {
+      "idempotency_key": "506dcbc4-2ec9-59c6-a4d8-6fc1f1a57b7a",
+      "request": {
+        "bench_id": "bm_9b55b7a1c6574d5f979d160ecf4c3a35",
+        "checkpoint_id": "cpt_24896f23-9c5c-400b-92ca-b8d1c5ac1768",
+        "kind": "eval",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 8192,
+          "max_output_tokens_per_turn": 1024,
+          "reasoning_effort": "off",
+          "temperature": 0.0
+        },
+        "replicate": "primary"
+      }
+    },
+    "f7155c0e4bcc5576d0bbe0eda8f5549fcdb8bf8968bc88808085aceeca51d435": {
+      "idempotency_key": "17921fd9-3cab-5dd1-b782-e8e87d0bb886",
+      "request": {
+        "bench_id": "bm_9b55b7a1c6574d5f979d160ecf4c3a35",
+        "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+        "kind": "eval",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "primary"
+      },
+      "run_id": "evr_167ead5513f8434bb8e4e81fbb09a536"
+    }
+  },
+  "specs": {
+    "8260cfc4da88212bf71a4446e724562b03d16783d79d225fd9c5260fdf9741ee": "bm_9b55b7a1c6574d5f979d160ecf4c3a35"
+  }
+}

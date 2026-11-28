@@ -1,0 +1,138 @@
+{
+  "paired_comparison": {
+    "actor_fouls": {
+      "baseline": 934,
+      "candidate": 897
+    },
+    "baseline_checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+    "baseline_run_id": "evr_8b6f59ec1cbe43938353309539310ce8",
+    "baseline_wins": 400,
+    "candidate_checkpoint_id": "cpt_da082c1f-1f08-4f9b-9790-4f4a1e67a009",
+    "candidate_minus_baseline_match_score": 0.00125,
+    "candidate_minus_baseline_win_rate": 0.00125,
+    "candidate_run_id": "evr_e65462c871924e96835514d295ad3013",
+    "candidate_wins": 401,
+    "invalid_actor_shot_losses": {
+      "baseline": 0,
+      "candidate": 2
+    },
+    "paired_games": 800,
+    "paired_opening_bootstrap_match_score_95_percent_interval": [
+      -0.03125,
+      0.03375
+    ],
+    "paired_opening_bootstrap_win_rate_95_percent_interval": [
+      -0.03125,
+      0.03375
+    ],
+    "paired_openings": 400,
+    "paired_outcomes": {
+      "candidate_better": 182,
+      "candidate_worse": 181,
+      "same": 437
+    },
+    "primary_gate": {
+      "passes": false,
+      "rule": "fresh-cohort paired-rack bootstrap 95% win-rate lower bound > 0"
+    },
+    "shot_limit_draws": {
+      "baseline": 0,
+      "candidate": 0
+    }
+  },
+  "runs": [
+    {
+      "actor_called_pots": 4795,
+      "actor_fouls": 934,
+      "actor_fouls_per_shot": 0.114784,
+      "actor_shots": 8137,
+      "bench_id": "bm_fb74c5ea00734c2090fb1146825b1974",
+      "by_actor_seat": {
+        "0": {
+          "draws": 0,
+          "wins": 211
+        },
+        "1": {
+          "draws": 0,
+          "wins": 189
+        }
+      },
+      "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+      "draws": 0,
+      "endings": {
+        "eight_ball": 800
+      },
+      "games": 800,
+      "invalid_actor_shot_losses": 0,
+      "invalid_opponent_shot_wins": 0,
+      "losses": 400,
+      "match_score": 0.5,
+      "mean_native_reward": 0.498278,
+      "model": "Qwen/Qwen3.6-35B-A3B",
+      "opponent_deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+      "opponent_fouls": 934,
+      "paired_opening_bootstrap_match_score_95_percent_interval": [
+        0.5,
+        0.5
+      ],
+      "paired_opening_bootstrap_win_rate_95_percent_interval": [
+        0.5,
+        0.5
+      ],
+      "paired_openings": 400,
+      "run_id": "evr_8b6f59ec1cbe43938353309539310ce8",
+      "runtime_content_hash": "11b7d3075bc53aaf2c32f92792d3acb8dbfcbd96e91ca623ef2a6f1448ba96cf",
+      "runtime_id": "rt_d7fd261a638f419eb9a23622a2213b92",
+      "shot_limit_draws": 0,
+      "win_rate": 0.5,
+      "wins": 400
+    },
+    {
+      "actor_called_pots": 4805,
+      "actor_fouls": 897,
+      "actor_fouls_per_shot": 0.1099,
+      "actor_shots": 8162,
+      "bench_id": "bm_fb74c5ea00734c2090fb1146825b1974",
+      "by_actor_seat": {
+        "0": {
+          "draws": 0,
+          "wins": 218
+        },
+        "1": {
+          "draws": 0,
+          "wins": 183
+        }
+      },
+      "checkpoint_id": "cpt_da082c1f-1f08-4f9b-9790-4f4a1e67a009",
+      "draws": 0,
+      "endings": {
+        "eight_ball": 798,
+        "invalid_actor_shot": 2
+      },
+      "games": 800,
+      "invalid_actor_shot_losses": 2,
+      "invalid_opponent_shot_wins": 0,
+      "losses": 399,
+      "match_score": 0.50125,
+      "mean_native_reward": 0.499316,
+      "model": "Qwen/Qwen3.6-35B-A3B",
+      "opponent_deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+      "opponent_fouls": 907,
+      "paired_opening_bootstrap_match_score_95_percent_interval": [
+        0.46875,
+        0.53375
+      ],
+      "paired_opening_bootstrap_win_rate_95_percent_interval": [
+        0.46875,
+        0.53375
+      ],
+      "paired_openings": 400,
+      "run_id": "evr_e65462c871924e96835514d295ad3013",
+      "runtime_content_hash": "11b7d3075bc53aaf2c32f92792d3acb8dbfcbd96e91ca623ef2a6f1448ba96cf",
+      "runtime_id": "rt_d7fd261a638f419eb9a23622a2213b92",
+      "shot_limit_draws": 0,
+      "win_rate": 0.50125,
+      "wins": 401
+    }
+  ]
+}

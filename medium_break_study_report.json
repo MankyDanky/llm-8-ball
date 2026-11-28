@@ -1,0 +1,411 @@
+{
+  "billing": {
+    "combined_full_cost_usd": 15.745283,
+    "full_cost_usd": {
+      "claude": 7.862457908266667,
+      "gpt": 7.882824764758334
+    },
+    "minimal_cost_usd": {
+      "claude": 8.079910139466666,
+      "gpt": 5.8036153999166675
+    },
+    "posted_total_usd_at_full_submission": 412.31,
+    "posted_total_usd_at_last_refresh": 463.49,
+    "smoke_cost_usd": {
+      "claude": 0.139379195275,
+      "gpt": 0.1145590114583
+    }
+  },
+  "budget_gate_at_full_submission": {
+    "ceiling_usd": 1000.0,
+    "per_model_projection_usd": {
+      "claude": 24.24,
+      "gpt": 17.45
+    },
+    "posted_usd": 412.31,
+    "projected_full_usd_with_3x_factor": 41.69,
+    "reserve_usd": 250.0
+  },
+  "full_comparison": {
+    "claude": {
+      "better_games": 12,
+      "mean_actor_score_delta_medium_minus_minimal": -0.08,
+      "medium_actor_wins": 16,
+      "medium_details": {
+        "actor_called_pots": 265,
+        "actor_fouls": 139,
+        "actor_match_score": 0.16,
+        "actor_wins": 16,
+        "by_actor_seat": {
+          "0": {
+            "actor_wins": 4,
+            "draws": 0,
+            "qwen_wins": 46
+          },
+          "1": {
+            "actor_wins": 12,
+            "draws": 0,
+            "qwen_wins": 38
+          }
+        },
+        "draws": 0,
+        "eight_on_break": {
+          "legal_qwen": 1
+        },
+        "endings": {
+          "eight_ball": 87,
+          "invalid_actor_shot": 13
+        },
+        "games": 100,
+        "mean_shots": 18.2,
+        "one_shot_games": 1,
+        "one_shot_legal_eight_wins": 1,
+        "one_shot_share": 0.01,
+        "open_group_finishes": 14,
+        "paired_rack_bootstrap_95_percent_interval": [
+          0.09,
+          0.24
+        ],
+        "paired_rack_outcomes": {
+          "actor_sweep": 2,
+          "qwen_sweep": 36,
+          "split": 12
+        },
+        "qwen_called_pots": 564,
+        "qwen_fouls": 150,
+        "qwen_wins": 84,
+        "racks": 50,
+        "terminal_eight_outcomes": {
+          "actor_early": 4,
+          "actor_legal": 8,
+          "actor_scratch": 5,
+          "qwen_early": 3,
+          "qwen_eight_on_break": 1,
+          "qwen_legal": 62,
+          "qwen_other_foul": 2,
+          "qwen_scratch": 3
+        }
+      },
+      "medium_eval_id": "evr_082271bc6c314fe5b2514f7d063398e5",
+      "medium_url": "https://platform.trajectory.ai/sf-hackathon/evaluate/runs/evr_082271bc6c314fe5b2514f7d063398e5/trajectories",
+      "minimal_actor_wins": 24,
+      "minimal_details": {
+        "actor_called_pots": 315,
+        "actor_fouls": 151,
+        "actor_match_score": 0.24,
+        "actor_wins": 24,
+        "by_actor_seat": {
+          "0": {
+            "actor_wins": 12,
+            "draws": 0,
+            "qwen_wins": 38
+          },
+          "1": {
+            "actor_wins": 12,
+            "draws": 0,
+            "qwen_wins": 38
+          }
+        },
+        "draws": 0,
+        "eight_on_break": {
+          "legal_actor": 1,
+          "legal_qwen": 1
+        },
+        "endings": {
+          "eight_ball": 97,
+          "invalid_actor_shot": 3
+        },
+        "games": 100,
+        "mean_shots": 19.88,
+        "one_shot_games": 2,
+        "one_shot_legal_eight_wins": 2,
+        "one_shot_share": 0.02,
+        "open_group_finishes": 5,
+        "paired_rack_bootstrap_95_percent_interval": [
+          0.16,
+          0.33
+        ],
+        "paired_rack_outcomes": {
+          "actor_sweep": 3,
+          "qwen_sweep": 29,
+          "split": 18
+        },
+        "qwen_called_pots": 615,
+        "qwen_fouls": 170,
+        "qwen_wins": 76,
+        "racks": 50,
+        "terminal_eight_outcomes": {
+          "actor_early": 7,
+          "actor_eight_on_break": 1,
+          "actor_legal": 11,
+          "actor_scratch": 3,
+          "qwen_early": 3,
+          "qwen_eight_on_break": 1,
+          "qwen_legal": 63,
+          "qwen_other_foul": 2,
+          "qwen_scratch": 8
+        }
+      },
+      "minimal_eval_id": "evr_0bcc3a1b53dd4f01b1f6688e069d19d6",
+      "minimal_url": "https://platform.trajectory.ai/sf-hackathon/evaluate/runs/evr_0bcc3a1b53dd4f01b1f6688e069d19d6/trajectories",
+      "paired_rack_bootstrap_95_percent_interval": [
+        -0.2,
+        0.04
+      ],
+      "tied_games": 68,
+      "worse_games": 20
+    },
+    "gpt": {
+      "better_games": 17,
+      "mean_actor_score_delta_medium_minus_minimal": 0.01,
+      "medium_actor_wins": 25,
+      "medium_details": {
+        "actor_called_pots": 464,
+        "actor_fouls": 91,
+        "actor_match_score": 0.25,
+        "actor_wins": 25,
+        "by_actor_seat": {
+          "0": {
+            "actor_wins": 11,
+            "draws": 0,
+            "qwen_wins": 39
+          },
+          "1": {
+            "actor_wins": 14,
+            "draws": 0,
+            "qwen_wins": 36
+          }
+        },
+        "draws": 0,
+        "eight_on_break": {
+          "legal_qwen": 1
+        },
+        "endings": {
+          "eight_ball": 100
+        },
+        "games": 100,
+        "mean_shots": 21.38,
+        "one_shot_games": 1,
+        "one_shot_legal_eight_wins": 1,
+        "one_shot_share": 0.01,
+        "open_group_finishes": 1,
+        "paired_rack_bootstrap_95_percent_interval": [
+          0.17,
+          0.33
+        ],
+        "paired_rack_outcomes": {
+          "actor_sweep": 2,
+          "qwen_sweep": 27,
+          "split": 21
+        },
+        "qwen_called_pots": 615,
+        "qwen_fouls": 147,
+        "qwen_wins": 75,
+        "racks": 50,
+        "terminal_eight_outcomes": {
+          "actor_early": 9,
+          "actor_legal": 23,
+          "actor_other_foul": 1,
+          "actor_scratch": 6,
+          "qwen_early": 1,
+          "qwen_eight_on_break": 1,
+          "qwen_legal": 59,
+          "qwen_scratch": 1
+        }
+      },
+      "medium_eval_id": "evr_f21c9e275bdb42fb90af3ebe0820e2b7",
+      "medium_url": "https://platform.trajectory.ai/sf-hackathon/evaluate/runs/evr_f21c9e275bdb42fb90af3ebe0820e2b7/trajectories",
+      "minimal_actor_wins": 24,
+      "minimal_details": {
+        "actor_called_pots": 435,
+        "actor_fouls": 101,
+        "actor_match_score": 0.24,
+        "actor_wins": 24,
+        "by_actor_seat": {
+          "0": {
+            "actor_wins": 11,
+            "draws": 0,
+            "qwen_wins": 39
+          },
+          "1": {
+            "actor_wins": 13,
+            "draws": 0,
+            "qwen_wins": 37
+          }
+        },
+        "draws": 0,
+        "eight_on_break": {
+          "legal_qwen": 1
+        },
+        "endings": {
+          "eight_ball": 100
+        },
+        "games": 100,
+        "mean_shots": 21.3,
+        "one_shot_games": 1,
+        "one_shot_legal_eight_wins": 1,
+        "one_shot_share": 0.01,
+        "open_group_finishes": 1,
+        "paired_rack_bootstrap_95_percent_interval": [
+          0.17,
+          0.32
+        ],
+        "paired_rack_outcomes": {
+          "actor_sweep": 1,
+          "qwen_sweep": 27,
+          "split": 22
+        },
+        "qwen_called_pots": 639,
+        "qwen_fouls": 166,
+        "qwen_wins": 76,
+        "racks": 50,
+        "terminal_eight_outcomes": {
+          "actor_early": 11,
+          "actor_legal": 17,
+          "actor_other_foul": 2,
+          "actor_scratch": 2,
+          "qwen_early": 2,
+          "qwen_eight_on_break": 1,
+          "qwen_legal": 61,
+          "qwen_scratch": 5
+        }
+      },
+      "minimal_eval_id": "evr_03230d00180740d78e910745de26f821",
+      "minimal_url": "https://platform.trajectory.ai/sf-hackathon/evaluate/runs/evr_03230d00180740d78e910745de26f821/trajectories",
+      "paired_rack_bootstrap_95_percent_interval": [
+        -0.09,
+        0.12
+      ],
+      "tied_games": 67,
+      "worse_games": 16
+    }
+  },
+  "full_eval_ids": {
+    "claude": "evr_082271bc6c314fe5b2514f7d063398e5",
+    "gpt": "evr_f21c9e275bdb42fb90af3ebe0820e2b7"
+  },
+  "full_runs_submitted": true,
+  "minimal_break_report_file": "break_direct_match_v11_report.json",
+  "minimal_eval_ids": {
+    "claude": "evr_0bcc3a1b53dd4f01b1f6688e069d19d6",
+    "gpt": "evr_03230d00180740d78e910745de26f821"
+  },
+  "protocol": {
+    "bench_id": "bm_d8d99b64d0944de78d49c3d0f2a976b5",
+    "full_games_per_model": 100,
+    "medium_options": {
+      "max_output_tokens_per_trajectory": 65536,
+      "max_output_tokens_per_turn": 4096,
+      "max_turns_per_trajectory": 100,
+      "reasoning_effort": "medium",
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "trajectory_timeout_seconds": 1800,
+      "val_max_concurrent_trajectories": 8
+    },
+    "models": {
+      "claude": "anthropic/claude-sonnet-5.5",
+      "gpt": "openai/gpt-6.1-sol"
+    },
+    "qwen_checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+    "runtime_content_hash": "56d67a2d331dce8ac43acd39c002e9b59ebd6e58d7b34d9d9d433af18fd4240f",
+    "runtime_sha256": "7fbf94a50ec76e13eff2b8b188bcff12797fadedb94339e05da8f44a26889c33",
+    "smoke_games_per_model": 2,
+    "smoke_options": {
+      "max_output_tokens_per_trajectory": 65536,
+      "max_output_tokens_per_turn": 4096,
+      "max_turns_per_trajectory": 100,
+      "reasoning_effort": "medium",
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "trajectory_timeout_seconds": 1800,
+      "val_max_concurrent_trajectories": 8,
+      "val_num_tasks": 2
+    }
+  },
+  "smoke": {
+    "claude": {
+      "details": {
+        "actor_wins": 0,
+        "draws": 0,
+        "games": 2,
+        "qwen_wins": 2,
+        "selected_tasks": [
+          {
+            "actor_seat": 1,
+            "seed": 1500000010,
+            "task_id": "bmt_4a764d94f7d17288172543b070a4dd95"
+          },
+          {
+            "actor_seat": 1,
+            "seed": 1500000015,
+            "task_id": "bmt_5a4efb2d83f9e6afba8a9081e234dbe3"
+          }
+        ]
+      },
+      "model": "anthropic/claude-sonnet-5.5",
+      "native_games": 2,
+      "reasoning_effort": "medium",
+      "run_id": "evr_6f4d5392ff644e5aa709644ff711b1a8",
+      "scope": "smoke"
+    },
+    "gpt": {
+      "details": {
+        "actor_wins": 0,
+        "draws": 0,
+        "games": 2,
+        "qwen_wins": 2,
+        "selected_tasks": [
+          {
+            "actor_seat": 1,
+            "seed": 1500000010,
+            "task_id": "bmt_4a764d94f7d17288172543b070a4dd95"
+          },
+          {
+            "actor_seat": 1,
+            "seed": 1500000015,
+            "task_id": "bmt_5a4efb2d83f9e6afba8a9081e234dbe3"
+          }
+        ]
+      },
+      "model": "openai/gpt-6.1-sol",
+      "native_games": 2,
+      "reasoning_effort": "medium",
+      "run_id": "evr_4c8c94a61b1d4d4cbe661da901ae4eb3",
+      "scope": "smoke"
+    }
+  },
+  "smoke_actor_token_usage": {
+    "claude": {
+      "actor_calls": 12,
+      "catalog_actor_cost_usd": 0.127608,
+      "catalog_input_usd_per_million": 2.6,
+      "catalog_output_usd_per_million": 13.0,
+      "completion_tokens": 6274,
+      "max_prompt_tokens_per_call": 1737,
+      "prompt_tokens": 17710
+    },
+    "gpt": {
+      "actor_calls": 14,
+      "catalog_actor_cost_usd": 0.107362,
+      "catalog_input_usd_per_million": 2.6,
+      "catalog_output_usd_per_million": 13.0,
+      "completion_tokens": 5329,
+      "max_prompt_tokens_per_call": 1299,
+      "prompt_tokens": 14648
+    }
+  },
+  "status": "complete_with_posted_billing",
+  "strict_native_audit_passed": true,
+  "token_cost_scenario": {
+    "actor_calls_per_game_assumed_max": 44,
+    "actor_output_tokens_per_game_cap": 65536,
+    "caveat": "5000 input tokens per call is not an enforced cap; deployed Qwen price and sandbox charges are not fully bounded.",
+    "combined_200_game_model_cost_usd": 338.3,
+    "input_tokens_per_call_assumed_max": 5000,
+    "qwen_calls_per_game_in_scenario": 36,
+    "qwen_output_tokens_per_call_cap": 4096,
+    "status": "illustrative_not_certified_upper_bound"
+  },
+  "updated_at_utc": "2026-11-26T12:13:21.629585+00:00"
+}

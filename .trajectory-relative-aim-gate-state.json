@@ -1,0 +1,31 @@
+{
+  "diagnostics": {
+    "control": {
+      "diagnostic_id": "bmd_71d0913f57714710b3d030e2aa3dc033",
+      "submitted": true
+    },
+    "relative": {
+      "diagnostic_id": "bmd_978d6e58e93c417ea387889d8d0985b2",
+      "submitted": true
+    }
+  },
+  "evals": {
+    "control": {
+      "run_id": "evr_540daa978678495baa3145f386798c1b"
+    },
+    "relative": {
+      "run_id": "evr_58fed4818b264eab99fb22f8e19ce3a2"
+    }
+  },
+  "runtime_sha256": "9de201e9d45941d772c1e9edbd3b18362b9376199d04eafa5d2da27da5c6a7ec",
+  "specs": {
+    "control": {
+      "bench_id": "bm_fc1a7c8a66b34fefa5b03a97f91fdb44",
+      "operation_id": "iop_910416a267647142885f505cbac936a4"
+    },
+    "relative": {
+      "bench_id": "bm_01f974a7e488452dbd461bb4723dfe2c",
+      "operation_id": "iop_a93268d9436a97498ff443e3c627eba8"
+    }
+  }
+}

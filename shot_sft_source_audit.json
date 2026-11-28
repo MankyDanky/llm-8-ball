@@ -1,0 +1,1610 @@
+{
+  "heldout_v9_step49_eval": {
+    "bench_id": "bm_d49535d145e6476089df3d2bcb9ff03c",
+    "distinct_graded_task_ids": 1200,
+    "eval_run_id": "evr_510b48b98d3b45b98d959d870c7dd51a",
+    "graded_env_done": 1200,
+    "native_attempts": 1200,
+    "native_endings": {
+      "ENV_DONE": 1200
+    },
+    "parent_checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+    "reward_threshold": 0.78,
+    "selected_task_count": 1200,
+    "split": "test",
+    "status": "completed",
+    "threshold_distinct_task_ids": 621,
+    "threshold_eligible_members": 621
+  },
+  "note": "reward_threshold and best_per_task are mutually exclusive Trajectory dataset filters. Eligibility is native ENV_DONE and reward >= 0.78; the v4 scorer assigns this range only to legal called pots or wins. Individual reward explanations are sampled, not exhaustive.",
+  "physical_geometry_overlap": {
+    "holdout_geometry_counts": {
+      "league_v4_test_openings": 40,
+      "v4_test": 273,
+      "v9_test": 1200
+    },
+    "v4_selected_in_v9_any_train_geometry": 3169,
+    "v4_selected_vs_holdout_geometry": {
+      "league_v4_test_openings": 0,
+      "v4_test": 0,
+      "v9_test": 0
+    },
+    "v4_v9_selected_full_state": 113,
+    "v4_v9_selected_geometry": 113,
+    "v9_selected_vs_holdout_geometry": {
+      "league_v4_test_openings": 0,
+      "v4_test": 0,
+      "v9_test": 0
+    }
+  },
+  "source": "native Trajectory training metadata plus frozen local task datasets",
+  "sources": {
+    "v4": {
+      "all_env_done_task_ids": 5239,
+      "bench_id": "bm_c3a3af873c7342249af5543f97fc0d77",
+      "best_per_task_below_threshold_task_ids": 2070,
+      "best_per_task_expected_members": 5239,
+      "graded_env_done": 20952,
+      "guarded_replay_sample": {
+        "action_nonzero_counts": {
+          "cue_placement": 25,
+          "nonzero_elevation": 4,
+          "nonzero_top_spin": 13
+        },
+        "action_nonzero_fractions": {
+          "cue_placement": 0.20833333333333334,
+          "nonzero_elevation": 0.03333333333333333,
+          "nonzero_side_spin": 0.0,
+          "nonzero_top_spin": 0.10833333333333334
+        },
+        "angle_deg_sample_range": [
+          6.5,
+          356.65
+        ],
+        "called_ball_counts": {
+          "1": 7,
+          "10": 10,
+          "11": 9,
+          "12": 12,
+          "13": 6,
+          "14": 6,
+          "15": 4,
+          "2": 8,
+          "3": 6,
+          "4": 8,
+          "5": 10,
+          "6": 9,
+          "7": 8,
+          "8": 4,
+          "9": 13
+        },
+        "called_pocket_counts": {
+          "lb": 27,
+          "lc": 6,
+          "lt": 33,
+          "rb": 23,
+          "rc": 8,
+          "rt": 23
+        },
+        "distinct_called_balls": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "distinct_called_pockets": [
+          "lb",
+          "lc",
+          "lt",
+          "rb",
+          "rc",
+          "rt"
+        ],
+        "exact_native_reward_match_count": 120,
+        "examples": [
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 5823,
+            "trajectory_id": "traj_09da77edf4b44bf58aedfd157c4f5cdc"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 4634,
+            "trajectory_id": "traj_169e8ffcfeff49f0bf7ea9b60aa509f9"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 8185,
+            "trajectory_id": "traj_2a4c2e545e5c4920b95c633783400f86"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 9805,
+            "trajectory_id": "traj_edc46c134e1a49ad84f0863b3941dfb5"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 11374,
+            "trajectory_id": "traj_9331765cf0ad436a92342c5eb4d8ec46"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 6800,
+            "trajectory_id": "traj_2dd5e73423ba4343823d271b62411f44"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 10648,
+            "trajectory_id": "traj_954e9a574fa1445d8a5d8dd82cd58094"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 11481,
+            "trajectory_id": "traj_ffe6bb6c0074406cb906afec44a0967c"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 1058,
+            "trajectory_id": "traj_f3c77aecccaf4e8393178c990c5ac3fe"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 1027,
+            "trajectory_id": "traj_359d7cb634e5492196c696942755e434"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 8805,
+            "trajectory_id": "traj_7f74f7c6a11b4d6a94add02e1d796880"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 7904,
+            "trajectory_id": "traj_27feee0e3d6a494dbc05a261dc48fe13"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 1993,
+            "trajectory_id": "traj_6d78a4d2420746c2a5558a958bd9cbae"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 441,
+            "trajectory_id": "traj_0a316fbb271f42f1b436a0595451c0dd"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 8039,
+            "trajectory_id": "traj_2adf0a57b2c441099f2ed1aff6f4e91d"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 5475,
+            "trajectory_id": "traj_b326d155c6b14b2ca5f7ad128d27c064"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 686,
+            "trajectory_id": "traj_77dd10e258e84726a59340f9e6bb0062"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 9642,
+            "trajectory_id": "traj_4a74bb0db842423e98dab2ce8df6352d"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 4897,
+            "trajectory_id": "traj_5a01f1c27939409db062ad5eeee9beb5"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 4041,
+            "trajectory_id": "traj_636f58d3d0e74e4db5ca690cacffa151"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 6826,
+            "trajectory_id": "traj_8f8d320f718b4868a66bd22ce86dfebf"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 1722,
+            "trajectory_id": "traj_24f625620c3749cea121ec63e4a5008f"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 1914,
+            "trajectory_id": "traj_08b3a3b7baab425ba3b35b69dfa30bcd"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 10129,
+            "trajectory_id": "traj_33b267cb3f8c448f971b46162bf0c60a"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 5538,
+            "trajectory_id": "traj_a4508197053c41ec8746e5b90b700a16"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 293,
+            "trajectory_id": "traj_2922ad02323d4e76bb88fa2e7b0e5694"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 579,
+            "trajectory_id": "traj_6c83a0ca5d184a6096d4f82d4e2b730d"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 9687,
+            "trajectory_id": "traj_70c4d3cc36324c42a71843ec116afec8"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 4185,
+            "trajectory_id": "traj_67274ff3ea7a48a595c2e433634c0c0e"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 1202,
+            "trajectory_id": "traj_d188b8410ba246aa9a46685ddec29795"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 11911,
+            "trajectory_id": "traj_b3f49d3de74442f1abf4db619e622f5b"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 8557,
+            "trajectory_id": "traj_a7cb1c9410c14c9a902782407dda1b29"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 8958,
+            "trajectory_id": "traj_6aeea0e885374447815f9c05ff992214"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 11251,
+            "trajectory_id": "traj_937e7627bd334c08bd7c7794153c91c8"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 11774,
+            "trajectory_id": "traj_143e453c49df41fa92862dfdf760916c"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 11248,
+            "trajectory_id": "traj_77b29d193ac4492e9b350f7a742a07ea"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 9189,
+            "trajectory_id": "traj_8721cd71463247f7ae0139354291f557"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 232,
+            "trajectory_id": "traj_ced523925f2a49f29b99870d2d808a41"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 6447,
+            "trajectory_id": "traj_837a8e1572584d84b516a4dc90864487"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 570,
+            "trajectory_id": "traj_9c44e5014453426da7e7284315adef4b"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 6022,
+            "trajectory_id": "traj_fb34e38224f54fa695ffd2f97789a9cd"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 1.0,
+            "reward_kind": "win",
+            "source_reward": 1.0,
+            "task_index": 2939,
+            "trajectory_id": "traj_3e55b41f82ab4616ad09cfc6b265d84b"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 6026,
+            "trajectory_id": "traj_bd9c5f6725824afc8088cec1921e0aba"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 1.0,
+            "reward_kind": "win",
+            "source_reward": 1.0,
+            "task_index": 3118,
+            "trajectory_id": "traj_a0ad1779694041278521a2833d821f7e"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 10470,
+            "trajectory_id": "traj_b99daba37e0943328647cc47d11347bf"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 916,
+            "trajectory_id": "traj_a9ba0c6266fb4c49949248c2179fc5fa"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 7504,
+            "trajectory_id": "traj_f7e9a94415ce47a8b1c3d62ca8ca1291"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 1095,
+            "trajectory_id": "traj_60a82a54f07d4a27aceb328afea90368"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 6532,
+            "trajectory_id": "traj_beb66ff7070b44a9804855a09798943b"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 5303,
+            "trajectory_id": "traj_eefecc4d65fc411bb946cc1d4fd81897"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 10310,
+            "trajectory_id": "traj_a5c3ad6cf497433aa558f45f6ce007bb"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 1749,
+            "trajectory_id": "traj_0926bfb95f4b4ff5831cf92fafa1115f"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 6230,
+            "trajectory_id": "traj_bd7d0ae50b9c41ed95a2e562e2c149f5"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 5497,
+            "trajectory_id": "traj_22cc087b452c41f2bc15db35ebdc4898"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 1395,
+            "trajectory_id": "traj_601c4163f7e640169f21c44e9f7e188b"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 23,
+            "trajectory_id": "traj_54f6d790277043cca64b832d9b8224a5"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 3251,
+            "trajectory_id": "traj_ac2e889ab07c45d28ee6010a2d49ce75"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 8224,
+            "trajectory_id": "traj_2524c448789d46ad8755116a5ac44281"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 4241,
+            "trajectory_id": "traj_573cc4788b6a4785aa0b5c3060297caf"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 5331,
+            "trajectory_id": "traj_ebda463ab3064a469240c9bad8b4c358"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 5665,
+            "trajectory_id": "traj_63bcfaf8de8d4c04b506ac992bbdbe50"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 7790,
+            "trajectory_id": "traj_e19c1da8e5c546b29c2204b30d9bf155"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 10468,
+            "trajectory_id": "traj_6984b90bbaab481285875d9f207bf707"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 3140,
+            "trajectory_id": "traj_d7bef3a6dea04f179e9a706343014418"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 8691,
+            "trajectory_id": "traj_37d89a445b5a48d1a4c28566f78b2030"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 11512,
+            "trajectory_id": "traj_ab2fdfdaa6d44588bdb8ef9d35855ed1"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 5173,
+            "trajectory_id": "traj_edb674d80adc48519c80124636d39eb0"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 2418,
+            "trajectory_id": "traj_1d03114bf8f945a39adac1f23926e2f7"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 1964,
+            "trajectory_id": "traj_d5b10dd13fc24ba895bc4c7a27055534"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 2095,
+            "trajectory_id": "traj_02dadeb900f140eba6c79a41d4968ade"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 983,
+            "trajectory_id": "traj_6a9ff98ff44d40d3965e1eed8f59e3ec"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 8097,
+            "trajectory_id": "traj_eb5fb0cfa1094076b8fbe5057bfca439"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 3218,
+            "trajectory_id": "traj_cfb16ffe764a43008b3c64e1c4b8568b"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 289,
+            "trajectory_id": "traj_1ba546fe383f4c3da680cb0c1cff8164"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 8329,
+            "trajectory_id": "traj_b8f20bd98a3a4dfc9c479ac51d252dc4"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 3385,
+            "trajectory_id": "traj_abc2428ef75142e5831c17d2d7d3f522"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 1.0,
+            "reward_kind": "win",
+            "source_reward": 1.0,
+            "task_index": 5949,
+            "trajectory_id": "traj_21c2ddc5a83943739bf5180f4d8f85cd"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 9370,
+            "trajectory_id": "traj_636620f142224df4be3e465f27439b8e"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 8245,
+            "trajectory_id": "traj_ee8cad3e84fb4ce68f4ebe1aa60f3462"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 2365,
+            "trajectory_id": "traj_2ca4cada677540669f675601b4195b72"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 5742,
+            "trajectory_id": "traj_a8f6cbb268884c888d94029fe8e0029a"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 2855,
+            "trajectory_id": "traj_347afc1877a94a0fb2f83394481712d7"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 3426,
+            "trajectory_id": "traj_0f6f88a3da6b421fa1d73733df2dc15a"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 3135,
+            "trajectory_id": "traj_8ec9a16107fd4e278659e8deb539bdcd"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 6544,
+            "trajectory_id": "traj_3d4716f227d640758e885e19c3225b50"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 7616,
+            "trajectory_id": "traj_5ed6f3dab14d457d81852a50b0580513"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 11531,
+            "trajectory_id": "traj_5701eecce4d5426f8ac6420dd6f4e33d"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 11923,
+            "trajectory_id": "traj_faf8178ba29f42e4a3152b0d7db0da32"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 8800,
+            "trajectory_id": "traj_fb3da3b6208b49598754e5593566bccc"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 11561,
+            "trajectory_id": "traj_141c936c892740b38bc190cc7ebf23a1"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 31,
+            "trajectory_id": "traj_a4b33c0819104d4f8ff6667a24cf8d4b"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 9499,
+            "trajectory_id": "traj_4b4382a0a4fa4474beb1c74a8e0e8382"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 6955,
+            "trajectory_id": "traj_d13020c9d531456284e8974e2dc3fca0"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 7475,
+            "trajectory_id": "traj_dff81a8f060c44a0b060db2c88adaa6f"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 7902,
+            "trajectory_id": "traj_a35388cd544d451ab99a898578c6ff21"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 2464,
+            "trajectory_id": "traj_6bc88685c2ab46069f40990030ceb931"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 7161,
+            "trajectory_id": "traj_cc6849728edb46b992098c901b39b05c"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 5347,
+            "trajectory_id": "traj_e5455216ee9b4bf6a24d368b36b60505"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 6939,
+            "trajectory_id": "traj_b3960f00c79b41578f4c20994984be48"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 1.0,
+            "reward_kind": "win",
+            "source_reward": 1.0,
+            "task_index": 719,
+            "trajectory_id": "traj_bf765cd7d1ba4f68b5a97719daa6dbe1"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 3457,
+            "trajectory_id": "traj_a8422175f81142dea3df07d34ec59fd2"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 5240,
+            "trajectory_id": "traj_c6d9e4aa53fe417ebf20dc13a362124a"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 471,
+            "trajectory_id": "traj_6cdab89df554456d8612d0272f794227"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 1193,
+            "trajectory_id": "traj_6358db78867d4de4b8ba4d00df3cfa35"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 7477,
+            "trajectory_id": "traj_74727956a85641a1903ad24e22660fd2"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 3220,
+            "trajectory_id": "traj_09567b7e45c74645bc0c67a06c8cfc6d"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 1270,
+            "trajectory_id": "traj_bf756777d6044285b7b9e6d69029a40b"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 2466,
+            "trajectory_id": "traj_05f80d8db8ad4cbda4847d07efb2dc38"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 3411,
+            "trajectory_id": "traj_063e1ce33b924c48810d83d547b030d7"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 9927,
+            "trajectory_id": "traj_bbfea71c8a4e49928353e8a1704e10e4"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 4444,
+            "trajectory_id": "traj_c8d9ddd6cf724d37ac690987b7d4a358"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 3367,
+            "trajectory_id": "traj_bde22057e92d409b87033011386d7e3c"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 2118,
+            "trajectory_id": "traj_62f35028067e4ce186ffd4d9ee558621"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 10479,
+            "trajectory_id": "traj_c8145f658cb84fb4bf2fa34ff05d9bba"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 4911,
+            "trajectory_id": "traj_59f9236bd8314ae09fd331b6dfba6844"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 1589,
+            "trajectory_id": "traj_f7aea4f8990b44b9812c1ff77172f787"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 3143,
+            "trajectory_id": "traj_cb7ccf2735dd4d93918ac9da6709527e"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 2143,
+            "trajectory_id": "traj_392d92078d8c45a5a3b829db68ec0ace"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 8230,
+            "trajectory_id": "traj_bc16be3110df4688a0c606816630a7d8"
+          },
+          {
+            "clean_success": true,
+            "foul": false,
+            "ignored_separating_cushion_events": 0,
+            "replayed_reward": 0.78,
+            "reward_kind": "called_pot",
+            "source_reward": 0.78,
+            "task_index": 6052,
+            "trajectory_id": "traj_46ac4ee16def43d5b4f79f1059ec5af1"
+          }
+        ],
+        "guarded_clean_success_count": 120,
+        "guarded_clean_success_fraction": 1.0,
+        "intent_counts": {
+          "pot": 120
+        },
+        "power_sample_range": [
+          0.005,
+          0.3746388534835307
+        ],
+        "replay_error_counts": {},
+        "replay_reward_min_max": [
+          0.78,
+          1.0
+        ],
+        "sample_size": 120,
+        "selection": "SHA256('sft-v4-replay-v1:' + trajectory_id), first 120"
+      },
+      "native_attempts": 20976,
+      "native_endings": {
+        "CANCELLED": 24,
+        "ENV_DONE": 20952
+      },
+      "reward_threshold": 0.78,
+      "run_id": "trn_189a30e22e514d4585641b085ca1e786",
+      "run_status": "cancelled",
+      "samples": {
+        "called_pot": {
+          "assistant_reply": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 139.06,\n  \"power\": 0.05491880790513507,\n  \"side_spin\": 0,\n  \"top_spin\": 0,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"1\",\n  \"call_pocket\": \"lt\"\n}",
+          "native_reward_components": [
+            {
+              "explanation": "{\"schema_valid\":true,\"intent\":\"pot\",\"action\":{\"intent\":\"pot\",\"angle_deg\":139.06,\"power\":0.05491880790513507,\"side_spin\":0.0,\"top_spin\":0.0,\"elevation_deg\":0.0,\"call_ball\":\"1\",\"call_pocket\":\"lt\"},\"first_hit\":\"1\",\"pocketed\":[\"1\"],\"foul\":false,\"scratch\":false,\"rail_after_contact\":false,\"called_pot\":true,\"pocket_events\":[[\"1\",\"lt\"]],\"event_count\":9,\"cue_final\":[0.16851,1.67534],\"reward_kind\":\"called_pot\",\"target_progress\":0.0,\"terminal_win\":false,\"terminal_loss\":false}",
+              "name": "v3_shot_reward",
+              "scaled_value": 0.78,
+              "score_range_max": 1.0,
+              "score_range_min": 0.0,
+              "value": 0.78,
+              "weight": 1.0
+            }
+          ],
+          "system_prompt_exact_match": true,
+          "trajectory_id": "traj_00004bbe7ad54f85b1e2dea270eda46f",
+          "user_prompt_diff": [
+            "--- historical",
+            "+++ current",
+            "@@ -1,7 +1,7 @@",
+            " Choose one physical shot. Required JSON shape: {\"intent\":\"pot\",\"angle_deg\":number,\"power\":number,\"side_spin\":number,\"top_spin\":number,\"elevation_deg\":number,\"call_ball\":\"id\",\"call_pocket\":\"id\"} OR {\"intent\":\"safety\",\"angle_deg\":number,\"power\":number,\"side_spin\":number,\"top_spin\":number,\"elevation_deg\":number}",
+            " Phase=regular; your group=solids; cue placement=none; legal first contacts=1,2,3,4,5,6.",
+            " Coordinates are meters: +x right, +y up-table. Angle 0\u00b0 right, 90\u00b0 up, 180\u00b0 left, 270\u00b0 down; any finite angle is allowed and wraps at 360\u00b0.",
+            "-Power 0..1 maps to cue speed 0.35..6.35 m/s. side_spin -1 right/+1 left; top_spin -1 draw/+1 follow; side_spin\u00b2+top_spin\u00b2<=0.9025. Elevation 0..<90\u00b0; 0 is level. Use any legal combination, including banks, kicks, jump/masse, and safeties.",
+            "+Power 0..1 maps to cue speed 0.35..6.35 m/s. side_spin -1 right/+1 left; top_spin -1 draw/+1 follow; side_spin\u00b2+top_spin\u00b2<=0.9025. Elevation 0..<90\u00b0; 0 is level. Use any legal combination, including banks, kicks, and safeties. Elevation changes the strike response; this simulator does not produce airborne jump shots.",
+            " Table width=0.9906, length=1.9812, ball radius=0.028575. Pocket centers: lb=(-0.029,-0.029); lc=(-0.069,0.991); lt=(-0.029,2.011); rb=(1.020,-0.029); rc=(1.059,0.991); rt=(1.020,2.011)",
+            " Balls: cue=(0.8358,1.1740); 15=(0.3807,0.6893); 3=(0.4611,0.9242); 1=(0.3103,1.6386); 5=(0.5599,1.1666); 8=(0.1235,1.4825); 6=(0.1804,0.9167); 11=(0.5337,1.6599); 13=(0.0578,1.3930); 10=(0.9277,1.5140); 12=(0.8257,0.4315); 14=(0.4528,1.9462); 9=(0.5813,1.8324); 2=(0.8086,1.6820); 4=(0.2590,1.1438)",
+            " For intent=pot, call one legal ball and one pocket: lb/lc/lt/rb/rc/rt. Only a clean pot into that exact pocket retains your turn. Use intent=safety with no call when you prefer defense. Hitting the wrong group first, scratching, or pocketing the 8 early is a foul."
+          ],
+          "user_prompt_exact_match": false
+        },
+        "multi_pot": {
+          "assistant_reply": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 88.42,\n  \"power\": 0.21433849038691776,\n  \"side_spin\": 0,\n  \"top_spin\": 0,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"7\",\n  \"call_pocket\": \"rt\"\n}",
+          "native_reward_components": [
+            {
+              "explanation": "{\"schema_valid\":true,\"intent\":\"pot\",\"action\":{\"intent\":\"pot\",\"angle_deg\":88.42,\"power\":0.21433849038691777,\"side_spin\":0.0,\"top_spin\":0.0,\"elevation_deg\":0.0,\"call_ball\":\"7\",\"call_pocket\":\"rt\"},\"first_hit\":\"7\",\"pocketed\":[\"4\",\"7\"],\"foul\":false,\"scratch\":false,\"rail_after_contact\":true,\"called_pot\":true,\"pocket_events\":[[\"4\",\"lt\"],[\"7\",\"rt\"]],\"event_count\":33,\"cue_final\":[0.13212,1.87819],\"reward_kind\":\"called_pot\",\"target_progress\":0.0,\"terminal_win\":false,\"terminal_loss\":false}",
+              "name": "v3_shot_reward",
+              "scaled_value": 0.82,
+              "score_range_max": 1.0,
+              "score_range_min": 0.0,
+              "value": 0.82,
+              "weight": 1.0
+            }
+          ],
+          "system_prompt_exact_match": true,
+          "trajectory_id": "traj_031a015a611b41429f00bd595a3e2548",
+          "user_prompt_diff": [
+            "--- historical",
+            "+++ current",
+            "@@ -1,7 +1,7 @@",
+            " Choose one physical shot. Required JSON shape: {\"intent\":\"pot\",\"angle_deg\":number,\"power\":number,\"side_spin\":number,\"top_spin\":number,\"elevation_deg\":number,\"call_ball\":\"id\",\"call_pocket\":\"id\"} OR {\"intent\":\"safety\",\"angle_deg\":number,\"power\":number,\"side_spin\":number,\"top_spin\":number,\"elevation_deg\":number}",
+            " Phase=regular; your group=open; cue placement=none; legal first contacts=1,2,3,4,5,6,7,9,10,11,12,13,14,15.",
+            " Coordinates are meters: +x right, +y up-table. Angle 0\u00b0 right, 90\u00b0 up, 180\u00b0 left, 270\u00b0 down; any finite angle is allowed and wraps at 360\u00b0.",
+            "-Power 0..1 maps to cue speed 0.35..6.35 m/s. side_spin -1 right/+1 left; top_spin -1 draw/+1 follow; side_spin\u00b2+top_spin\u00b2<=0.9025. Elevation 0..<90\u00b0; 0 is level. Use any legal combination, including banks, kicks, jump/masse, and safeties.",
+            "+Power 0..1 maps to cue speed 0.35..6.35 m/s. side_spin -1 right/+1 left; top_spin -1 draw/+1 follow; side_spin\u00b2+top_spin\u00b2<=0.9025. Elevation 0..<90\u00b0; 0 is level. Use any legal combination, including banks, kicks, and safeties. Elevation changes the strike response; this simulator does not produce airborne jump shots.",
+            " Table width=0.9906, length=1.9812, ball radius=0.028575. Pocket centers: lb=(-0.029,-0.029); lc=(-0.069,0.991); lt=(-0.029,2.011); rb=(1.020,-0.029); rc=(1.059,0.991); rt=(1.020,2.011)",
+            " Balls: cue=(0.2030,0.2556); 7=(0.2620,1.1062); 10=(0.4731,1.4538); 11=(0.6013,1.3993); 1=(0.2453,1.4235); 8=(0.7976,1.5907); 9=(0.7250,1.4157); 12=(0.2233,1.5230); 5=(0.4792,1.5396); 6=(0.5615,1.6087); 14=(0.9407,1.7497); 4=(0.0318,1.8479); 13=(0.2746,1.5947); 2=(0.4309,1.7662); 15=(0.5738,1.7784); 3=(0.1118,1.1083)",
+            " For intent=pot, call one legal ball and one pocket: lb/lc/lt/rb/rc/rt. Only a clean pot into that exact pocket retains your turn. Use intent=safety with no call when you prefer defense. Hitting the wrong group first, scratching, or pocketing the 8 early is a foul."
+          ],
+          "user_prompt_exact_match": false
+        },
+        "win": {
+          "assistant_reply": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 210.21,\n  \"power\": 0.04,\n  \"side_spin\": 0,\n  \"top_spin\": 0,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"8\",\n  \"call_pocket\": \"lb\"\n}",
+          "native_reward_components": [
+            {
+              "explanation": "{\"schema_valid\":true,\"intent\":\"pot\",\"action\":{\"intent\":\"pot\",\"angle_deg\":210.21,\"power\":0.04,\"side_spin\":0.0,\"top_spin\":0.0,\"elevation_deg\":0.0,\"call_ball\":\"8\",\"call_pocket\":\"lb\"},\"first_hit\":\"8\",\"pocketed\":[\"8\"],\"foul\":false,\"scratch\":false,\"rail_after_contact\":false,\"called_pot\":true,\"pocket_events\":[[\"8\",\"lb\"]],\"event_count\":9,\"cue_final\":[0.26792,0.33416],\"reward_kind\":\"win\",\"target_progress\":0.0,\"terminal_win\":true,\"terminal_loss\":false}",
+              "name": "v3_shot_reward",
+              "scaled_value": 1.0,
+              "score_range_max": 1.0,
+              "score_range_min": 0.0,
+              "value": 1.0,
+              "weight": 1.0
+            }
+          ],
+          "system_prompt_exact_match": true,
+          "trajectory_id": "traj_009946908ecc4a5197d5ee40449a9c21",
+          "user_prompt_diff": [
+            "--- historical",
+            "+++ current",
+            "@@ -1,7 +1,7 @@",
+            " Choose one physical shot. Required JSON shape: {\"intent\":\"pot\",\"angle_deg\":number,\"power\":number,\"side_spin\":number,\"top_spin\":number,\"elevation_deg\":number,\"call_ball\":\"id\",\"call_pocket\":\"id\"} OR {\"intent\":\"safety\",\"angle_deg\":number,\"power\":number,\"side_spin\":number,\"top_spin\":number,\"elevation_deg\":number}",
+            " Phase=regular; your group=solids; cue placement=none; legal first contacts=8.",
+            " Coordinates are meters: +x right, +y up-table. Angle 0\u00b0 right, 90\u00b0 up, 180\u00b0 left, 270\u00b0 down; any finite angle is allowed and wraps at 360\u00b0.",
+            "-Power 0..1 maps to cue speed 0.35..6.35 m/s. side_spin -1 right/+1 left; top_spin -1 draw/+1 follow; side_spin\u00b2+top_spin\u00b2<=0.9025. Elevation 0..<90\u00b0; 0 is level. Use any legal combination, including banks, kicks, jump/masse, and safeties.",
+            "+Power 0..1 maps to cue speed 0.35..6.35 m/s. side_spin -1 right/+1 left; top_spin -1 draw/+1 follow; side_spin\u00b2+top_spin\u00b2<=0.9025. Elevation 0..<90\u00b0; 0 is level. Use any legal combination, including banks, kicks, and safeties. Elevation changes the strike response; this simulator does not produce airborne jump shots.",
+            " Table width=0.9906, length=1.9812, ball radius=0.028575. Pocket centers: lb=(-0.029,-0.029); lc=(-0.069,0.991); lt=(-0.029,2.011); rb=(1.020,-0.029); rc=(1.059,0.991); rt=(1.020,2.011)",
+            " Balls: 8=(0.4030,0.3237); cue=(0.7032,0.5088)",
+            " For intent=pot, call one legal ball and one pocket: lb/lc/lt/rb/rc/rt. Only a clean pot into that exact pocket retains your turn. Use intent=safety with no call when you prefer defense. Hitting the wrong group first, scratching, or pocketing the 8 early is a foul."
+          ],
+          "user_prompt_exact_match": false
+        }
+      },
+      "threshold_category_examples": {
+        "regular/anywhere/open": 642,
+        "regular/anywhere/solids": 633,
+        "regular/anywhere/stripes": 640,
+        "regular/none/open": 3558,
+        "regular/none/solids": 3148,
+        "regular/none/stripes": 3116
+      },
+      "threshold_category_states": {
+        "regular/anywhere/open": 172,
+        "regular/anywhere/solids": 173,
+        "regular/anywhere/stripes": 172,
+        "regular/none/open": 955,
+        "regular/none/solids": 856,
+        "regular/none/stripes": 841
+      },
+      "threshold_distinct_physical_geometries": 3169,
+      "threshold_distinct_state_fingerprints": 3169,
+      "threshold_distinct_task_ids": 3169,
+      "threshold_eligible_members": 11737,
+      "threshold_phase_examples": {
+        "regular": 11737
+      },
+      "threshold_phase_states": {
+        "regular": 3169
+      },
+      "threshold_reward_values": {
+        "0.78": 11465,
+        "0.82": 25,
+        "1.0": 247
+      }
+    },
+    "v9": {
+      "action_sample": {
+        "action_nonzero_counts": {
+          "cue_placement": 28,
+          "elevation": 0,
+          "side_spin": 0,
+          "top_spin": 120
+        },
+        "action_nonzero_fractions": {
+          "cue_placement": 0.23333333333333334,
+          "elevation": 0.0,
+          "side_spin": 0.0,
+          "top_spin": 1.0
+        },
+        "angle_deg_sample_range": [
+          6.06,
+          351.82
+        ],
+        "distinct_called_balls": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "distinct_called_pockets": [
+          "lb",
+          "lc",
+          "lt",
+          "rb",
+          "rc",
+          "rt"
+        ],
+        "intent_counts": {
+          "pot": 120
+        },
+        "power_sample_range": [
+          0.016,
+          0.22
+        ],
+        "reward_kind_counts": {
+          "called_pot": 101,
+          "win": 19
+        },
+        "sample_size": 120,
+        "selection": "SHA256('sft-v9-actions-v1:' + trajectory_id), first 120"
+      },
+      "all_env_done_task_ids": 772,
+      "bench_id": "bm_d49535d145e6476089df3d2bcb9ff03c",
+      "best_per_task_below_threshold_task_ids": 302,
+      "best_per_task_expected_members": 772,
+      "graded_env_done": 3088,
+      "native_attempts": 3088,
+      "native_endings": {
+        "ENV_DONE": 3088
+      },
+      "reward_threshold": 0.78,
+      "run_id": "trn_06825c74102d42ea93bdbc4797f2df90",
+      "run_status": "succeeded",
+      "samples": {
+        "called_pot": {
+          "assistant_reply": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 144.14,\n  \"power\": 0.095,\n  \"side_spin\": 0,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"6\",\n  \"call_pocket\": \"lt\"\n}",
+          "native_reward_components": [
+            {
+              "explanation": "{\"schema_valid\":true,\"intent\":\"pot\",\"action\":{\"intent\":\"pot\",\"angle_deg\":144.14,\"power\":0.095,\"side_spin\":0.0,\"top_spin\":0.1,\"elevation_deg\":0.0,\"call_ball\":\"6\",\"call_pocket\":\"lt\"},\"first_hit\":\"6\",\"pocketed\":[\"6\"],\"foul\":false,\"scratch\":false,\"rail_after_contact\":false,\"called_pot\":true,\"pocket_events\":[[\"6\",\"lt\"]],\"event_count\":8,\"cue_final\":[0.19305,1.95062],\"ignored_separating_cushion_events\":0,\"reward_kind\":\"called_pot\",\"target_progress\":0.0,\"terminal_win\":false,\"terminal_loss\":false,\"reward_v3\":0.78,\"successor_opportunity\":0.439077,\"successor_group\":\"solids\",\"successor_turn\":1,\"reward_v6\":0.845862}",
+              "name": "v6_shot_reward",
+              "scaled_value": 0.845862,
+              "score_range_max": 1.0,
+              "score_range_min": 0.0,
+              "value": 0.845862,
+              "weight": 1.0
+            }
+          ],
+          "system_prompt_exact_match": true,
+          "trajectory_id": "traj_002f4fde013b4fbea635b1cc97315a89",
+          "user_prompt_diff": [],
+          "user_prompt_exact_match": true
+        },
+        "win": {
+          "assistant_reply": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 78.38,\n  \"power\": 0.09,\n  \"side_spin\": 0,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"8\",\n  \"call_pocket\": \"rt\"\n}",
+          "native_reward_components": [
+            {
+              "explanation": "{\"schema_valid\":true,\"intent\":\"pot\",\"action\":{\"intent\":\"pot\",\"angle_deg\":78.38,\"power\":0.09,\"side_spin\":0.0,\"top_spin\":0.1,\"elevation_deg\":0.0,\"call_ball\":\"8\",\"call_pocket\":\"rt\"},\"first_hit\":\"8\",\"pocketed\":[\"8\"],\"foul\":false,\"scratch\":false,\"rail_after_contact\":true,\"called_pot\":true,\"pocket_events\":[[\"8\",\"rt\"]],\"event_count\":11,\"cue_final\":[0.49853,1.87437],\"ignored_separating_cushion_events\":0,\"reward_kind\":\"win\",\"target_progress\":0.0,\"terminal_win\":true,\"terminal_loss\":false,\"reward_v3\":1.0,\"successor_opportunity\":null,\"successor_group\":null,\"successor_turn\":null,\"reward_v6\":1.0}",
+              "name": "v6_shot_reward",
+              "scaled_value": 1.0,
+              "score_range_max": 1.0,
+              "score_range_min": 0.0,
+              "value": 1.0,
+              "weight": 1.0
+            }
+          ],
+          "system_prompt_exact_match": true,
+          "trajectory_id": "traj_02b8fea7efad4979887f19f715ddacfe",
+          "user_prompt_diff": [],
+          "user_prompt_exact_match": true
+        }
+      },
+      "threshold_category_examples": {
+        "break/behind_line/open": 8,
+        "regular/anywhere/open": 96,
+        "regular/anywhere/solids": 131,
+        "regular/anywhere/stripes": 128,
+        "regular/none/open": 329,
+        "regular/none/solids": 611,
+        "regular/none/stripes": 543
+      },
+      "threshold_category_states": {
+        "break/behind_line/open": 2,
+        "regular/anywhere/open": 24,
+        "regular/anywhere/solids": 33,
+        "regular/anywhere/stripes": 32,
+        "regular/none/open": 86,
+        "regular/none/solids": 156,
+        "regular/none/stripes": 137
+      },
+      "threshold_distinct_physical_geometries": 470,
+      "threshold_distinct_state_fingerprints": 470,
+      "threshold_distinct_task_ids": 470,
+      "threshold_eligible_members": 1846,
+      "threshold_phase_examples": {
+        "break": 8,
+        "regular": 1838
+      },
+      "threshold_phase_states": {
+        "break": 2,
+        "regular": 468
+      },
+      "threshold_reward_values": {
+        "max": 1.0,
+        "min": 0.78
+      }
+    }
+  },
+  "version": "shot-sft-source-audit-v1"
+}

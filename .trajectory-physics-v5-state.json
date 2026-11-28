@@ -1,0 +1,210 @@
+{
+  "operations": {
+    "0936ae97ae1231a3408ca54bbb70fc89a5a0833c1e7f1f3b7b3ef62dc79dfecb": {
+      "diagnostic_id": "bmd_c6bf5ac8f7e54a08b9f0e800120bf928",
+      "idempotency_key": "1c80e681-772c-54f8-9b8e-97cdbd888770",
+      "request": {
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 1280,
+          "max_output_tokens_per_turn": 1024,
+          "reasoning_effort": "off",
+          "temperature": 0.0
+        },
+        "runtime_digest": "4150b6facc1a7b2f7619754fd9cb930fea86fe51bf496385392b208e449ae3d3",
+        "split": "test",
+        "task_id": 0
+      }
+    },
+    "0d04e8f35059815763a5579c0a376fefbb05f7c232ca9fdc80580169fd7fc2f4": {
+      "bench_id": "bm_f829ce87b8e14200ba64029514863d91",
+      "idempotency_key": "6c485b3d-ff42-5115-9626-d6c17e020b09",
+      "operation_id": "iop_700dbb4ed7acc2aae12ba164fb25db5f",
+      "request": {
+        "kind": "upload",
+        "project_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "runtime_digest": "4150b6facc1a7b2f7619754fd9cb930fea86fe51bf496385392b208e449ae3d3",
+        "spec_name": "eight-ball-full-control-shots-v5"
+      }
+    },
+    "195a4302487a67bcc400cc016b5416c7bb332f6bfe708e3a305ecbee7f5e8f85": {
+      "diagnostic_id": "bmd_f65c3b3f5ab54f6bb57840335615eb6b",
+      "idempotency_key": "de7fa25f-b8ef-5336-9161-f455349575cc",
+      "request": {
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 1280,
+          "max_output_tokens_per_turn": 1024,
+          "reasoning_effort": "off",
+          "temperature": 0.0
+        },
+        "runtime_digest": "d14bc4ef40f025e8e94f3810d72791aa8c8c16ea3e746682d6cc16c2eaf16a62",
+        "split": "train",
+        "task_id": 0
+      }
+    },
+    "4377b5b11757a00532f1f6df33818ea9792b2244e1130e85cc1d711d37fc76a8": {
+      "bench_id": "bm_0bd5ed8ad94b4a7cadef77ffcad201b3",
+      "idempotency_key": "4d349964-7dc6-5261-9c5f-ea534170c59a",
+      "operation_id": "iop_01770fadac89c6bc3c091e801d4efcdd",
+      "request": {
+        "kind": "upload",
+        "project_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "runtime_digest": "6af88466f71e66be4ed493cc104b51246db799c8cc7112d35393c25e202951b7",
+        "spec_name": "eight-ball-full-control-shots-v5"
+      }
+    },
+    "539c58b78afafd13275df6172a2740fcf4b47e2db36c29cd11ed915fcf9816f9": {
+      "idempotency_key": "c6dfb891-c5c4-5ed9-b498-c6ae7097d08f",
+      "request": {
+        "bench_id": "bm_f829ce87b8e14200ba64029514863d91",
+        "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+        "kind": "train",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "algorithm": "gspo",
+          "batch_size": 8,
+          "group_size": 4,
+          "load_weights_only": true,
+          "max_concurrent_trajectories": 48,
+          "max_output_tokens_per_trajectory": 1280,
+          "max_output_tokens_per_turn": 1024,
+          "num_steps": 25,
+          "reasoning_effort": "off",
+          "temperature": 1.0,
+          "val_interval_steps": 10,
+          "val_max_output_tokens_per_trajectory": 1280,
+          "val_max_output_tokens_per_turn": 1024,
+          "val_num_tasks": 32,
+          "val_temperature": 0.0
+        },
+        "replicate": "primary",
+        "source_training_id": "trn_6ccf4637e4cf4695a86fa98d10de3278"
+      },
+      "run_id": "trn_110a9963719346b5902b27b4d6c6cb88"
+    },
+    "657dd167875cfb23618257ac2bef83581294d6e1ce56ce886390ad3e84198f29": {
+      "diagnostic_id": "bmd_8b72ac05cdb84d878b033ae03fb62745",
+      "idempotency_key": "1bce6810-e27f-54d9-9053-d98ec030fcd0",
+      "request": {
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 1280,
+          "max_output_tokens_per_turn": 1024,
+          "reasoning_effort": "off",
+          "temperature": 0.0
+        },
+        "runtime_digest": "4150b6facc1a7b2f7619754fd9cb930fea86fe51bf496385392b208e449ae3d3",
+        "split": "train",
+        "task_id": 0
+      }
+    },
+    "7280fff9b1efaa28181e496cafbfbdc61cc8d97fff643818451054e429d51d92": {
+      "diagnostic_id": "bmd_bccbbff0c4de4b43bef27cb1ba2e0006",
+      "idempotency_key": "23f6f2bc-7680-52fe-ae5f-f5d6234f42c4",
+      "request": {
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 1280,
+          "max_output_tokens_per_turn": 1024,
+          "reasoning_effort": "off",
+          "temperature": 0.0
+        },
+        "runtime_digest": "6af88466f71e66be4ed493cc104b51246db799c8cc7112d35393c25e202951b7",
+        "split": "train",
+        "task_id": 0
+      }
+    },
+    "7470170252adb24dbedf2114f44c50292f850debdb5ae495ab90d2cf3c88c25c": {
+      "diagnostic_id": "bmd_de6ce443536d4c14a3b792d7b3c6c13e",
+      "idempotency_key": "4927d08f-183c-5495-ba6d-ef97aa40e820",
+      "request": {
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 1280,
+          "max_output_tokens_per_turn": 1024,
+          "reasoning_effort": "off",
+          "temperature": 0.0
+        },
+        "runtime_digest": "d14bc4ef40f025e8e94f3810d72791aa8c8c16ea3e746682d6cc16c2eaf16a62",
+        "split": "test",
+        "task_id": 0
+      }
+    },
+    "d22633348f91d062621709bfb8e4cf1823659fc24b2fdfab995b0d2270c7db48": {
+      "idempotency_key": "2442032f-b89b-57e7-a3fe-f9f7324438e7",
+      "request": {
+        "bench_id": "bm_0f86b24d3bdb42f184b24b0c869fd251",
+        "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+        "kind": "eval",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 1280,
+          "max_output_tokens_per_turn": 1024,
+          "reasoning_effort": "off",
+          "temperature": 0.0
+        },
+        "replicate": "primary",
+        "task_count": 300,
+        "task_split": "test"
+      },
+      "run_id": "evr_af701f09930e4bcd867d4114f679125c"
+    },
+    "d58b1c20d53b09514cc70bac5f3cb7d4d2fc115831f69de4a728c866719c2cf0": {
+      "idempotency_key": "29cea688-9b0d-5662-90ff-3f5279eb604d",
+      "request": {
+        "bench_id": "bm_f829ce87b8e14200ba64029514863d91",
+        "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+        "kind": "eval",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 1280,
+          "max_output_tokens_per_turn": 1024,
+          "reasoning_effort": "off",
+          "temperature": 0.0
+        },
+        "replicate": "primary",
+        "task_count": 300,
+        "task_split": "test"
+      },
+      "run_id": "evr_07d682021019458ca5dfa98386db2e89"
+    },
+    "f3632d03d88d1d5ef76c6e0f273b37ce059fd3b44f50b3be15e719c524f2f6c6": {
+      "bench_id": "bm_0f86b24d3bdb42f184b24b0c869fd251",
+      "idempotency_key": "48fdfe57-9033-58f5-bb42-8cfeef165e97",
+      "operation_id": "iop_7c8758e8d8a3f676b51add451b623f4b",
+      "request": {
+        "kind": "upload",
+        "project_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "runtime_digest": "d14bc4ef40f025e8e94f3810d72791aa8c8c16ea3e746682d6cc16c2eaf16a62",
+        "spec_name": "eight-ball-full-control-shots-v5"
+      }
+    },
+    "faac50cbd650c1a3491db0724e16612efed14bf322ba486d540fc3cac6f281a8": {
+      "idempotency_key": "8b1e7bb8-afe0-5f00-b60c-2f1808641211",
+      "request": {
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 1280,
+          "max_output_tokens_per_turn": 1024,
+          "reasoning_effort": "off",
+          "temperature": 0.0
+        },
+        "runtime_digest": "6af88466f71e66be4ed493cc104b51246db799c8cc7112d35393c25e202951b7",
+        "split": "test",
+        "task_id": 0
+      }
+    }
+  },
+  "specs": {
+    "4150b6facc1a7b2f7619754fd9cb930fea86fe51bf496385392b208e449ae3d3": "bm_f829ce87b8e14200ba64029514863d91",
+    "6af88466f71e66be4ed493cc104b51246db799c8cc7112d35393c25e202951b7": "bm_0bd5ed8ad94b4a7cadef77ffcad201b3",
+    "d14bc4ef40f025e8e94f3810d72791aa8c8c16ea3e746682d6cc16c2eaf16a62": "bm_0f86b24d3bdb42f184b24b0c869fd251"
+  }
+}

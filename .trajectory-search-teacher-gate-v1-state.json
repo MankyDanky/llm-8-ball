@@ -1,0 +1,25 @@
+{
+  "bench_id": "bm_58c56ba9ea2749f0af78b73a5241bfa2",
+  "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+  "cloud_runtime_content_hash": "7e69fd4816514248a3137817d5550c7f8ba3465ccdd5416c9ccdd6c339bf4c29",
+  "diagnostics": {
+    "break-0": {
+      "id": "bmd_c16e0eaeb92340c99f27bf3422ca3da6",
+      "submitted": true
+    },
+    "break-1": {
+      "id": "bmd_6c9d21699be64c42a161bae1381d7a30",
+      "submitted": true
+    },
+    "post-0": {
+      "id": "bmd_73704b203de5455ebf8e6d31e1f424aa",
+      "submitted": true
+    },
+    "post-1": {
+      "id": "bmd_ae41a0ec33f64a948525b30c071b9378",
+      "submitted": true
+    }
+  },
+  "eval_id": "evr_c21aea372ec244e2bbc222905cd92374",
+  "runtime_sha256": "21b5733f28aab5b8c966273913c471beb201eab231b99a664aadc63a856dbd24"
+}

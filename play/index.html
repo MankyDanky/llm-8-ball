@@ -1,50 +1,173 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>8-Ball · Human vs Bot</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10271e">
+<title>8 Ball Against an LLM</title>
 <style>
-:root{font-family:ui-sans-serif,system-ui,-apple-system,sans-serif;color:#f4f6f1;background:#111b18}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 0,#264437,#111b18 65%)}
-.shell{max-width:1050px;margin:auto;padding:22px;display:grid;grid-template-columns:minmax(300px,560px) minmax(270px,1fr);gap:28px;align-items:start}
-header{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center}h1{font-size:1.35rem;margin:0;letter-spacing:.05em}button,select,input{font:inherit}button{border:0;border-radius:12px;background:#e8bc58;color:#18231c;font-weight:700;padding:12px 18px;cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}.subtle{background:#33483f;color:#e7f1e9}
-.table-wrap{padding:18px;background:#3d2920;border:6px solid #70503b;border-radius:28px;box-shadow:0 18px 35px #0008}.table{position:relative;width:100%;aspect-ratio:1/2;background:#176a52;border:3px solid #296f55;border-radius:14px;overflow:hidden;touch-action:none;box-shadow:inset 0 0 35px #073d33}.table canvas{width:100%;height:100%;display:block}
-.panel{background:#20332d;border:1px solid #426252;border-radius:20px;padding:22px;box-shadow:0 16px 34px #0005}h2{margin:0 0 8px;font-size:1.1rem}.status{font-size:1.05rem;line-height:1.5;min-height:52px}.muted{color:#a9c4b4;font-size:.87rem}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{margin:16px 0}.field label{display:block;color:#cee1d4;font-size:.9rem;margin-bottom:7px}.field input[type=range]{width:100%;accent-color:#e8bc58}.field input[type=number],select{background:#11221b;color:#f6f6ee;border:1px solid #527061;border-radius:9px;padding:8px;width:100%}.value{float:right;color:#f4cf79}.spin{width:132px;height:132px;border-radius:50%;border:4px solid #e7e9d9;background:radial-gradient(circle,#eff0e1 0 4px,#bec7b7 5px,#eff0e1 6px);position:relative;touch-action:none;cursor:crosshair}.spin:before,.spin:after{content:"";position:absolute;background:#8c9c90;opacity:.5}.spin:before{width:1px;height:100%;left:50%}.spin:after{height:1px;width:100%;top:50%}.dot{position:absolute;width:13px;height:13px;background:#d65146;border:2px solid white;border-radius:50%;transform:translate(-50%,-50%);left:50%;top:50%;box-shadow:0 2px 4px #0006}.spin-row{display:flex;align-items:center;gap:16px}.actions{display:flex;gap:10px;margin-top:20px}.actions button{flex:1}.note{border-top:1px solid #405c4e;margin-top:18px;padding-top:15px}.error{color:#ff9d8f;min-height:24px}
-@media(max-width:760px){.shell{display:block;padding:12px;max-width:520px}header{margin:6px 4px 16px}.panel{margin-top:18px}.table-wrap{padding:12px}.grid{grid-template-columns:1fr 1fr}}
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#f5f2e8;background:#10271e}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;background:#10271e}
+button,select,input{font:inherit}
+button{border:0;cursor:pointer}
+button:disabled{cursor:not-allowed;opacity:.46}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #f4d183;outline-offset:3px}
+.shell{width:min(100%,1240px);margin:auto;padding:22px 24px 48px;display:grid;grid-template-columns:minmax(180px,220px) minmax(320px,min(490px,calc((100svh - 150px)/2))) minmax(280px,330px);grid-template-areas:"header header header" "moves table hud" "moves table panel";grid-template-rows:auto auto 1fr;column-gap:24px;row-gap:16px;justify-content:center;align-items:start}
+.topbar{grid-area:header;display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:2px}
+.brand{margin:0;color:#f5f2e8;font-size:1.05rem;line-height:1.15;font-weight:750;letter-spacing:-.025em}
+.top-actions{display:flex;gap:9px;align-items:center}
+.icon-button{width:38px;height:38px;border:1px solid #668775;border-radius:50%;background:transparent;color:#f4f2e6;font-size:1.1rem;font-weight:750;display:grid;place-items:center;padding:0}
+.new-button,.shoot-button{background:#f2cc77;color:#19281f;border-radius:11px;font-weight:800;padding:10px 16px;min-height:40px}
+.new-button:hover,.shoot-button:hover{background:#ffda89}
+.table-stage{grid-area:table;min-width:0;width:100%}
+.table-wrap{--felt-inset:25px;--corner-outset:0px;--side-outset:0px;--corner-size:32px;--side-size:28px;position:relative;padding:25px;border-radius:24px;box-shadow:0 18px 35px #07170f70}
+.table-surface{position:absolute;inset:0;z-index:0;width:100%;height:100%;pointer-events:none}
+.table{position:relative;z-index:2;width:100%;aspect-ratio:1/2;background:#176f55;border:3px solid #2d8164;overflow:hidden;touch-action:none;box-shadow:inset 0 0 26px #064535}
+.table canvas{display:block;width:100%;height:100%}
+.ball-layer{position:absolute;inset:0;z-index:3;width:100%;height:100%;pointer-events:none}
+.pocket{position:absolute;z-index:1;width:var(--side-size);aspect-ratio:1;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%)}
+.pocket.called::after{content:"";position:absolute;width:5px;height:5px;border-radius:50%;background:#f2cc77;left:50%;top:50%;transform:translate(-50%,-50%)}
+.pocket-lt,.pocket-rt,.pocket-lb,.pocket-rb{width:var(--corner-size)}
+.pocket-lt,.pocket-lb{left:calc(var(--felt-inset) - var(--corner-outset))}
+.pocket-rt,.pocket-rb{left:calc(100% - var(--felt-inset) + var(--corner-outset))}
+.pocket-lc{left:calc(var(--felt-inset) - var(--side-outset))}
+.pocket-rc{left:calc(100% - var(--felt-inset) + var(--side-outset))}
+.pocket-lt,.pocket-rt{top:calc(var(--felt-inset) - var(--corner-outset))}
+.pocket-lc,.pocket-rc{top:50%}
+.pocket-lb,.pocket-rb{top:calc(100% - var(--felt-inset) + var(--corner-outset))}
+.hud{grid-area:hud;padding:2px 0 0}
+.scoreboard{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.player-card{display:flex;align-items:baseline;min-width:0;gap:7px;padding:7px 2px 9px;border-bottom:2px solid #496654}
+.player-card.active,.player-card.winner{border-color:#f2cc77}
+.player-card strong{flex:none;color:#acc4b3;font-size:.72rem;font-weight:800;letter-spacing:.1em;white-space:nowrap}
+.player-card strong::after{content:"·";color:#6f8d77;margin-left:7px}
+.player-card.active strong,.player-card.winner strong{color:#f2cc77}
+.player-card span{min-width:0;color:#d9e4d9;font-size:.76rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bot-shot-status{margin:0 0 10px}
+.bot-shot-status h2{margin:0;color:#dce6da;font-size:.78rem;font-weight:700}
+.bot-shot-status.thinking h2{color:#f2cc77}
+.bot-shot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 14px;margin-top:10px}
+.bot-shot-detail.wide{grid-column:1/-1}
+.bot-shot-detail span{display:block;color:#9eb6a3;font-size:.68rem}
+.bot-shot-detail strong{display:block;color:#edf0e5;font-size:.78rem;font-weight:600;line-height:1.35;overflow-wrap:anywhere}
+.recent-calls{grid-area:moves;min-width:0;padding-top:3px}
+.recent-calls h2{font-size:.79rem;font-weight:700;margin:0 0 9px;color:#b9cbbd}
+.recent-calls ol{list-style:none;margin:0;padding:0;max-height:min(720px,calc(100svh - 160px));overflow:auto;overscroll-behavior:contain;border-radius:7px;background:#19382a}
+.moves-empty{margin:0;padding:8px 2px;color:#9eb6a3;font-size:.78rem}
+.recent-calls li{display:grid;grid-template-columns:20px 26px minmax(0,1fr);gap:7px;padding:7px 8px;color:#dbe5da;font-size:.78rem;line-height:1.2}
+.recent-calls li:nth-child(even){background:#21402f}.recent-calls li.current{background:#2b4935}
+.recent-calls .number{color:#8fa995;font-variant-numeric:tabular-nums}.recent-calls .actor{color:#b9cbbd;font-weight:700}.recent-calls .current .actor{color:#f2cc77}
+.recent-calls .move-text{min-width:0}.recent-calls .call,.recent-calls .result{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.recent-calls .result{color:#a9bfad;font-size:.71rem;margin-top:3px;white-space:normal}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.panel{grid-area:panel;min-width:0;padding-top:3px}
+.aim-readout{display:flex;gap:14px;align-items:baseline;color:#d4e1d3;margin:13px 0 2px;font-size:.8rem}
+.aim-readout strong{color:#f7d991;font-size:.9rem}.aim-readout .divider{color:#6d8e79}
+.shot-controls{padding:0}
+.call-toggle{display:none}
+.call-menu{display:block}
+.call-label{display:block;color:#d6e4d9;font-size:.74rem;font-weight:760;letter-spacing:.11em;text-transform:uppercase;margin:0 0 8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.field{min-width:0;margin:9px 0}.field label{display:block;color:#d5e4d8;font-size:.82rem;margin-bottom:6px}
+.field input[type=range]{width:100%;accent-color:#f2cc77}
+.field input[type=number],select{width:100%;min-width:0;padding:10px;border:1px solid #52725f;border-radius:9px;background:#193629;color:#f9f5e9}
+.safety-field{margin:3px 0 10px}.safety-field label{display:flex;align-items:center;gap:8px;color:#d7e6da;font-size:.83rem;cursor:pointer}.safety-field input{accent-color:#f2cc77;width:16px;height:16px;margin:0}
+.shoot-button{width:100%;font-size:1rem;min-height:48px;margin-top:11px}
+.error{color:#ffb8a9;font-size:.81rem;line-height:1.35;margin:8px 0 0;min-height:0}
+.secondary-tools{display:flex;gap:12px;align-items:center;margin:12px 0 0;min-height:24px}
+.text-button{background:none;color:#cbdccc;padding:2px 0;font-size:.79rem;text-decoration:underline;text-decoration-color:#7d9c82;text-underline-offset:3px}
+.text-button:hover{color:#fff}
+.options{border-top:1px solid #4b6b58;margin-top:20px;padding-top:15px;color:#d7e5da}
+.options summary{cursor:pointer;list-style:none;color:#d4dfd1;font-weight:700;font-size:.84rem}
+.options summary::-webkit-details-marker{display:none}.options summary:before{content:"＋";display:inline-block;width:21px;color:#f2cc77}.options[open] summary:before{content:"−"}
+.options .grid{margin-top:12px}.options .value{float:right;color:#f5d895}
+.spin-row{display:flex;align-items:center;gap:16px}
+.spin{width:105px;height:105px;flex:none;border-radius:50%;border:4px solid #e8eadd;background:radial-gradient(circle,#f0f1e5 0 4px,#c1ccbc 5px,#f0f1e5 6px);position:relative;touch-action:none;cursor:crosshair}
+.spin:before,.spin:after{content:"";position:absolute;background:#98aa9c;opacity:.6}.spin:before{width:1px;height:100%;left:50%}.spin:after{height:1px;width:100%;top:50%}
+.dot{position:absolute;width:13px;height:13px;background:#d65749;border:2px solid white;border-radius:50%;transform:translate(-50%,-50%);left:50%;top:50%;box-shadow:0 2px 4px #0005}
+.muted{color:#acc4b2;font-size:.78rem;line-height:1.4}
+.help-dialog{position:fixed;z-index:100;width:min(520px,calc(100vw - 28px));max-height:min(82svh,720px);padding:0;border:1px solid #8d9d87;border-radius:19px;background:#f7f4e8;color:#25352b;box-shadow:0 25px 70px #000a}
+.help-dialog::backdrop{background:#061510c9;backdrop-filter:blur(3px)}
+.help-head{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:19px 22px 14px;background:#f7f4e8;border-bottom:1px solid #d7ddcd}
+.help-head h2{font-size:1.25rem;margin:0}.help-close{width:32px;height:32px;border-radius:50%;background:#e2e8dc;color:#203629;font-size:1.25rem;line-height:1;display:grid;place-items:center}
+.help-body{overflow:auto;max-height:calc(min(82svh,720px) - 68px);padding:8px 22px 24px;overscroll-behavior:contain}
+.help-body h3{font-size:.92rem;margin:17px 0 5px}.help-body p,.help-body li{font-size:.84rem;line-height:1.5;margin:0;color:#425348}.help-body ul{padding-left:18px;margin:7px 0}.help-body li+li{margin-top:5px}
+.help-body section+section{border-top:1px solid #dce2d5;margin-top:18px;padding-top:1px}
+.help-body .help-note{font-size:.75rem;color:#66746a;margin-top:12px}
+.shot-history{border-top:1px solid #dce2d5;margin-top:20px;padding-top:14px}.shot-history summary{cursor:pointer;font-size:.84rem;font-weight:700;color:#25352b}
+.shot-history-content{max-height:230px;overflow:auto;margin-top:9px}.shot-entry{padding:7px 0;border-bottom:1px solid #e0e4dc;font-size:.78rem;line-height:1.4;color:#435247}.shot-entry strong{color:#254b35}.shot-entry.bot strong{color:#355f76}
+@media(min-width:761px) and (max-width:900px){
+  .shell{width:min(100%,960px);grid-template-columns:minmax(320px,1fr) minmax(280px,330px);grid-template-areas:"header header" "table hud" "table panel" "moves .";grid-template-rows:auto auto 1fr auto;column-gap:24px}
+  .recent-calls ol{max-height:220px}
+}
+@media(max-width:760px){
+  .shell{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:12px 12px 215px}
+  .topbar{margin:0 0 14px}.brand{font-size:.91rem}.top-actions{gap:8px;flex:none}.icon-button{width:36px;height:36px}.new-button{min-height:36px;padding:8px 12px;font-size:.85rem}
+  .hud{padding:0 4px 9px}.scoreboard{gap:12px}.player-card{padding:5px 2px 8px}.player-card strong{font-size:.68rem}.player-card span{font-size:.72rem}
+  .recent-calls{margin:0 4px}.recent-calls ol{max-height:150px}.recent-calls li{padding:6px 8px;font-size:.75rem}
+  .table-stage{align-self:center;width:min(calc(100vw - 42px),max(275px,calc((100svh - 300px)/2)));margin:2px auto 0;padding-bottom:40px}.table-wrap{--felt-inset:23px;--corner-outset:0px;--side-outset:0px;--corner-size:28px;--side-size:24px;padding:23px;border-radius:18px}.table{border-width:2px}
+  .panel{width:100%;padding:14px 4px 0}
+  .shot-controls{position:fixed;left:9px;right:9px;bottom:9px;z-index:20;padding:8px;border:1px solid #6a8d73;border-radius:15px;background:#203c2c;box-shadow:0 7px 26px #000b;display:flex;gap:8px;align-items:center}
+  .call-toggle{display:block;flex:1;min-width:0;height:43px;padding:0 9px;border:1px solid #73967b;border-radius:9px;background:#244e35;color:#f4f3e8;font-size:.77rem;font-weight:750;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .call-menu{display:none;position:fixed;left:9px;right:9px;bottom:74px;z-index:21;padding:12px;border:1px solid #76967b;border-radius:13px;background:#203c2c;box-shadow:0 8px 28px #000b}
+  .call-menu.open{display:block}.call-menu .call-label{margin:0 0 6px;font-size:.7rem}.call-menu .field{margin:1px 0}.call-menu .field label{font-size:.73rem;margin:0 0 3px}.call-menu select{font-size:.82rem;padding:8px}.call-menu .safety-field{margin:0 0 8px}.call-menu .safety-field label{font-size:.76rem}
+  .shot-controls .shoot-button{flex:1;min-width:0;margin:0;min-height:43px}
+  .secondary-tools{justify-content:center}.options{margin-top:17px}
+}
 </style>
 </head>
-<body><div class="shell">
-<header><h1>● 8-BALL <span class="muted">Human vs Bot</span></h1><button class="subtle" id="reset">New game</button></header>
-<div class="table-wrap"><div class="table"><canvas id="table"></canvas></div></div>
-<div class="panel">
-<h2 id="turn">Your turn</h2><div id="status" class="status"></div><div id="model" class="muted"></div>
-<div class="field"><label>Aim angle <span class="value" id="angleValue">90°</span></label><input id="angle" type="range" min="0" max="359.9" step="0.1" value="90"><div class="muted">Tap the table to aim. 0° right, 90° toward the far end.</div></div>
-<div class="field"><label>Power <span class="value" id="powerValue">80%</span></label><input id="power" type="range" min="0" max="1" step="0.01" value="0.8"></div>
-<div class="field"><label>Cue elevation <span class="value" id="elevationValue">0°</span></label><input id="elevation" type="range" min="0" max="89" step="1" value="0"></div>
-<div class="field"><label>Strike point: side spin and draw/follow</label><div class="spin-row"><div class="spin" id="spin"><div class="dot" id="spinDot"></div></div><div class="muted" id="spinValue">Center hit<br>Side 0.00<br>Top 0.00</div></div></div>
-<div class="grid" id="callFields"><div class="field"><label>Call ball</label><select id="callBall"></select></div><div class="field"><label>Call pocket</label><select id="callPocket"></select></div></div>
-<div class="actions"><button id="shoot">Shoot</button><button class="subtle" id="bot" hidden>Bot shot</button></div><div class="error" id="error"></div>
-<div class="note muted">The table uses Pooltool physics. Drag the cue ball when ball in hand. The bot uses a local preview planner until a trained Trajectory deployment is connected. This is an original pool interface inspired by mobile 8-ball, with its own stated rules.</div>
-</div></div>
-<script>
-let state=null, angle=90, side=0, top=0, busy=false, dragging=false;
-const $=id=>document.getElementById(id), canvas=$('table'), ctx=canvas.getContext('2d');
-function view(){const dpr=devicePixelRatio||1,w=canvas.clientWidth,h=canvas.clientHeight;if(canvas.width!==Math.round(w*dpr)||canvas.height!==Math.round(h*dpr)){canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr)}ctx.setTransform(dpr,0,0,dpr,0,0);return {w,h}}
-function xy(ball,v){return [ball.x/state.width*v.w,(1-ball.y/state.length)*v.h]}
-function world(e){const r=canvas.getBoundingClientRect();return {x:(e.clientX-r.left)/r.width*state.width,y:(1-(e.clientY-r.top)/r.height)*state.length}}
-function draw(){if(!state)return;const v=view();ctx.clearRect(0,0,v.w,v.h);ctx.strokeStyle='#2a8e70';ctx.lineWidth=2;ctx.setLineDash([6,10]);ctx.beginPath();ctx.moveTo(0,v.h*.75);ctx.lineTo(v.w,v.h*.75);ctx.stroke();ctx.setLineDash([]);
- for(const [id,center] of Object.entries(state.pockets)){const [x,y]=xy({x:center[0],y:center[1]},v);ctx.fillStyle='#08110f';ctx.beginPath();ctx.arc(x,y,Math.max(12,v.w*.043),0,Math.PI*2);ctx.fill()}
- for(const b of state.balls){const [x,y]=xy(b,v),r=Math.max(8,state.radius/state.width*v.w);ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle=b.id==='cue'?'#f7f7ea':b.id==='8'?'#101414':Number(b.id)<8?'#e7b245':'#f6f5e7';ctx.fill();ctx.strokeStyle='#14251d';ctx.lineWidth=1.5;ctx.stroke();if(b.id!=='cue'){if(Number(b.id)>8){ctx.fillStyle='#d35f45';ctx.fillRect(x-r*.9,y-r*.35,r*1.8,r*.7)}ctx.fillStyle=b.id==='8'?'white':'#17241e';ctx.font=`bold ${Math.max(9,r*.85)}px sans-serif`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(b.id,x,y)}}
- if(state.turn===0&&!state.winner){const cue=state.balls.find(b=>b.id==='cue');if(cue){const [x,y]=xy(cue,v),rad=angle*Math.PI/180;ctx.strokeStyle='#f4d377';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+Math.cos(rad)*v.w*.45,y-Math.sin(rad)*v.w*.45);ctx.stroke();ctx.strokeStyle='#eee0ba';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(x-Math.cos(rad)*v.w*.04,y+Math.sin(rad)*v.w*.04);ctx.lineTo(x-Math.cos(rad)*v.w*.36,y+Math.sin(rad)*v.w*.36);ctx.stroke()}}}
-function update(){if(!state)return;$('status').textContent=state.message;$('turn').textContent=state.winner!==null?(state.winner===0?'You won!':'Bot won'):state.turn===0?'Your turn':'Bot turn';$('model').textContent=state.bot_model?'Trajectory model connected':'Local preview bot';$('shoot').disabled=busy||state.turn!==0||state.winner!==null;$('bot').hidden=state.turn!==1||state.winner!==null;$('bot').disabled=busy;$('callFields').hidden=state.phase==='break';const ballSel=$('callBall');const old=ballSel.value;ballSel.innerHTML=state.legal_targets.map(id=>`<option value="${id}">${id}</option>`).join('');if(state.legal_targets.includes(old))ballSel.value=old;const pocketSel=$('callPocket');if(!pocketSel.options.length)pocketSel.innerHTML=Object.keys(state.pockets).map(id=>`<option value="${id}">${id}</option>`).join('');draw()}
-async function api(path,payload={}){busy=true;update();$('error').textContent='';try{const r=await fetch('/api/'+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)}),data=await r.json();if(!r.ok)throw Error(data.error||'Request failed');state=data;update()}catch(e){$('error').textContent=e.message}finally{busy=false;update()}}
-function shot(){const obj={angle_deg:angle,power:Number($('power').value),side_spin:side,top_spin:top,elevation_deg:Number($('elevation').value)};if(state.placement!=='none'){const cue=state.balls.find(b=>b.id==='cue');obj.cue_x=cue.x;obj.cue_y=cue.y}if(state.phase!=='break'){obj.call_ball=$('callBall').value;obj.call_pocket=$('callPocket').value}api('shot',obj)}
-function aimAt(pos){const cue=state.balls.find(b=>b.id==='cue');angle=(Math.atan2(pos.y-cue.y,pos.x-cue.x)*180/Math.PI+360)%360;$('angle').value=angle;$('angleValue').textContent=angle.toFixed(1)+'°';draw()}
-canvas.addEventListener('pointerdown',e=>{if(!state||state.turn!==0||state.winner!==null)return;const p=world(e),cue=state.balls.find(b=>b.id==='cue');if(state.placement!=='none'&&Math.hypot(p.x-cue.x,p.y-cue.y)<state.radius*2.5){dragging=true;canvas.setPointerCapture(e.pointerId)}else aimAt(p)});
-canvas.addEventListener('pointermove',e=>{if(!dragging||!state)return;const p=world(e),cue=state.balls.find(b=>b.id==='cue');cue.x=Math.min(state.width-state.radius,Math.max(state.radius,p.x));cue.y=Math.min(state.length-state.radius,Math.max(state.radius,p.y));if(state.placement==='behind_line')cue.y=Math.min(cue.y,state.length/4-.001);draw()});canvas.addEventListener('pointerup',()=>dragging=false);
-$('spin').addEventListener('pointerdown',e=>{$('spin').setPointerCapture(e.pointerId);setSpin(e)});$('spin').addEventListener('pointermove',e=>{if(e.buttons)setSpin(e)});
-function setSpin(e){const r=$('spin').getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)/(r.width/2),y=(e.clientY-r.top-r.height/2)/(r.height/2),norm=Math.hypot(x,y),f=norm>.95?.95/norm:1;side=Number((x*f).toFixed(3));top=Number((-y*f).toFixed(3));$('spinDot').style.left=(50+side*50)+'%';$('spinDot').style.top=(50-top*50)+'%';$('spinValue').innerHTML=`Side ${side.toFixed(2)}<br>Top ${top.toFixed(2)}`}
-for(const [id,suffix] of [['angle','°'],['power','%'],['elevation','°']])$(id).addEventListener('input',()=>{let n=Number($(id).value);if(id==='angle')angle=n;$(id+'Value').textContent=(id==='power'?Math.round(n*100):id==='angle'?n.toFixed(1):n)+suffix;draw()});
-$('shoot').onclick=shot;$('bot').onclick=()=>api('bot');$('reset').onclick=()=>api('reset');window.addEventListener('resize',draw);
-fetch('/api/state').then(r=>r.json()).then(s=>{state=s;update()});
-</script></body></html>
+<body>
+<main class="shell">
+  <header class="topbar">
+    <h1 class="brand">8 Ball Against an LLM</h1>
+    <div class="top-actions"><button class="icon-button" id="helpOpen" type="button" aria-label="How to play" title="How to play">?</button><button class="new-button" id="reset" type="button">New game</button></div>
+  </header>
+  <section class="hud" aria-label="Game status">
+    <div class="scoreboard">
+      <div class="player-card" id="youCard"><strong id="youName">YOU</strong><span id="youGroup">Open</span></div>
+      <div class="player-card" id="botCard"><strong id="botName">BOT</strong><span id="botGroup">Open</span></div>
+    </div>
+    <p id="announcement" class="sr-only" aria-live="polite"></p>
+  </section>
+  <div class="table-stage">
+    <div class="table-wrap"><canvas class="table-surface" id="tableSurface" aria-hidden="true"></canvas><div class="table"><canvas id="table" aria-label="Pool table; drag to aim and pull back for power"></canvas></div><canvas class="ball-layer" id="ballLayer" aria-hidden="true"></canvas>
+      <span class="pocket pocket-lt" id="pocket-lt" aria-hidden="true"></span><span class="pocket pocket-lc" id="pocket-lc" aria-hidden="true"></span><span class="pocket pocket-lb" id="pocket-lb" aria-hidden="true"></span>
+      <span class="pocket pocket-rt" id="pocket-rt" aria-hidden="true"></span><span class="pocket pocket-rc" id="pocket-rc" aria-hidden="true"></span><span class="pocket pocket-rb" id="pocket-rb" aria-hidden="true"></span>
+    </div>
+  </div>
+  <section class="recent-calls" id="recentCalls" aria-label="Move history"><h2>Moves</h2><p class="moves-empty" id="movesEmpty">No moves yet</p><ol id="recentCallList" hidden></ol></section>
+  <section class="panel" aria-label="Shot controls">
+    <section class="bot-shot-status" id="botShotStatus" aria-live="polite" hidden><h2 id="botShotTitle"></h2><div class="bot-shot-grid" id="botShotGrid"></div></section>
+    <div class="shot-controls" id="shotControls">
+      <button class="call-toggle" id="callToggle" type="button" aria-controls="callMenu" aria-expanded="false">Call shot</button>
+      <div class="call-menu" id="callMenu">
+        <div class="safety-field" id="safetyField"><label for="safety"><input id="safety" type="checkbox"> Play a safety</label></div>
+        <div id="callFields"><span class="call-label">CALL YOUR SHOT</span><div class="grid"><div class="field"><label for="callBall">Ball</label><select id="callBall" aria-label="Called ball"></select></div><div class="field"><label for="callPocket">Pocket</label><select id="callPocket" aria-label="Called pocket"></select></div></div></div>
+      </div>
+      <button class="shoot-button" id="shoot" type="button">Shoot</button>
+    </div>
+    <div class="secondary-tools" id="secondaryTools"><button class="text-button" id="replay" type="button" disabled>Replay shot</button><button class="text-button" id="skip" type="button" hidden>Skip animation</button><button class="text-button" id="bot" type="button" hidden>Retry bot turn</button></div>
+    <p class="error" id="error" role="alert"></p>
+    <details class="options" id="options"><summary>Spin and precise controls</summary>
+      <div class="aim-readout" id="aimReadout"><span>Aim <strong id="angleValue">90.0°</strong></span><span class="divider">·</span><span>Power <strong id="powerValue">75%</strong></span></div>
+      <div class="grid"><div class="field"><label for="angleFine">Aim (degrees)</label><input id="angleFine" type="number" min="0" max="359.999" step="any" value="90"></div><div class="field"><label for="powerFine">Power (0–1)</label><input id="powerFine" type="number" min="0" max="1" step="any" value="0.75"></div></div>
+      <div class="field"><label for="elevation">Cue elevation <span class="value" id="elevationValue">0°</span></label><input id="elevation" type="range" min="0" max="89" step="1" value="0"></div>
+      <div class="field"><label>Strike point</label><div class="spin-row"><div class="spin" id="spin" aria-label="Cue ball strike point"><div class="dot" id="spinDot"></div></div><div class="muted" id="spinValue">Side 0.00<br>Top 0.00</div></div></div>
+      <div class="field"><label for="playbackSpeed">Animation speed</label><select id="playbackSpeed"><option value="1">Real time</option><option value="1.5">1.5×</option><option value="2">2×</option><option value="4">4×</option></select></div>
+    </details>
+  </section>
+</main>
+<dialog class="help-dialog" id="helpDialog" aria-labelledby="helpTitle">
+  <div class="help-head"><h2 id="helpTitle">How to play</h2><button class="help-close" id="helpClose" type="button" aria-label="Close guide">×</button></div>
+  <div class="help-body">
+    <section><h3>Aim and shoot</h3><p>Drag on the table to aim. The cue ball travels opposite your pull. Pull farther for more power, then press Shoot. The dots show where the cue ball is headed until its first contact.</p></section>
+    <section><h3>Take your turn</h3><p>On the break, pocket any ball to shoot again. After the break, choose a ball and a pocket before shooting. You keep your turn only when that exact ball goes into that pocket without a foul. A different pot simply passes the turn.</p></section>
+    <section><h3>Solids and stripes</h3><p>The first legal called pot assigns groups. Solids are 1–7 and stripes are 9–15. Clear your group before aiming for the 8. The outlined balls on the table are the current player's legal targets.</p></section>
+    <section><h3>Ball in hand and spin</h3><p>After your opponent fouls, drag the cue ball to a valid spot before shooting. Use “Spin and precise controls” for side spin, draw or follow, cue elevation, and exact aim or power. A safety ends your turn even if you pocket a ball.</p></section>
+    <section><h3>Fouls and the 8</h3><ul><li>Pocketing the cue ball is a scratch.</li><li>After the break, you must hit a legal ball first. After contact, pocket an object ball or send a ball to a rail.</li><li>On a dry break, at least four different object balls must reach rails.</li><li>A foul gives the opponent ball in hand. Pocketing the 8 too early, in the wrong pocket, or on a foul loses the game.</li></ul><p class="help-note">This game uses house rules: an 8 on the break wins unless the shot is a foul, and a break foul gives ball in hand anywhere.</p></section>
+    <details class="shot-history"><summary>Shot log</summary><div class="shot-history-content" id="shotHistory">No shots yet.</div></details>
+  </div>
+</dialog>
+<script src="/game.js" defer></script>
+</body>
+</html>

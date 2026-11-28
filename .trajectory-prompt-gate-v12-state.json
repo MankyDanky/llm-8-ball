@@ -1,0 +1,42 @@
+{
+  "bench_id": "bm_3d4991c58e094d93a7fa559d6e357e47",
+  "diagnostics": {
+    "0": {
+      "id": "bmd_aca73044916f48f2a5e96f3929a8dcb0",
+      "submitted": true
+    },
+    "1": {
+      "id": "bmd_84711963eca145bc8e91890c89e1a40b",
+      "submitted": true
+    },
+    "2": {
+      "id": "bmd_e39bab8cca5b4db990ccf4425075cd69",
+      "submitted": true
+    },
+    "3": {
+      "id": "bmd_aeb9e7460d044a789b5d81ce0edc7079",
+      "submitted": true
+    },
+    "4": {
+      "id": "bmd_43726c40da17441a86fe3440e30e9cdf",
+      "submitted": true
+    },
+    "5": {
+      "id": "bmd_5c832d55117e44788b75172e7fbb1076",
+      "submitted": true
+    },
+    "6": {
+      "id": "bmd_24c08c82255444e19545019fb842558d",
+      "submitted": true
+    },
+    "7": {
+      "id": "bmd_41d9d14c9d0d44e896092299d18b08ba",
+      "submitted": true
+    }
+  },
+  "report_sha256": "0007d2c307caeea01dd47880e79fdee19c1f54c6c46813e237a0b422ab5daf4c",
+  "run_id": "evr_8948727661ab45cd868b897781b84adb",
+  "runtime_content_hash": "95f9465dec0e5ebfb47b6b748a6e51c7bc4d4ca0de2d3c6e7ef59b13b9f3c7b0",
+  "runtime_sha256": "e1ca96e1c8d2be19e7b378adaf5874d6aa5eab6640e1fe40a17f2d4c461966c0",
+  "upload_operation_id": "iop_bcbcab26abdfd2cb018a310e0d626769"
+}

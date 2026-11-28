@@ -1,0 +1,37 @@
+{
+  "operations": {
+    "d53dbf309f2787a1324b5db95464c12deb7e6ffcab88f0c9d858f5b37332d883": {
+      "diagnostic_id": "bmd_0094e88737fa423b82605bb3d8b82481",
+      "idempotency_key": "f0a9d2cd-0294-5640-bd01-be22da4fc109",
+      "request": {
+        "kind": "diagnostic",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 1280,
+          "max_output_tokens_per_turn": 1024,
+          "reasoning_effort": "off",
+          "temperature": 0.0
+        },
+        "runtime_hash": "6ad902c44ea86df7653275224931c8399150dc1c8bf113ef29f1bc13fa7e84a4",
+        "split": "test",
+        "task_id": 0
+      },
+      "submitted": true
+    },
+    "d6dfe37b56331728243f7def79c2d86670a46b871f959b20eda74ab77e0ac07d": {
+      "bench_id": "bm_9f2e9e138274439a8e0ee06e2698657c",
+      "idempotency_key": "1838578c-1ee4-5fca-a95c-3a666b2c7ab1",
+      "operation_id": "iop_28eb8dd949001a594066fd453725a9fb",
+      "request": {
+        "kind": "upload",
+        "project": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "runtime_hash": "6ad902c44ea86df7653275224931c8399150dc1c8bf113ef29f1bc13fa7e84a4",
+        "test": 1200,
+        "train": 24000
+      }
+    }
+  },
+  "specs": {
+    "6ad902c44ea86df7653275224931c8399150dc1c8bf113ef29f1bc13fa7e84a4": "bm_9f2e9e138274439a8e0ee06e2698657c"
+  }
+}

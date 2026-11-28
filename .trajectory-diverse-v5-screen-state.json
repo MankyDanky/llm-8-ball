@@ -1,0 +1,70 @@
+{
+  "bench_id": "bm_21095b03c2a644ea99d0af8f82392b87",
+  "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+  "cloud_runtime_content_hash": "c684cfdb3bfb5d8f7af5258579ae1a5644725701f32e72507bb929e4ec763d89",
+  "diagnostics": {
+    "0": {
+      "id": "bmd_d151438019534358a35f244bee87d8db",
+      "submitted": true
+    },
+    "1": {
+      "id": "bmd_49c9542e592445bfa0ade4c6114df853",
+      "submitted": true
+    },
+    "2": {
+      "id": "bmd_2876c739eafb41888dd0f49a002b2b0d",
+      "submitted": true
+    },
+    "3": {
+      "id": "bmd_4a261f2fe4414617b30c0cb1beafd134",
+      "submitted": true
+    },
+    "4": {
+      "id": "bmd_408a92aed29e4a1db8178418d6863afe",
+      "submitted": true
+    },
+    "5": {
+      "id": "bmd_f24c5fc6653442519b9b06a76b01b4ed",
+      "submitted": true
+    },
+    "6": {
+      "id": "bmd_5e95ba658c0b4cd28925c7eaf04dd507",
+      "submitted": true
+    },
+    "7": {
+      "id": "bmd_f6fcc8d1e6d0422dbd4afb77c8f68387",
+      "submitted": true
+    }
+  },
+  "eval_id": "evr_f95ef5f75a194702a97160de6a1ce7cc",
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "project_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+  "runtime_sha256": "d3b17b583e56d646d4fc41cbc7fb42c8ed5398d7a5c484cd33f07cf1518a0f0f",
+  "sample_projection": {
+    "held_diagnostics_credits_4x": "0.0303139813333333312",
+    "passes": true,
+    "pending_v5_diagnostic_eval_bills": [
+      "evr_cf8d111acd4b431d981140f53f82603d",
+      "evr_a19c30e657224663a7da0c2094093b02",
+      "evr_f7187650abc74e8aa21d8f8a7c4a439f",
+      "evr_72dfd3795e444a608eae798226e8ace4",
+      "evr_ce0db556f18142fea3f9ca1a46f72949",
+      "evr_b712c756964042b39719bfd1d83cabcf",
+      "evr_2e4e68502c44488281687937f83e1b72",
+      "evr_11b027e4b30144b99b18e9803759f42c"
+    ],
+    "posted_v5_diagnostic_bills_credits": [],
+    "price_reference_credits": "0.0009473119166666666",
+    "price_reference_source": "max_posted_v4_same_prompt_and_v5_diagnostics",
+    "prior_v4_same_prompt_bills_credits": [
+      "0.0009473119166666666",
+      "0.0007754304",
+      "0.0005685216",
+      "0.0008043744"
+    ],
+    "projected_sample_credits_4x_max_diagnostic": "1.6369549919999998848",
+    "screen_ceiling_credits": "2"
+  },
+  "sample_report_sha256": "12e0bd5b0d36f123b4d9abe3ba5faf2e90dc3635c6608129edf50c2d37c32f42",
+  "spec_name": "eight-ball-broad-fullgame-hybrid-v5-train2-test2-rare1"
+}

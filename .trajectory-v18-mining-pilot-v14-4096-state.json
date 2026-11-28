@@ -1,0 +1,37 @@
+{
+  "bench_id": "bm_d413e57d413d4a3abfb0b99c057cb785",
+  "checkpoint_id": "cpt_895e7d7b-9b0a-4bfd-b806-2a4e3d376684",
+  "cloud_runtime_content_hash": "8092446223fcc7f9da4f08cf0f4a99573768f554359cf85e842ec477b686d27f",
+  "diagnostic_id": "bmd_7cba0159e7c04cf8920aabda6f6c0963",
+  "diagnostic_submitted": true,
+  "eval_id": "evr_a1a424c9c1774dbc8162ee4aa23e7f36",
+  "failed_diagnostics": [
+    {
+      "cause": "AttributeError: staged Game lacked bot_user_prompt",
+      "diagnostic_id": "bmd_dca64b5792cc48ea91efd5b0f3ae9580",
+      "runtime_sha256": "1dc72e7f904a7c4a71ad07ebfa40e6804c30e31d47f2716fb88cf17a8722ad32",
+      "status": "failed",
+      "termination_reason": "ERROR"
+    }
+  ],
+  "manifest_sha256": "5c79bb9da7d2b35d8c6cf18b64d70e963b3e0bb07acf8098fab5ae0fdaf8d6dc",
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "options": {
+    "max_output_tokens_per_trajectory": 4096,
+    "max_output_tokens_per_turn": 4096,
+    "max_turns_per_trajectory": 4,
+    "reasoning_effort": "off",
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "trajectory_timeout_seconds": 3600,
+    "val_max_concurrent_trajectories": 32,
+    "val_num_tasks": 120,
+    "val_trajectories_per_task": 2
+  },
+  "profile": "pilot-v14-4096",
+  "project_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+  "report_sha256": "aa82da831c7dad77bc7c6a85bd6030f24f92a193d5c3550e6ae6468ba870d710",
+  "runtime_sha256": "8ddc5b01f2746ff7a3b34d3f7786759b487351ea48a7455d257ed9730eb8d453",
+  "spec_name": "eight-ball-v18-train-mining-pilot-v14-4096",
+  "upload_operation_id": "iop_81ca01dec45e4655999cc9ff0dc84bd6"
+}

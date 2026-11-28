@@ -1,0 +1,89 @@
+{
+  "add_operations": {
+    "heldout": "dso_9bac40b47bb82ba36eaf8f697b224f33",
+    "train": "dso_ca839b53df1c43ab5676416d283e86bd"
+  },
+  "audit_migration": {
+    "cloud_mutation": false,
+    "current_source_audit_sha256": "c808770056cd5ea93af5ec4cedac47b8c9a4d32dbb6c3749b1a59695d7a77726",
+    "dataset_id": "dset_a17f586721ce6fe0c995996f921fdd3b",
+    "dataset_member_count": 11726,
+    "import_audit_sha256": "d8bbd52f81f6df7e03cf230bfdbaccca1fbe2b5b482f22a79db9791ded8ab8cb",
+    "missing_trajectory_ids": [
+      "traj_1256e78c616f467b98c2d56e32222c07",
+      "traj_6db7ae3951714890a0b6f5472537cef5",
+      "traj_82e13712502b45dcb6ffbc580a7f4488",
+      "traj_9ad25f812bb14c219c0d5b486c08b72f",
+      "traj_b0dd1b8d4faa4f48b91a518f27305c79",
+      "traj_b33e8b36e3f54ae38d0426795b4188dd",
+      "traj_b5e7a2eb551c4c329b9627dff509c0b6",
+      "traj_c2edef50d04a4077826d110883da1909",
+      "traj_d85763204b54492d9f1702486c6ba8ae",
+      "traj_da34eacd40fc481eb051555227cd64de",
+      "traj_fabde18379424cde8dea275e81fdbbba"
+    ],
+    "native_eligible_count": 11737,
+    "previous_plan_hash": "06a7372d4e62cc0ccb79be2eac164fa3eb6fa37715a04e3c5639c1d6f24982df",
+    "previous_source_audit_sha256": "2c3c83d7bbf0a5cea2c8bd36c3ac5ecda0fe47b0d6e8364c3a38e0fd5a6b82f9",
+    "train_add_operation_id": "dso_ca839b53df1c43ab5676416d283e86bd",
+    "version": "shot-sft-audit-state-migration-v1"
+  },
+  "baseline_run_id": "trn_7a9c5206ed11476a8d15aaaffdaf4a54",
+  "dataset_id": "dset_a17f586721ce6fe0c995996f921fdd3b",
+  "pilot_budget_migration": {
+    "baseline_run_id": "trn_7a9c5206ed11476a8d15aaaffdaf4a54",
+    "cloud_mutation": false,
+    "dataset_id": "dset_a17f586721ce6fe0c995996f921fdd3b",
+    "inferred_context_tokens_per_example": 262142,
+    "new_pilot_batch_size": 4,
+    "new_plan_hash": "0bef859c36ac1787e0c009333092451cd885f72e35e8d21a3ac3915e9918a595",
+    "old_pilot_batch_size": 16,
+    "pilot_estimate_usd": 53.5348,
+    "pilot_train_token_allocation": 20971360,
+    "previous_plan_hash": "704d2528ed6b2a41aae3374368db13743b097795676efa2de50655bc7155b979",
+    "recorded_baseline_batch_size": 16,
+    "recorded_baseline_tokens_per_batch": 4194272,
+    "version": "shot-sft-pilot-budget-migration-v1"
+  },
+  "pilot_run_id": null,
+  "plan_hash": "0bef859c36ac1787e0c009333092451cd885f72e35e8d21a3ac3915e9918a595",
+  "request": {
+    "agent_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+    "audit_sha256": "c808770056cd5ea93af5ec4cedac47b8c9a4d32dbb6c3749b1a59695d7a77726",
+    "baseline_options": {
+      "batch_size": 16,
+      "max_tokens_per_turn": 4096,
+      "num_steps": 0,
+      "val_enabled": true
+    },
+    "cost_basis": {
+      "context_tokens_per_example": 262142,
+      "recorded_baseline_batch_size": 16,
+      "recorded_baseline_run_id": "trn_7a9c5206ed11476a8d15aaaffdaf4a54",
+      "recorded_baseline_tokens_per_batch": 4194272,
+      "train_usd_per_m_tokens": 2.0544
+    },
+    "dataset_name": "eight-ball-v4-clean-shot-sft-pilot-v1",
+    "heldout_count": 621,
+    "heldout_eval_id": "evr_510b48b98d3b45b98d959d870c7dd51a",
+    "import_audit_sha256": "d8bbd52f81f6df7e03cf230bfdbaccca1fbe2b5b482f22a79db9791ded8ab8cb",
+    "missing_native_eligible_count": 11,
+    "model": "Qwen/Qwen3.6-35B-A3B",
+    "native_eligible_train_count": 11737,
+    "parent_checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+    "pilot_options": {
+      "batch_size": 4,
+      "learning_rate": 5e-06,
+      "max_tokens_per_turn": 4096,
+      "num_steps": 20,
+      "val_enabled": true,
+      "val_interval_steps": 20
+    },
+    "train_count": 11726,
+    "train_filter": {
+      "type": "reward_threshold",
+      "value": 0.78
+    },
+    "train_run_id": "trn_189a30e22e514d4585641b085ca1e786"
+  }
+}

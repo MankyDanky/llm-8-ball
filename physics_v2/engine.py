@@ -18,6 +18,10 @@ from pooltool.constants import pocketed
 TASKS = Path(__file__).with_name("tasks.jsonl")
 TABLE = pt.Table.default()
 RADIUS = 0.028575
+SYSTEM_PROMPT = ("Return one JSON shot. angle_deg and power are required numeric fields. "
+                 "Include side_spin, top_spin, and elevation_deg. Include cue_x and cue_y "
+                 "for ball in hand and call_ball and call_pocket on regular shots. "
+                 "Never omit angle_deg.")
 
 
 @dataclass(frozen=True)
@@ -35,12 +39,29 @@ class Action:
     @classmethod
     def parse(cls, raw: str, task: dict) -> "Action":
         text = raw.strip()
-        if text.startswith("```"):
-            text = text.split("\n", 1)[-1].rsplit("```", 1)[0].strip()
-        obj = json.loads(text)
+        try:
+            obj = json.loads(text)
+        except json.JSONDecodeError:
+            # Some capable models explain their aim before giving the JSON shot.
+            # Use the final complete shot object rather than scoring prose as a miss.
+            decoder = json.JSONDecoder()
+            candidates = []
+            for offset, char in enumerate(text):
+                if char != "{":
+                    continue
+                try:
+                    candidate, _ = decoder.raw_decode(text[offset:])
+                except json.JSONDecodeError:
+                    continue
+                if isinstance(candidate, dict) and {"angle_deg", "power"} <= candidate.keys():
+                    candidates.append(candidate)
+            if not candidates:
+                raise ValueError("No complete JSON shot found") from None
+            obj = candidates[-1]
         if not isinstance(obj, dict):
             raise ValueError("Shot must be a JSON object")
-        values = [obj[key] for key in ("angle_deg", "power", "side_spin", "top_spin", "elevation_deg")]
+        values = [obj[key] for key in ("angle_deg", "power")]
+        values += [obj.get(key, 0.0) for key in ("side_spin", "top_spin", "elevation_deg")]
         if any(isinstance(value, bool) or not isinstance(value, (int, float)) or
                not math.isfinite(value) for value in values):
             raise ValueError("Shot fields must be finite numbers")
@@ -90,8 +111,9 @@ def validate_task(task: dict) -> None:
     if task["phase"] == "break" and (task["group"] != "open" or task["placement"] != "behind_line"):
         raise ValueError("Break must start with an open table and cue placement behind line")
     for ball in task["balls"]:
-        if not (RADIUS < ball["x"] < TABLE.w - RADIUS and
-                RADIUS < ball["y"] < TABLE.l - RADIUS):
+        # Pocket jaws allow non-pocketed ball centers beyond the cloth rectangle.
+        if not (-0.08 < ball["x"] < TABLE.w + 0.08 and
+                -0.08 < ball["y"] < TABLE.l + 0.08):
             raise ValueError("Ball outside playable table")
     for i, left in enumerate(task["balls"]):
         for right in task["balls"][i + 1:]:
@@ -102,9 +124,10 @@ def validate_task(task: dict) -> None:
 def legal_targets(task: dict) -> set[str]:
     present = {ball["id"] for ball in task["balls"]}
     if task["group"] == "open":
-        return present & {str(i) for i in range(1, 16) if i != 8}
+        non_eight = present & {str(i) for i in range(1, 16) if i != 8}
+        return non_eight or ({"8"} if "8" in present else set())
     own = {str(i) for i in (range(1, 8) if task["group"] == "solids" else range(9, 16))}
-    return (own & present) or {"8"}
+    return (own & present) or ({"8"} if "8" in present else set())
 
 
 def valid_cue_position(task: dict, x: float, y: float) -> bool:
@@ -125,7 +148,11 @@ def render_prompt(task: dict) -> str:
             bearings.append(f"{ball['id']}={angle:.1f}°")
     lines = [
         "You are playing 8-ball. Choose one physical shot to pot a legal ball and leave good cue-ball position.",
-        'Return JSON only, for example {"angle_deg":119.5,"power":0.55,"side_spin":0,"top_spin":0,"elevation_deg":0,"call_ball":"1","call_pocket":"lt"}.',
+        "Return JSON only. Example: " + (
+            '{"angle_deg":90,"power":0.9,"side_spin":0,"top_spin":0,"elevation_deg":0,"cue_x":0.4953,"cue_y":0.3764}'
+            if task["phase"] == "break" else
+            '{"angle_deg":119.5,"power":0.55,"side_spin":0,"top_spin":0,"elevation_deg":0,"call_ball":"1","call_pocket":"lt"}'
+        ) + ".",
         "Only use cue_x/cue_y when placing the cue. On regular shots call_ball is a string ID and call_pocket is one of lb, lc, lt, rb, rc, rt.",
         "Angle: 0 degrees points right (+x), 90 up-table (+y), 180 left, 270 down-table.",
         "Power is 0 to 1. Side spin: -1 right, +1 left. Top spin: -1 draw, +1 follow.",
@@ -143,6 +170,7 @@ def render_prompt(task: dict) -> str:
     ]
     if task["placement"] == "behind_line":
         lines.append(f"Choose cue_x/cue_y, with cue_y < {TABLE.l / 4:.4f} m, away from all object balls.")
+        lines.append("Break rule in this game: pot a ball or send four object balls to rails; a legal 8-ball on the break wins.")
     elif task["placement"] == "anywhere":
         lines.append("Choose cue_x/cue_y anywhere on the playable table away from all object balls.")
     if task["phase"] == "regular":
@@ -163,12 +191,13 @@ def simulate(task: dict, action: Action) -> pt.System:
         a=action.side_spin,
         b=action.top_spin,
     )
-    pt.simulate(system, inplace=True, max_events=500)
+    pt.simulate(system, inplace=True, max_events=5000)
     return system
 
 
-def score(task: dict, action: Action) -> tuple[float, dict]:
-    system = simulate(task, action)
+def score(task: dict, action: Action, system: pt.System | None = None) -> tuple[float, dict]:
+    if system is None:
+        system = simulate(task, action)
     event_names = [event.event_type.value for event in system.events]
     first_hit = None
     first_time = None
@@ -184,7 +213,7 @@ def score(task: dict, action: Action) -> tuple[float, dict]:
     pocketed_ids = {name for name, ball in system.balls.items() if ball.state.s == pocketed}
     legal = legal_targets(task)
     scratched = "cue" in pocketed_ids
-    early_eight = "8" in pocketed_ids and "8" not in legal
+    early_eight = "8" in pocketed_ids and "8" not in legal and task["phase"] != "break"
     wrong_first = first_hit not in legal
     rail_events = {"ball_linear_cushion", "ball_circular_cushion"}
     rail_after = first_time is not None and any(

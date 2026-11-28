@@ -1,0 +1,103 @@
+{
+  "scripted_qwen": "GuardedSearchOpponent(8)",
+  "report": {
+    "games": 200,
+    "racks": 100,
+    "qwen_wins": 71,
+    "search_wins": 129,
+    "draws": 0,
+    "search_match_score": 0.645,
+    "search_paired_rack_bootstrap_95_percent_interval": [
+      0.575,
+      0.715
+    ],
+    "cohorts": {
+      "post": {
+        "racks": 50,
+        "games": 100,
+        "qwen_wins": 38,
+        "search_wins": 62,
+        "draws": 0,
+        "search_match_score": 0.62,
+        "search_paired_rack_bootstrap_95_percent_interval": [
+          0.53,
+          0.71
+        ],
+        "by_qwen_seat": {
+          "0": {
+            "qwen_wins": 19,
+            "search_wins": 31,
+            "draws": 0
+          },
+          "1": {
+            "qwen_wins": 19,
+            "search_wins": 31,
+            "draws": 0
+          }
+        },
+        "endings": {
+          "eight_ball": 100
+        },
+        "qwen_fouls": 20,
+        "search_fouls": 22,
+        "qwen_called_pots": 386,
+        "search_called_pots": 538,
+        "qwen_calls": 567,
+        "qwen_prompt_tokens_reported": 0,
+        "qwen_completion_tokens_reported": 0,
+        "one_shot_games": 0
+      },
+      "break": {
+        "racks": 50,
+        "games": 100,
+        "qwen_wins": 33,
+        "search_wins": 67,
+        "draws": 0,
+        "search_match_score": 0.67,
+        "search_paired_rack_bootstrap_95_percent_interval": [
+          0.57,
+          0.76
+        ],
+        "by_qwen_seat": {
+          "0": {
+            "qwen_wins": 14,
+            "search_wins": 36,
+            "draws": 0
+          },
+          "1": {
+            "qwen_wins": 19,
+            "search_wins": 31,
+            "draws": 0
+          }
+        },
+        "endings": {
+          "eight_ball": 100
+        },
+        "qwen_fouls": 19,
+        "search_fouls": 32,
+        "qwen_called_pots": 344,
+        "search_called_pots": 539,
+        "qwen_calls": 570,
+        "qwen_prompt_tokens_reported": 0,
+        "qwen_completion_tokens_reported": 0,
+        "one_shot_games": 0
+      }
+    },
+    "teacher_gate": {
+      "passed": true,
+      "criteria": {
+        "both_cohort_scores_above_half": true,
+        "both_cohort_paired_lower_bounds_above_half": true,
+        "both_qwen_seat_search_scores_above_half": true,
+        "at_most_five_invalid_qwen_shots": true,
+        "at_most_five_one_shot_games": true
+      },
+      "invalid_qwen_shots": 0,
+      "one_shot_games": 0,
+      "search_match_score_by_qwen_seat": {
+        "0": 0.67,
+        "1": 0.62
+      }
+    }
+  }
+}

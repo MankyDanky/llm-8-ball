@@ -1,0 +1,46 @@
+{
+  "ball_in_hand_original_hint_rows": 2178,
+  "ball_in_hand_original_hint_rows_with_invalid_suggested_cue_position": 0,
+  "ball_in_hand_original_hint_rows_without_cue_position": 474,
+  "ball_in_hand_regular_states": 199,
+  "caveat": "Character lengths are not tokenizer counts; this audit measures representation coverage, not model skill.",
+  "character_delta_max": 178,
+  "character_delta_mean": 67.65,
+  "character_delta_min": -47,
+  "coverage_hint_row_counts": {
+    "12": 16,
+    "13": 32,
+    "14": 52
+  },
+  "coverage_prompt_chars_mean": 2806.12,
+  "legal_ball_counts": {
+    "7": 1,
+    "8": 1,
+    "10": 2,
+    "11": 3,
+    "12": 9,
+    "13": 32,
+    "14": 52
+  },
+  "mean_omitted_balls_per_state": 6.32,
+  "omitted_legal_ball_instances": 632,
+  "open_table_states": 100,
+  "original_hint_ball_coverage_counts": {
+    "4": 3,
+    "5": 11,
+    "6": 30,
+    "7": 24,
+    "8": 18,
+    "9": 11,
+    "10": 3
+  },
+  "original_prompt_chars_mean": 2738.47,
+  "source": "decision_v10 frozen train states; regular open-table subset",
+  "source_sha256": {
+    "decision_v10/dataset.py": "e0859fcc3e35e64a85d2228bcb540e37a2abfdfcbe5921a7ab529715b1cf2602",
+    "physics_v3/planner.py": "7dc5763d7b7455586e45660a80827ec74103898ab86ddf5aab42260c9f87ec54",
+    "physics_v3/prompt.py": "bd9938133f982eae2bb2c2b14696e0510a5302aa898357932482b6549e6fa277",
+    "prompt_v12/coverage.py": "c8f5b149cab006a0194d364a23db4bcce1bee227e4b4532cf141c6f495d14be9"
+  },
+  "states_with_omitted_legal_ball": 100
+}

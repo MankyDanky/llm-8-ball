@@ -1,0 +1,35 @@
+{
+  "bench_id": "bm_cd84f14bf5934c9ab24e756c7d5a8397",
+  "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+  "diagnostics": {
+    "0": {
+      "id": "bmd_74d95b9097a14455bef58c5b75ffc201",
+      "submitted": true
+    },
+    "1": {
+      "id": "bmd_2d94c575d5204e94a388e1bc5da0ef81",
+      "submitted": true
+    },
+    "2": {
+      "id": "bmd_6229b44185b5443690f08e2303915c8a",
+      "submitted": true
+    },
+    "3": {
+      "id": "bmd_8d7c4f6d5e3b4937abf75f9208018af7",
+      "submitted": true
+    },
+    "4": {
+      "id": "bmd_e46bea15fb9a4d33bf88b29b27a3d05d",
+      "submitted": true
+    },
+    "5": {
+      "id": "bmd_100f42aa79664418afda4787a085422b",
+      "submitted": true
+    }
+  },
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "project_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+  "runtime_sha256": "9e4ecf3c20f3a9f4bae70ceae31bfb9b5528baffa9fd248c808a9ae01a8b7ab1",
+  "spec_name": "eight-ball-diverse-fullgame-hybrid-v3",
+  "wallet_before_diagnostics": "542.04"
+}

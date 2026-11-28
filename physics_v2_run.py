@@ -46,7 +46,7 @@ def project_id(client: Client) -> str:
 def task(index: int, *, with_runtime: bool = False) -> TaskSpec:
     data = dict(
         name=f"expanded-shot-{index:03d}",
-        split="train" if index < 96 else "test",
+        split="train" if index < 1600 else "test",
         run_command=f"python -u /app/harness.py --task-id {index}",
         tags=["8-ball", "physics", "continuous-action", "expanded-controls"],
     )
@@ -57,29 +57,33 @@ def task(index: int, *, with_runtime: bool = False) -> TaskSpec:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=["diagnose", "upload", "eval", "train", "checkpoint-eval", "status"])
-    parser.add_argument("--steps", type=int, default=20)
+    parser.add_argument("command", choices=["diagnose", "upload", "eval", "train", "checkpoint-eval", "deploy", "status"])
+    parser.add_argument("--steps", type=int, default=1000)
+    parser.add_argument("--task-index", type=int, default=2)
     args = parser.parse_args()
     client = Client()
     links = PlatformLinks.from_client(client)
 
     if args.command == "diagnose":
         result = start_task_diagnostic(
-            client, task(2, with_runtime=True), agent_id=project_id(client),
+            client, task(args.task_index, with_runtime=True), agent_id=project_id(client),
             root=RUNTIME, base_model_slug=MODEL, options=OPTIONS,
         )
-        save(diagnostic_id=result.benchmark_diagnostic_id)
+        save(**{f"diagnostic_{args.task_index}_id": result.benchmark_diagnostic_id})
         print("Diagnostic submitted:", result.benchmark_diagnostic_id, flush=True)
         return
 
     if args.command == "upload":
         spec = BenchmarkSpec(
             name=SPEC,
-            description="Continuous angle, power, spin and elevation; ball-in-hand placement, shot calls, break and open-table states; Pooltool event physics; 96 train and 24 held-out tasks.",
+            description="Continuous angle, power, spin and elevation; ball-in-hand placement, shot calls, break and open-table states; Pooltool event physics; 1600 train and 400 held-out tasks.",
             runtime=DockerfileBuild("Dockerfile"),
-            tasks=[task(i) for i in range(120)],
+            tasks=[task(i) for i in range(2000)],
         )
         result = push(client, spec, agent_id=project_id(client), root=RUNTIME, build_images=True)
+        previous_bench_id = state().get("bench_id")
+        if previous_bench_id and previous_bench_id != result.bench_id:
+            save(previous_bench_id=previous_bench_id)
         save(bench_id=result.bench_id)
         print("Spec:", result.bench_id, links.spec(project_id(client), result.bench_id), flush=True)
         readiness = client.specs.retrieve_readiness(result.bench_id)
@@ -107,9 +111,9 @@ def main() -> None:
         run = client.rl.train(
             bench_id=bench_id, base_model_slug=MODEL,
             options={**OPTIONS, "num_steps": args.steps, "batch_size": 4, "group_size": 4,
-                     "val_interval_steps": 5, "val_num_tasks": 24,
-                     "max_concurrent_trajectories": 16},
-            display_name="Expanded 8-ball continuous-shot training",
+                     "val_interval_steps": 25, "val_num_tasks": 48,
+                     "max_concurrent_trajectories": 32},
+            display_name=f"Expanded 8-ball continuous-shot training ({args.steps} steps)",
             idempotency_key=str(uuid4()),
         )
         save(training_id=run.training_run_id)
@@ -124,18 +128,38 @@ def main() -> None:
         if not checkpoints:
             parser.error("No checkpoint yet")
         checkpoint = max(checkpoints, key=lambda item: item.step_index)
+        if not checkpoint.is_deployable:
+            parser.error("Latest checkpoint cannot be deployed")
         run = client.evals.create(
             bench_id=bench_id, parent_checkpoint_id=checkpoint.checkpoint_id,
             base_model_slug=checkpoint.base_model_slug, task_split="test", options=OPTIONS,
             display_name="Expanded 8-ball checkpoint evaluation", idempotency_key=str(uuid4()),
         )
-        save(checkpoint_eval_id=run.eval_run_id)
+        save(checkpoint_eval_id=run.eval_run_id, checkpoint_id=checkpoint.checkpoint_id,
+             checkpoint_step=checkpoint.step_index)
         print("Checkpoint evaluation:", run.eval_run_id, links.evaluation(run.eval_run_id), flush=True)
         return
 
-    if did := saved.get("diagnostic_id"):
+    if args.command == "deploy":
+        eid = saved.get("checkpoint_eval_id")
+        if not eid or client.evals.runs.retrieve(eid).status != "completed":
+            parser.error("Complete the held-out checkpoint evaluation before deployment")
+        checkpoint_id = saved["checkpoint_id"]
+        checkpoint = client.rl.checkpoints.retrieve(saved["training_id"], step_index=saved["checkpoint_step"])
+        if checkpoint.checkpoint_id != checkpoint_id or not checkpoint.is_deployable:
+            parser.error("Evaluated checkpoint no longer matches a deployable checkpoint")
+        deployment = client.deployments.create(
+            checkpoint_id=checkpoint_id, test_model_slug="eight-ball-v2-bot",
+        )
+        save(deployment_id=deployment.deployment_id)
+        print("Test deployment:", deployment.deployment_id, links.deployment(deployment.deployment_id), flush=True)
+        return
+
+    for name, did in saved.items():
+        if not name.startswith("diagnostic_") or not name.endswith("_id"):
+            continue
         progress = client.diagnostics.get_status(did)
-        print("Diagnostic:", did, progress.status)
+        print("Diagnostic", name, ":", did, progress.status)
         if progress.status in {"completed", "failed", "cancelled"}:
             report = client.diagnostics.get_diagnostics(did)
             print("Diagnostic eval:", links.evaluation(report.eval_run_id))
@@ -152,6 +176,10 @@ def main() -> None:
     if eid := saved.get("checkpoint_eval_id"):
         run = client.evals.runs.retrieve(eid)
         print("Checkpoint evaluation:", eid, run.status, run.reward_mean, links.evaluation(eid))
+    if did := saved.get("deployment_id"):
+        deployment = client.deployments.retrieve(did)
+        print("Test deployment:", did, deployment.status, deployment.test_model_slug,
+              links.deployment(did))
 
 
 if __name__ == "__main__":

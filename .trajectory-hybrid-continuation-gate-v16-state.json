@@ -1,0 +1,73 @@
+{
+  "candidate_checkpoint_id": "cpt_a156588d-593b-4f81-b31e-288974d88443",
+  "candidate_step": 10,
+  "candidate_training_id": "trn_9ed4c854167c4ebfa5bcb15b7c52bcfd",
+  "continuation_bench_id": "bm_a1c16958ded947b48f831ef25f51fe74",
+  "continuation_train_options_sha256": "174ab19daf51b688623385947a8bbce4c2a9a658b69462ade6c4832ecb9fc054",
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "organization": "sf-hackathon",
+  "pilot_bill_observations": [
+    {
+      "at": "2026-11-27T02:56:58.817192+00:00",
+      "billed_resource_ids": {
+        "confirm": "evr_6a41743ee0dc44d8aa681387f70225f5",
+        "dev": "evr_5003adbb1361443191d7db625c4b7c3d",
+        "diagnostic-break-0": "bmd_ff6081be8a044964963c64c1ab065bff",
+        "diagnostic-break-1": "bmd_cd6c7c3b14a64a908c7b7e95203b0ca0",
+        "diagnostic-post-0": "bmd_5b4712480ee04b31a3c8bc7e9114cf7d",
+        "diagnostic-post-1": "bmd_33970913849f4c9bb29f9e42c65ffa59"
+      },
+      "first_gate_bill_already_net_of_fresh_wallet": true,
+      "first_gate_confirm_eval_id": "evr_6a41743ee0dc44d8aa681387f70225f5",
+      "first_gate_posted_bill_credits": "1.31557859989999967",
+      "first_gate_report_sha256": "a54f0c984f6987b95855b4351dfffa38e01048e31ce447dcebb4fc1f36c3c098",
+      "first_gate_unposted_tail_reserve_credits": "1",
+      "pilot_training_posted_bill_credits": "0.6554915731583333",
+      "pilot_training_run_id": "trn_b07b1d247325418f84588877df4d80e2",
+      "posted_bills_credits": {
+        "confirm": "1.205122313533333",
+        "dev": "0.11045628636666667",
+        "diagnostic-break-0": "0",
+        "diagnostic-break-1": "0",
+        "diagnostic-post-0": "0",
+        "diagnostic-post-1": "0"
+      }
+    },
+    {
+      "at": "2026-11-27T05:07:56.754572+00:00",
+      "billed_resource_ids": {
+        "confirm": "evr_6a41743ee0dc44d8aa681387f70225f5",
+        "dev": "evr_5003adbb1361443191d7db625c4b7c3d",
+        "diagnostic-break-0": "bmd_ff6081be8a044964963c64c1ab065bff",
+        "diagnostic-break-1": "bmd_cd6c7c3b14a64a908c7b7e95203b0ca0",
+        "diagnostic-post-0": "bmd_5b4712480ee04b31a3c8bc7e9114cf7d",
+        "diagnostic-post-1": "bmd_33970913849f4c9bb29f9e42c65ffa59"
+      },
+      "first_gate_bill_already_net_of_fresh_wallet": true,
+      "first_gate_confirm_eval_id": "evr_6a41743ee0dc44d8aa681387f70225f5",
+      "first_gate_posted_bill_credits": "1.31557859989999967",
+      "first_gate_report_sha256": "a54f0c984f6987b95855b4351dfffa38e01048e31ce447dcebb4fc1f36c3c098",
+      "first_gate_unposted_tail_reserve_credits": "1",
+      "pilot_training_posted_bill_credits": "0.6554915731583333",
+      "pilot_training_run_id": "trn_b07b1d247325418f84588877df4d80e2",
+      "posted_bills_credits": {
+        "confirm": "1.205122313533333",
+        "dev": "0.11045628636666667",
+        "diagnostic-break-0": "0",
+        "diagnostic-break-1": "0",
+        "diagnostic-post-0": "0",
+        "diagnostic-post-1": "0"
+      }
+    }
+  ],
+  "project_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+  "runtime_sha256": {
+    "confirm": "9bcdbc885eb43d5271f361714114cf0f020edac7606f28b1b107d701354cb63e",
+    "dev": "4ea64d2a8c99bcbe2e9125d29f7f1b32dea67fd5355464ce94be503877a61c83"
+  },
+  "selection_heldout_step10": 0.6136055,
+  "selection_heldout_step20": 0.5090444999999999,
+  "selection_method": "higher completed same-eight-task held-out reward; tie step10",
+  "step49_checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+  "training_run_id": "trn_9ed4c854167c4ebfa5bcb15b7c52bcfd"
+}

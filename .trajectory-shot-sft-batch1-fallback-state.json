@@ -1,0 +1,28 @@
+{
+  "batch4_terminal_gate": {
+    "after_success_override": false,
+    "completed_steps": 0,
+    "failure": null,
+    "run_id": "trn_b67337193e3a422386ecfb11995e4257",
+    "status": "cancelled"
+  },
+  "idempotency_key": "110b9ae3-7861-5811-a79e-3e50c200ba3f",
+  "request": {
+    "batch4_request_hash": "5708b5152b42e1962708e2a75c56077ba286e752dd3e9819a640634215e86771",
+    "batch4_run_id": "trn_b67337193e3a422386ecfb11995e4257",
+    "dataset_id": "dset_a17f586721ce6fe0c995996f921fdd3b",
+    "model": "Qwen/Qwen3.6-35B-A3B",
+    "options": {
+      "batch_size": 1,
+      "learning_rate": 5e-06,
+      "max_tokens_per_turn": 4096,
+      "num_steps": 20,
+      "val_enabled": false
+    },
+    "parent_checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+    "promotion": "none; heldout shot and paired full-game gates required",
+    "version": "shot-sft-batch1-fallback-v1"
+  },
+  "request_hash": "867f8bdd5d8066dd78e9c09f0fa57a2d079efad9ab99ca2d1b1e6919ee90cf62",
+  "run_id": "trn_12007545981f4e06986ac2aa41e1772f"
+}

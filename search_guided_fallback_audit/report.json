@@ -1,0 +1,303 @@
+{
+  "ensemble_passes_8_of_15_variation_screen": false,
+  "interpretation": "Read-only counterfactual on existing model shots. The first shot was replayed through pinned guarded physics; both continuations are fixed search policies. Correlation with a separate frozen-step49 completion is descriptive, not a trained-model result.",
+  "material_span_threshold": 0.02,
+  "metrics": {
+    "combined_80_20": {
+      "mean_state_span": 0.213775,
+      "source_winner_pairwise_agreement": {
+        "action_pairs_with_different_source_winners": 57,
+        "concordant": 13,
+        "discordant": 32,
+        "tie_half_agreement": 0.333333,
+        "tied": 12
+      },
+      "states_with_any_variation": 6,
+      "states_with_material_variation": 5
+    },
+    "ensemble_win": {
+      "mean_state_span": 0.266667,
+      "source_winner_pairwise_agreement": {
+        "action_pairs_with_different_source_winners": 57,
+        "concordant": 7,
+        "discordant": 14,
+        "tie_half_agreement": 0.438596,
+        "tied": 36
+      },
+      "states_with_any_variation": 5,
+      "states_with_material_variation": 5
+    },
+    "search24_win": {
+      "mean_state_span": 0.333333,
+      "source_winner_pairwise_agreement": {
+        "action_pairs_with_different_source_winners": 57,
+        "concordant": 13,
+        "discordant": 11,
+        "tie_half_agreement": 0.517544,
+        "tied": 33
+      },
+      "states_with_any_variation": 5,
+      "states_with_material_variation": 5
+    },
+    "search8_win": {
+      "mean_state_span": 0.266667,
+      "source_winner_pairwise_agreement": {
+        "action_pairs_with_different_source_winners": 57,
+        "concordant": 0,
+        "discordant": 13,
+        "tie_half_agreement": 0.385965,
+        "tied": 44
+      },
+      "states_with_any_variation": 4,
+      "states_with_material_variation": 4
+    },
+    "source_reward": {
+      "mean_state_span": 0.24,
+      "source_winner_pairwise_agreement": {
+        "action_pairs_with_different_source_winners": 57,
+        "concordant": 50,
+        "discordant": 0,
+        "tie_half_agreement": 0.938596,
+        "tied": 7
+      },
+      "states_with_any_variation": 4,
+      "states_with_material_variation": 4
+    },
+    "transition_quality_v9": {
+      "mean_state_span": 0.002569,
+      "source_winner_pairwise_agreement": {
+        "action_pairs_with_different_source_winners": 57,
+        "concordant": 13,
+        "discordant": 25,
+        "tie_half_agreement": 0.394737,
+        "tied": 19
+      },
+      "states_with_any_variation": 4,
+      "states_with_material_variation": 1
+    }
+  },
+  "native_samples": 120,
+  "per_state": [
+    {
+      "scenario": "broad_open",
+      "spans_among_valid_distinct_actions": {
+        "combined_80_20": 0.406466,
+        "ensemble_win": 0.5,
+        "search24_win": 1.0,
+        "search8_win": 1.0,
+        "source_reward": 0.9,
+        "transition_quality_v9": 0.036175
+      },
+      "state_index": 0,
+      "unique_valid_actions": 4,
+      "valid_samples": 8
+    },
+    {
+      "scenario": "broad_solids",
+      "spans_among_valid_distinct_actions": {
+        "combined_80_20": 0.400091,
+        "ensemble_win": 0.5,
+        "search24_win": 1.0,
+        "search8_win": 0.0,
+        "source_reward": 0.9,
+        "transition_quality_v9": 0.000455
+      },
+      "state_index": 1,
+      "unique_valid_actions": 2,
+      "valid_samples": 8
+    },
+    {
+      "scenario": "broad_stripes",
+      "spans_among_valid_distinct_actions": {
+        "combined_80_20": 0.0,
+        "ensemble_win": 0.0,
+        "search24_win": 0.0,
+        "search8_win": 0.0,
+        "source_reward": 0.0,
+        "transition_quality_v9": 0.0
+      },
+      "state_index": 2,
+      "unique_valid_actions": 2,
+      "valid_samples": 8
+    },
+    {
+      "scenario": "eight_solids",
+      "spans_among_valid_distinct_actions": {
+        "combined_80_20": 0.0,
+        "ensemble_win": 0.0,
+        "search24_win": 0.0,
+        "search8_win": 0.0,
+        "source_reward": 0.0,
+        "transition_quality_v9": 0.0
+      },
+      "state_index": 3,
+      "unique_valid_actions": 1,
+      "valid_samples": 8
+    },
+    {
+      "scenario": "eight_stripes",
+      "spans_among_valid_distinct_actions": {
+        "combined_80_20": 0.0,
+        "ensemble_win": 0.0,
+        "search24_win": 0.0,
+        "search8_win": 0.0,
+        "source_reward": 0.0,
+        "transition_quality_v9": 0.0
+      },
+      "state_index": 4,
+      "unique_valid_actions": 2,
+      "valid_samples": 8
+    },
+    {
+      "scenario": "last1_solids",
+      "spans_among_valid_distinct_actions": {
+        "combined_80_20": 0.0,
+        "ensemble_win": 0.0,
+        "search24_win": 0.0,
+        "search8_win": 0.0,
+        "source_reward": 0.0,
+        "transition_quality_v9": 0.0
+      },
+      "state_index": 5,
+      "unique_valid_actions": 3,
+      "valid_samples": 8
+    },
+    {
+      "scenario": "last1_stripes",
+      "spans_among_valid_distinct_actions": {
+        "combined_80_20": 0.0,
+        "ensemble_win": 0.0,
+        "search24_win": 0.0,
+        "search8_win": 0.0,
+        "source_reward": 0.0,
+        "transition_quality_v9": 0.0
+      },
+      "state_index": 6,
+      "unique_valid_actions": 1,
+      "valid_samples": 8
+    },
+    {
+      "scenario": "last2_solids",
+      "spans_among_valid_distinct_actions": {
+        "combined_80_20": 0.0,
+        "ensemble_win": 0.0,
+        "search24_win": 0.0,
+        "search8_win": 0.0,
+        "source_reward": 0.9,
+        "transition_quality_v9": 0.0
+      },
+      "state_index": 7,
+      "unique_valid_actions": 3,
+      "valid_samples": 8
+    },
+    {
+      "scenario": "last2_stripes",
+      "spans_among_valid_distinct_actions": {
+        "combined_80_20": 0.8,
+        "ensemble_win": 1.0,
+        "search24_win": 1.0,
+        "search8_win": 1.0,
+        "source_reward": 0.0,
+        "transition_quality_v9": 0.0
+      },
+      "state_index": 8,
+      "unique_valid_actions": 2,
+      "valid_samples": 8
+    },
+    {
+      "scenario": "bih_open",
+      "spans_among_valid_distinct_actions": {
+        "combined_80_20": 0.0,
+        "ensemble_win": 0.0,
+        "search24_win": 0.0,
+        "search8_win": 0.0,
+        "source_reward": 0.0,
+        "transition_quality_v9": 0.0
+      },
+      "state_index": 9,
+      "unique_valid_actions": 1,
+      "valid_samples": 8
+    },
+    {
+      "scenario": "bih_solids",
+      "spans_among_valid_distinct_actions": {
+        "combined_80_20": 0.799895,
+        "ensemble_win": 1.0,
+        "search24_win": 1.0,
+        "search8_win": 1.0,
+        "source_reward": 0.9,
+        "transition_quality_v9": 0.001039
+      },
+      "state_index": 10,
+      "unique_valid_actions": 5,
+      "valid_samples": 8
+    },
+    {
+      "scenario": "bih_stripes",
+      "spans_among_valid_distinct_actions": {
+        "combined_80_20": 0.000172,
+        "ensemble_win": 0.0,
+        "search24_win": 0.0,
+        "search8_win": 0.0,
+        "source_reward": 0.0,
+        "transition_quality_v9": 0.000859
+      },
+      "state_index": 11,
+      "unique_valid_actions": 2,
+      "valid_samples": 8
+    },
+    {
+      "scenario": "hard_no_clear",
+      "spans_among_valid_distinct_actions": {
+        "combined_80_20": 0.8,
+        "ensemble_win": 1.0,
+        "search24_win": 1.0,
+        "search8_win": 1.0,
+        "source_reward": 0.0,
+        "transition_quality_v9": 0.0
+      },
+      "state_index": 12,
+      "unique_valid_actions": 3,
+      "valid_samples": 8
+    },
+    {
+      "scenario": "hard_cut",
+      "spans_among_valid_distinct_actions": {
+        "combined_80_20": 0.0,
+        "ensemble_win": 0.0,
+        "search24_win": 0.0,
+        "search8_win": 0.0,
+        "source_reward": 0.0,
+        "transition_quality_v9": 0.0
+      },
+      "state_index": 13,
+      "unique_valid_actions": 1,
+      "valid_samples": 8
+    },
+    {
+      "scenario": "break",
+      "spans_among_valid_distinct_actions": {
+        "combined_80_20": 0.0,
+        "ensemble_win": 0.0,
+        "search24_win": 0.0,
+        "search8_win": 0.0,
+        "source_reward": 0.0,
+        "transition_quality_v9": 0.0
+      },
+      "state_index": 14,
+      "unique_valid_actions": 1,
+      "valid_samples": 8
+    }
+  ],
+  "protocol": "search8-search24-one-shot-counterfactual-v1",
+  "repeats_per_state": 8,
+  "same_action_source_outcome_disagreements": 0,
+  "source_bench_id": "bm_d8ee72c4928c4901b50c62f072fb5687",
+  "source_checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+  "source_run_id": "evr_0527dabadbf44c0c871afdc8d0e27c87",
+  "source_temperature": 1.0,
+  "source_url": "https://platform.trajectory.ai/sf-hackathon/evaluate/runs/evr_0527dabadbf44c0c871afdc8d0e27c87/trajectories",
+  "states": 15,
+  "unique_valid_state_actions": 33,
+  "valid_samples": 120
+}

@@ -1,0 +1,73 @@
+{
+  "candidate_checkpoint_id": "cpt_895e7d7b-9b0a-4bfd-b806-2a4e3d376684",
+  "candidate_step": 10,
+  "candidate_training_id": "trn_b07b1d247325418f84588877df4d80e2",
+  "diagnostics": {
+    "break-0": {
+      "diagnostic_id": "bmd_c920f6ce12ce4e10a6ce19acdc85258e",
+      "submitted": true
+    },
+    "break-1": {
+      "diagnostic_id": "bmd_0f8ea0cca115483a86b4ea63e07b93a4",
+      "submitted": true
+    },
+    "post-0": {
+      "diagnostic_id": "bmd_b077b2e9d6fa4b89bbeb8e5be0e4378a",
+      "submitted": true
+    },
+    "post-1": {
+      "diagnostic_id": "bmd_a10e35eaa9584fee8e847e1d906928b1",
+      "submitted": true
+    }
+  },
+  "evals": {
+    "confirm": {
+      "checkpoint_id": "cpt_895e7d7b-9b0a-4bfd-b806-2a4e3d376684",
+      "eval_id": "evr_bb76db0c9c2e4ae0b37bd3299d0cfc10",
+      "verified_before": true
+    },
+    "dev": {
+      "checkpoint_id": "cpt_895e7d7b-9b0a-4bfd-b806-2a4e3d376684",
+      "eval_id": "evr_daa1acc649934cd69f9ece2e86fbdc35",
+      "verified_before": true
+    }
+  },
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "organization": "sf-hackathon",
+  "pilot_id": "trn_b07b1d247325418f84588877df4d80e2",
+  "pilot_train_bench_id": "bm_a1c16958ded947b48f831ef25f51fe74",
+  "pilot_train_options_sha256": "c56e680fff2cca73905866689d4f2d00157e29b938308503c3a9576bbbd5b887",
+  "project_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+  "reports": {
+    "confirm": {
+      "checkpoint_id": "cpt_895e7d7b-9b0a-4bfd-b806-2a4e3d376684",
+      "eval_id": "evr_bb76db0c9c2e4ae0b37bd3299d0cfc10",
+      "sha256": "2b2ceabf0c17b40b908d07ecd92c2782776b583b515c6d596f131d656280977f"
+    },
+    "dev": {
+      "checkpoint_id": "cpt_895e7d7b-9b0a-4bfd-b806-2a4e3d376684",
+      "eval_id": "evr_daa1acc649934cd69f9ece2e86fbdc35",
+      "sha256": "61b7f43063bd058380925d7ab4279c5b3c75239453a4422c32cecb3a8575658b"
+    }
+  },
+  "runtime_sha256": {
+    "confirm": "5a7e7335537d04568b6e72d294113daeca3151cd88ed1894ccd5ce4fa02bb645",
+    "dev": "d566fa60622c9acb3ee01a4996566fb85c99cca601cbe1a8cb2c73695a371194"
+  },
+  "specs": {
+    "confirm": {
+      "bench_id": "bm_2c41df64e1bf4baabbb1ab531a5df75b",
+      "cloud_runtime_content_hash": "f8629d4e099ec50a8d5e46cb06ad11dbfbdcab6a15e4a3332e61e2fd3bafb938",
+      "operation_id": "iop_7080d6373d6bfc75073e2deca10fceed",
+      "runtime_sha256": "5a7e7335537d04568b6e72d294113daeca3151cd88ed1894ccd5ce4fa02bb645"
+    },
+    "dev": {
+      "bench_id": "bm_f5a129629a05405889012683551a82ba",
+      "cloud_runtime_content_hash": "532e4d7f9bb3b20c1f59e1ff4906db1767a04b72548c0c4ec925b213fed5483d",
+      "operation_id": "iop_296cab98cf4fd3739db673b2c2d03f20",
+      "runtime_sha256": "d566fa60622c9acb3ee01a4996566fb85c99cca601cbe1a8cb2c73695a371194"
+    }
+  },
+  "step49_checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+  "step49_deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896"
+}

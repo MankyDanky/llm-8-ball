@@ -1,0 +1,243 @@
+{
+  "paired_comparison": {
+    "baseline_checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+    "baseline_match_score": 0.5,
+    "baseline_run_id": "evr_540daa978678495baa3145f386798c1b",
+    "by_actor_seat": {
+      "0": {
+        "baseline_match_score": 0.5,
+        "candidate_match_score": 0.5
+      },
+      "1": {
+        "baseline_match_score": 0.5,
+        "candidate_match_score": 0.525
+      }
+    },
+    "candidate_checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+    "candidate_match_score": 0.5125,
+    "candidate_minus_baseline_match_score": 0.0125,
+    "candidate_minus_baseline_reward": 0.01345,
+    "candidate_run_id": "evr_58fed4818b264eab99fb22f8e19ce3a2",
+    "paired_games": 80,
+    "paired_outcomes": {
+      "candidate_better": 14,
+      "candidate_worse": 13,
+      "same": 53
+    },
+    "paired_rack_bootstrap_match_score_95_percent_interval": [
+      -0.0875,
+      0.1125
+    ],
+    "paired_rack_bootstrap_reward_95_percent_interval": [
+      -0.077439,
+      0.105574
+    ],
+    "paired_racks": 40
+  },
+  "relative_candidate": {
+    "actor_groups": {
+      "solids": 39,
+      "stripes": 41
+    },
+    "bench_id": "bm_01f974a7e488452dbd461bb4723dfe2c",
+    "by_actor_seat": {
+      "0": {
+        "draws": 0,
+        "losses": 20,
+        "wins": 20
+      },
+      "1": {
+        "draws": 0,
+        "losses": 19,
+        "wins": 21
+      }
+    },
+    "called_pots": {
+      "actor": 504,
+      "opponent": 476
+    },
+    "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+    "draws": 0,
+    "eight_ball_legal_or_foul_undetermined": 80,
+    "eight_ball_legality": "undetermined: the native summary omits terminal-shot foul flags",
+    "endings": {
+      "eight_ball": 80
+    },
+    "fouls": {
+      "actor": 89,
+      "opponent": 92
+    },
+    "games": 80,
+    "losses": 39,
+    "match_score": 0.5125,
+    "mean_reward": 0.511751,
+    "model": "Qwen/Qwen3.6-35B-A3B",
+    "native_reward_mean": 0.511751,
+    "open_group_finishes": 0,
+    "opponent": "frozen",
+    "opponent_deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+    "outcomes_by_actor_group": {
+      "open": {
+        "draws": 0,
+        "losses": 0,
+        "wins": 0
+      },
+      "solids": {
+        "draws": 0,
+        "losses": 23,
+        "wins": 16
+      },
+      "stripes": {
+        "draws": 0,
+        "losses": 16,
+        "wins": 25
+      }
+    },
+    "outcomes_by_ending": {
+      "eight_ball": {
+        "draws": 0,
+        "losses": 39,
+        "wins": 41
+      },
+      "invalid_actor_shot": {
+        "draws": 0,
+        "losses": 0,
+        "wins": 0
+      },
+      "invalid_opponent_shot": {
+        "draws": 0,
+        "losses": 0,
+        "wins": 0
+      },
+      "shot_limit": {
+        "draws": 0,
+        "losses": 0,
+        "wins": 0
+      }
+    },
+    "rack_bootstrap_match_score_95_percent_interval": [
+      0.4125,
+      0.6125
+    ],
+    "rack_bootstrap_win_rate_95_percent_interval": [
+      0.4125,
+      0.6125
+    ],
+    "relative_actor_shots": 0,
+    "run_id": "evr_58fed4818b264eab99fb22f8e19ce3a2",
+    "runtime_id": "rt_a5b27d60c18a447897131252b24e66cc",
+    "shot_counts": {
+      "actor": 829,
+      "max_per_game": 34,
+      "mean_per_game": 20.375,
+      "opponent": 801,
+      "total": 1630
+    },
+    "status": "completed",
+    "win_rate": 0.5125,
+    "wins": 41
+  },
+  "v8_control": {
+    "actor_groups": {
+      "solids": 40,
+      "stripes": 40
+    },
+    "bench_id": "bm_fc1a7c8a66b34fefa5b03a97f91fdb44",
+    "by_actor_seat": {
+      "0": {
+        "draws": 0,
+        "losses": 20,
+        "wins": 20
+      },
+      "1": {
+        "draws": 0,
+        "losses": 20,
+        "wins": 20
+      }
+    },
+    "called_pots": {
+      "actor": 476,
+      "opponent": 476
+    },
+    "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+    "draws": 0,
+    "eight_ball_legal_or_foul_undetermined": 80,
+    "eight_ball_legality": "undetermined: the native summary omits terminal-shot foul flags",
+    "endings": {
+      "eight_ball": 80
+    },
+    "fouls": {
+      "actor": 95,
+      "opponent": 95
+    },
+    "games": 80,
+    "losses": 40,
+    "match_score": 0.5,
+    "mean_reward": 0.498302,
+    "model": "Qwen/Qwen3.6-35B-A3B",
+    "native_reward_mean": 0.498302,
+    "open_group_finishes": 0,
+    "opponent": "frozen",
+    "opponent_deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+    "outcomes_by_actor_group": {
+      "open": {
+        "draws": 0,
+        "losses": 0,
+        "wins": 0
+      },
+      "solids": {
+        "draws": 0,
+        "losses": 19,
+        "wins": 21
+      },
+      "stripes": {
+        "draws": 0,
+        "losses": 21,
+        "wins": 19
+      }
+    },
+    "outcomes_by_ending": {
+      "eight_ball": {
+        "draws": 0,
+        "losses": 40,
+        "wins": 40
+      },
+      "invalid_actor_shot": {
+        "draws": 0,
+        "losses": 0,
+        "wins": 0
+      },
+      "invalid_opponent_shot": {
+        "draws": 0,
+        "losses": 0,
+        "wins": 0
+      },
+      "shot_limit": {
+        "draws": 0,
+        "losses": 0,
+        "wins": 0
+      }
+    },
+    "rack_bootstrap_match_score_95_percent_interval": [
+      0.5,
+      0.5
+    ],
+    "rack_bootstrap_win_rate_95_percent_interval": [
+      0.5,
+      0.5
+    ],
+    "relative_actor_shots": 0,
+    "run_id": "evr_540daa978678495baa3145f386798c1b",
+    "runtime_id": "rt_a5b27d60c18a447897131252b24e66cc",
+    "shot_counts": {
+      "actor": 818,
+      "max_per_game": 34,
+      "mean_per_game": 20.45,
+      "opponent": 818,
+      "total": 1636
+    },
+    "status": "completed",
+    "win_rate": 0.5,
+    "wins": 40
+  }
+}

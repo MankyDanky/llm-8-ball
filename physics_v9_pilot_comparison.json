@@ -1,0 +1,434 @@
+{
+  "paired_comparison": {
+    "baseline_checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+    "baseline_run_id": "evr_510b48b98d3b45b98d959d870c7dd51a",
+    "by_scenario": {
+      "bih_open": {
+        "mean_reward_delta": -0.000338,
+        "shots": 66
+      },
+      "bih_solids": {
+        "mean_reward_delta": 0.024605,
+        "shots": 67
+      },
+      "bih_stripes": {
+        "mean_reward_delta": -0.000148,
+        "shots": 67
+      },
+      "break": {
+        "mean_reward_delta": 0.0,
+        "shots": 100
+      },
+      "broad_open": {
+        "mean_reward_delta": -0.016656,
+        "shots": 100
+      },
+      "broad_solids": {
+        "mean_reward_delta": 0.013191,
+        "shots": 100
+      },
+      "broad_stripes": {
+        "mean_reward_delta": -0.011106,
+        "shots": 100
+      },
+      "eight_solids": {
+        "mean_reward_delta": -0.030325,
+        "shots": 100
+      },
+      "eight_stripes": {
+        "mean_reward_delta": -0.002611,
+        "shots": 100
+      },
+      "hard_cut": {
+        "mean_reward_delta": 0.010514,
+        "shots": 160
+      },
+      "hard_no_clear": {
+        "mean_reward_delta": 0.00025,
+        "shots": 40
+      },
+      "last1_solids": {
+        "mean_reward_delta": 0.00801,
+        "shots": 50
+      },
+      "last1_stripes": {
+        "mean_reward_delta": 0.068389,
+        "shots": 50
+      },
+      "last2_solids": {
+        "mean_reward_delta": 0.012933,
+        "shots": 50
+      },
+      "last2_stripes": {
+        "mean_reward_delta": -0.005109,
+        "shots": 50
+      }
+    },
+    "candidate_better_shots": 233,
+    "candidate_checkpoint_id": "cpt_a4dbdbf9-b17a-47aa-824a-35677f560c95",
+    "candidate_minus_baseline_reward": 0.002308,
+    "candidate_run_id": "evr_341a1315577e423ebdc2e3eb5c9c4ceb",
+    "candidate_worse_shots": 210,
+    "paired_rack_bootstrap_reward_95_percent_interval": [
+      -0.00704,
+      0.011064
+    ],
+    "paired_racks": 141,
+    "paired_shots": 1200,
+    "rack_mean_reward_delta_distribution": {
+      "max": 0.167058,
+      "median": 0.0,
+      "min": -0.207483,
+      "p10": -0.00601,
+      "p90": 0.012385
+    },
+    "same_reward_shots": 757
+  },
+  "runs": [
+    {
+      "bench_id": "bm_d49535d145e6476089df3d2bcb9ff03c",
+      "by_scenario": {
+        "bih_open": {
+          "mean_reward": 0.614893,
+          "reward_kinds": {
+            "called_pot": 47,
+            "foul": 2,
+            "missed_call": 17
+          },
+          "shots": 66
+        },
+        "bih_solids": {
+          "mean_reward": 0.572876,
+          "reward_kinds": {
+            "called_pot": 44,
+            "invalid_action": 2,
+            "missed_call": 21
+          },
+          "shots": 67
+        },
+        "bih_stripes": {
+          "mean_reward": 0.656345,
+          "reward_kinds": {
+            "called_pot": 51,
+            "foul": 2,
+            "missed_call": 14
+          },
+          "shots": 67
+        },
+        "break": {
+          "mean_reward": 0.2736,
+          "reward_kinds": {
+            "foul": 8,
+            "legal_break": 88,
+            "win": 4
+          },
+          "shots": 100
+        },
+        "broad_open": {
+          "mean_reward": 0.656615,
+          "reward_kinds": {
+            "called_pot": 76,
+            "foul": 3,
+            "missed_call": 21
+          },
+          "shots": 100
+        },
+        "broad_solids": {
+          "mean_reward": 0.555377,
+          "reward_kinds": {
+            "called_pot": 63,
+            "foul": 5,
+            "invalid_action": 3,
+            "missed_call": 29
+          },
+          "shots": 100
+        },
+        "broad_stripes": {
+          "mean_reward": 0.649955,
+          "reward_kinds": {
+            "called_pot": 74,
+            "foul": 4,
+            "missed_call": 22
+          },
+          "shots": 100
+        },
+        "eight_solids": {
+          "mean_reward": 0.603567,
+          "reward_kinds": {
+            "foul": 17,
+            "missed_call": 26,
+            "win": 57
+          },
+          "shots": 100
+        },
+        "eight_stripes": {
+          "mean_reward": 0.673374,
+          "reward_kinds": {
+            "foul": 5,
+            "missed_call": 32,
+            "win": 63
+          },
+          "shots": 100
+        },
+        "hard_cut": {
+          "mean_reward": 0.307593,
+          "reward_kinds": {
+            "called_pot": 43,
+            "foul": 14,
+            "invalid_action": 1,
+            "missed_call": 102
+          },
+          "shots": 160
+        },
+        "hard_no_clear": {
+          "mean_reward": 0.031742,
+          "reward_kinds": {
+            "called_pot": 1,
+            "foul": 33,
+            "missed_call": 6
+          },
+          "shots": 40
+        },
+        "last1_solids": {
+          "mean_reward": 0.438138,
+          "reward_kinds": {
+            "called_pot": 24,
+            "foul": 11,
+            "missed_call": 15
+          },
+          "shots": 50
+        },
+        "last1_stripes": {
+          "mean_reward": 0.391009,
+          "reward_kinds": {
+            "called_pot": 20,
+            "foul": 8,
+            "missed_call": 22
+          },
+          "shots": 50
+        },
+        "last2_solids": {
+          "mean_reward": 0.435016,
+          "reward_kinds": {
+            "called_pot": 23,
+            "foul": 2,
+            "invalid_action": 3,
+            "missed_call": 22
+          },
+          "shots": 50
+        },
+        "last2_stripes": {
+          "mean_reward": 0.546482,
+          "reward_kinds": {
+            "called_pot": 31,
+            "foul": 3,
+            "missed_call": 16
+          },
+          "shots": 50
+        }
+      },
+      "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+      "mean_reward": 0.504339,
+      "model": "Qwen/Qwen3.6-35B-A3B",
+      "rack_bootstrap_reward_95_percent_interval": [
+        0.480009,
+        0.526646
+      ],
+      "rack_mean_reward_distribution": {
+        "max": 1.0,
+        "median": 0.481677,
+        "min": 0.0,
+        "p10": 0.04,
+        "p90": 0.774308
+      },
+      "racks": 141,
+      "reward_kinds": {
+        "called_pot": 497,
+        "foul": 117,
+        "invalid_action": 9,
+        "legal_break": 88,
+        "missed_call": 365,
+        "win": 124
+      },
+      "run_id": "evr_510b48b98d3b45b98d959d870c7dd51a",
+      "runtime_id": "rt_c7bfc13786b4494abbb8f0c23a622ecb",
+      "shots": 1200,
+      "shots_per_rack": {
+        "max": 40,
+        "mean": 8.511,
+        "min": 1
+      },
+      "status": "completed"
+    },
+    {
+      "bench_id": "bm_d49535d145e6476089df3d2bcb9ff03c",
+      "by_scenario": {
+        "bih_open": {
+          "mean_reward": 0.614555,
+          "reward_kinds": {
+            "called_pot": 47,
+            "foul": 2,
+            "missed_call": 17
+          },
+          "shots": 66
+        },
+        "bih_solids": {
+          "mean_reward": 0.597481,
+          "reward_kinds": {
+            "called_pot": 46,
+            "missed_call": 21
+          },
+          "shots": 67
+        },
+        "bih_stripes": {
+          "mean_reward": 0.656197,
+          "reward_kinds": {
+            "called_pot": 51,
+            "foul": 2,
+            "missed_call": 14
+          },
+          "shots": 67
+        },
+        "break": {
+          "mean_reward": 0.2736,
+          "reward_kinds": {
+            "foul": 8,
+            "legal_break": 88,
+            "win": 4
+          },
+          "shots": 100
+        },
+        "broad_open": {
+          "mean_reward": 0.639959,
+          "reward_kinds": {
+            "called_pot": 74,
+            "foul": 5,
+            "missed_call": 21
+          },
+          "shots": 100
+        },
+        "broad_solids": {
+          "mean_reward": 0.568568,
+          "reward_kinds": {
+            "called_pot": 64,
+            "foul": 6,
+            "missed_call": 30
+          },
+          "shots": 100
+        },
+        "broad_stripes": {
+          "mean_reward": 0.638849,
+          "reward_kinds": {
+            "called_pot": 73,
+            "foul": 5,
+            "missed_call": 22
+          },
+          "shots": 100
+        },
+        "eight_solids": {
+          "mean_reward": 0.573242,
+          "reward_kinds": {
+            "foul": 20,
+            "missed_call": 26,
+            "win": 54
+          },
+          "shots": 100
+        },
+        "eight_stripes": {
+          "mean_reward": 0.670763,
+          "reward_kinds": {
+            "foul": 7,
+            "missed_call": 30,
+            "win": 63
+          },
+          "shots": 100
+        },
+        "hard_cut": {
+          "mean_reward": 0.318107,
+          "reward_kinds": {
+            "called_pot": 45,
+            "foul": 17,
+            "missed_call": 98
+          },
+          "shots": 160
+        },
+        "hard_no_clear": {
+          "mean_reward": 0.031993,
+          "reward_kinds": {
+            "called_pot": 1,
+            "foul": 33,
+            "missed_call": 6
+          },
+          "shots": 40
+        },
+        "last1_solids": {
+          "mean_reward": 0.446148,
+          "reward_kinds": {
+            "called_pot": 25,
+            "foul": 12,
+            "missed_call": 13
+          },
+          "shots": 50
+        },
+        "last1_stripes": {
+          "mean_reward": 0.459398,
+          "reward_kinds": {
+            "called_pot": 25,
+            "foul": 7,
+            "missed_call": 18
+          },
+          "shots": 50
+        },
+        "last2_solids": {
+          "mean_reward": 0.447949,
+          "reward_kinds": {
+            "called_pot": 23,
+            "foul": 2,
+            "missed_call": 25
+          },
+          "shots": 50
+        },
+        "last2_stripes": {
+          "mean_reward": 0.541373,
+          "reward_kinds": {
+            "called_pot": 31,
+            "foul": 4,
+            "missed_call": 15
+          },
+          "shots": 50
+        }
+      },
+      "checkpoint_id": "cpt_a4dbdbf9-b17a-47aa-824a-35677f560c95",
+      "mean_reward": 0.506646,
+      "model": "Qwen/Qwen3.6-35B-A3B",
+      "rack_bootstrap_reward_95_percent_interval": [
+        0.484838,
+        0.525947
+      ],
+      "rack_mean_reward_distribution": {
+        "max": 1.0,
+        "median": 0.483034,
+        "min": 0.0,
+        "p10": 0.04,
+        "p90": 0.702631
+      },
+      "racks": 141,
+      "reward_kinds": {
+        "called_pot": 505,
+        "foul": 130,
+        "legal_break": 88,
+        "missed_call": 356,
+        "win": 121
+      },
+      "run_id": "evr_341a1315577e423ebdc2e3eb5c9c4ceb",
+      "runtime_id": "rt_c7bfc13786b4494abbb8f0c23a622ecb",
+      "shots": 1200,
+      "shots_per_rack": {
+        "max": 40,
+        "mean": 8.511,
+        "min": 1
+      },
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,3212 @@
+{
+  "counts": {
+    "alternate_same_winner": 42,
+    "reward_agrees_with_alt_winner": 41,
+    "reward_reverses_alt_winner": 13
+  },
+  "decisive_different_winner_pairs": 54,
+  "evaluated_pairs": 96,
+  "followup_cap": 40,
+  "limitations": [
+    "Alternate search shares direct-pot geometry with the training continuation.",
+    "An unfinished 40-shot alternate continuation has no winner label.",
+    "Native search24 winners are canonical; local search24 continuation can diverge after the verified first event.",
+    "This train-state reward audit is not a held-out game skill result."
+  ],
+  "material_clean_pairs": 96,
+  "material_distinct_train_states": 21,
+  "material_reward_reversals": 13,
+  "material_scenarios": [
+    "bih_open",
+    "bih_stripes",
+    "broad_stripes",
+    "eight_stripes",
+    "hard_cut",
+    "hard_no_clear",
+    "last1_stripes",
+    "last2_solids",
+    "last2_stripes",
+    "position",
+    "safety"
+  ],
+  "native_export_sha256": "d061c2d1b97f47b9b671f4a53972b1a3ac8eb5bcd3e0d332118c7eeff7cd6917",
+  "policy": "league_v4.PhysicsSearchOpponent(max_simulations=8)",
+  "policy_relationship": "Separate implementation with related direct-pot geometry",
+  "profile": "pilot-v14-4096",
+  "requested_pairs": 96,
+  "reward_alignment_gate_pass": false,
+  "reward_and_winner_source": "native_explanation_after_formula_and_first_event_audit",
+  "rows": [
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 11,
+            "winner": 1
+          },
+          "trajectory_id": "traj_1d0aba66aa1d48489a535b491279bb2c",
+          "v18_reward": 0.95335,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 15,
+            "winner": 1
+          },
+          "trajectory_id": "traj_9b5c770c7f1743e4bbd56ffe4c57dc29",
+          "v18_reward": 0.049747,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "65e8520c36e9a4ff5251e58f3d64810d51481e2a800dfbf67b700f3fd3add52d",
+      "reward_spread": 0.903603,
+      "scenario": "bih_open",
+      "source": "v6",
+      "source_task_id": 12087,
+      "state_sha256": "a4c6b481236d0f05502456c050ee49e5c69377814d24862e7dd577df82d981c4"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 8,
+            "winner": 1
+          },
+          "trajectory_id": "traj_21716db696fc42ec837e948a5f09eca2",
+          "v18_reward": 0.042126,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 6,
+            "winner": 1
+          },
+          "trajectory_id": "traj_cb5beed776504d558b6870b081ec8b84",
+          "v18_reward": 0.942064,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "24155dbd1e200586d9be19733d2e14b18b35789811554636a7d215ef13283064",
+      "reward_spread": 0.899938,
+      "scenario": "bih_solids",
+      "source": "v6",
+      "source_task_id": 11430,
+      "state_sha256": "88f77b4740fd57f12c7bff9809ff52e5941571de217687a05be207d136fbc488"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 8,
+            "winner": 1
+          },
+          "trajectory_id": "traj_225fa6fe0ba5490b94e5e86ca2d1cd25",
+          "v18_reward": 0.965203,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 1
+          },
+          "trajectory_id": "traj_b46ee5af72ea4b00935d164c1a24ddb2",
+          "v18_reward": 0.018663,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "36744a470c1a27636f545025df0e29ac8c5be4e60ffd752d661870230da49785",
+      "reward_spread": 0.94654,
+      "scenario": "bih_stripes",
+      "source": "v6",
+      "source_task_id": 3521,
+      "state_sha256": "c24642132bb220f86aa6505e77d976cb4ba5b543f96f50946224e2b2119ecfdb"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 9,
+            "winner": 0
+          },
+          "trajectory_id": "traj_115ea8f4df234bdf843fee768808ece5",
+          "v18_reward": 0.979031,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 7,
+            "winner": 0
+          },
+          "trajectory_id": "traj_23949926d44146c592f1aa56c08ab5b0",
+          "v18_reward": 0.052139,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "d63c7f9d83491f08071a1c7558cb29fbe995690cb74c26082a4cfa97cd2ca3af",
+      "reward_spread": 0.9268919999999999,
+      "scenario": "broad_open",
+      "source": "v6",
+      "source_task_id": 17368,
+      "state_sha256": "4c1a97d8fc42915079d467d29d580e4984f2bb0c44f0ee1233b03865807666e2"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 11,
+            "winner": 1
+          },
+          "trajectory_id": "traj_635e4bdcf726427d9d65a0061d8f38f3",
+          "v18_reward": 0.973769,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 8,
+            "winner": 1
+          },
+          "trajectory_id": "traj_ddf94fe3ef8f410884f85fb1d175960a",
+          "v18_reward": 0.066158,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "4e49caba19e4f8e6ffae2813702e04a23947e4832e05a8497086c15b18812b4c",
+      "reward_spread": 0.907611,
+      "scenario": "broad_solids",
+      "source": "v6",
+      "source_task_id": 23485,
+      "state_sha256": "097bbfe46085fd4b70c4635d8e75e1dd8f623baa035e59735e1e34fc97ef861a"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 8,
+            "winner": 0
+          },
+          "trajectory_id": "traj_629c5b9e85f6404ca82e5d3c9ae4c1aa",
+          "v18_reward": 0.987809,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 2,
+            "winner": 0
+          },
+          "trajectory_id": "traj_c9252fdec1f44aa2966add56ca5b6047",
+          "v18_reward": 0.042409,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "cdc277cba4d85e5ac0f48d7b5520e7dfcb71cf494238f9efd60356ceeb8ef9c9",
+      "reward_spread": 0.9454,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 22430,
+      "state_sha256": "cb67333522ea630b792e28589713f65dc77d91358449596a053d2de317f66234"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 2,
+            "winner": 1
+          },
+          "trajectory_id": "traj_b342af83689d4c87acf5d294814d37ce",
+          "v18_reward": 0.065003,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 0,
+            "winner": 0
+          },
+          "trajectory_id": "traj_d7f1e3d039c74772ba491c0098c43c3d",
+          "v18_reward": 1.0,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "ccecfb90aa312acd50f9bfe9f998abae54c5a336826ad62a3a60c5369ee1f1b2",
+      "reward_spread": 0.934997,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 16424,
+      "state_sha256": "70b1776e81644a29a0eba328c36abc4626872368904f3cfec748268781cb0a95"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 8,
+            "winner": 0
+          },
+          "trajectory_id": "traj_2fd15658006447c88e87eadcadbcda5f",
+          "v18_reward": 0.952484,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 6,
+            "winner": 1
+          },
+          "trajectory_id": "traj_ab025c5e2c73498db096e1d717cfc8f6",
+          "v18_reward": 0.051158,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "a7559036608ae85a6a9810e5c02cfda42647c1e7f4f867c713c9b2713ae7d201",
+      "reward_spread": 0.901326,
+      "scenario": "hard_cut",
+      "source": "v6",
+      "source_task_id": 16743,
+      "state_sha256": "0e2fac4b78bbf56ca9180e66385b5ecb4064100578d2c8094713d131d287cc93"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 12,
+            "winner": 0
+          },
+          "trajectory_id": "traj_de732bd599dd44ad85b5295cd2a33a9a",
+          "v18_reward": 0.03536,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 9,
+            "winner": 1
+          },
+          "trajectory_id": "traj_df11ea2d655346d8a7cd855123a3f103",
+          "v18_reward": 0.93503,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "3559e38fa6de0ce720577e55c762671676a7436c9f1ded09e1220edde97b1f8f",
+      "reward_spread": 0.89967,
+      "scenario": "hard_no_clear",
+      "source": "v6",
+      "source_task_id": 2172,
+      "state_sha256": "88a3c88e8ded842581bf1a17ef0566dc73a0f53cd2fd58907c5182ba68a7e043"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 1,
+            "winner": 0
+          },
+          "trajectory_id": "traj_2509faa168914bcf9cb0bfb6296d8f98",
+          "v18_reward": 0.953562,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 1,
+            "winner": 0
+          },
+          "trajectory_id": "traj_d4434265850d4711a1643827c9144a50",
+          "v18_reward": 0.97609,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "7ecdfd127f015ef51e7fb2eda968fc8f38aa4333ea40d8054b1e52d56e139f6e",
+      "reward_spread": 0.022527999999999992,
+      "scenario": "last1_solids",
+      "source": "v6",
+      "source_task_id": 13315,
+      "state_sha256": "ade900136c725e6c181609bbdcb6a53778d9d5288bd884139da68c9f973394ab"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 7,
+            "winner": 0
+          },
+          "trajectory_id": "traj_c8209164e8da452c819e44504f47e58e",
+          "v18_reward": 0.054781,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 8,
+            "winner": 0
+          },
+          "trajectory_id": "traj_efd1a2ae973a41649526beab39ac051d",
+          "v18_reward": 0.954644,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "23a38fc28032ac94a002406781f8e5367662a4a5ba771520e3b88592586a6e95",
+      "reward_spread": 0.8998630000000001,
+      "scenario": "last1_stripes",
+      "source": "v6",
+      "source_task_id": 1881,
+      "state_sha256": "c99b49c02f94248e598d8fa07dd8aee372c19b43bf7d788912964c6efe8a3edb"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 10,
+            "winner": 1
+          },
+          "trajectory_id": "traj_b9fcd892e47c400183e6bad82d055c12",
+          "v18_reward": 0.952456,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_e513b0fda2f84ded8280234f2ed102db",
+          "v18_reward": 0.052007,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_reverses_alt_winner",
+      "prompt_sha256": "7535d7471e7c2585993afbd84587de832e1203133da64ee8ce4fd5f56a8565bf",
+      "reward_spread": 0.9004489999999999,
+      "scenario": "last2_solids",
+      "source": "v6",
+      "source_task_id": 12519,
+      "state_sha256": "9293aadc76d19ee65b82b1c284af6db8a39744cd1d9b3d1c471e4e2cc663f533"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 4,
+            "winner": 0
+          },
+          "trajectory_id": "traj_37e67a47928543cf98cacfa6653c60cd",
+          "v18_reward": 0.042,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 9,
+            "winner": 0
+          },
+          "trajectory_id": "traj_c9d5c722e5164e87ba15a9cc703d73f6",
+          "v18_reward": 0.9685,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "fa9a34eda480bcc3fb81b0b01c5df20845ff304babc77551607abd7afa46637c",
+      "reward_spread": 0.9265,
+      "scenario": "last2_stripes",
+      "source": "v6",
+      "source_task_id": 2123,
+      "state_sha256": "ad1f03635ea798b44dfb9f75fac8efd69facef245a3151b639d8cd97c8fd81d4"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 9,
+            "winner": 1
+          },
+          "trajectory_id": "traj_86028d7c88fb4c709be3478a18b56d43",
+          "v18_reward": 0.972241,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 11,
+            "winner": 1
+          },
+          "trajectory_id": "traj_86443f1fdc70478199c5d2722cfadac8",
+          "v18_reward": 0.053621,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "51d4b237b941d3ba55807ac3f7da6f1b4375072ef512d102f74ad7c7d30ae67b",
+      "reward_spread": 0.91862,
+      "scenario": "position",
+      "source": "v1",
+      "source_task_id": 35,
+      "state_sha256": "705fdb562278d313a28de5ddc4c489eeaf2ec9b014e4e3a73047fb50243d5daf"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 0
+          },
+          "trajectory_id": "traj_892a63dc1ca44b51b6c548c04012e487",
+          "v18_reward": 0.015702,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 12,
+            "winner": 1
+          },
+          "trajectory_id": "traj_9cec29da1b70402899d6753fbbcaeede",
+          "v18_reward": 0.981047,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "cba58990e12e8250ff993d6b9e5e791d9496d3004e96595ff88fb1a75ec837f2",
+      "reward_spread": 0.965345,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 25,
+      "state_sha256": "af99078ae7293dad0c29b98c6ab9dc4c05985cc32af0378440593acb027b9f38"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 7,
+            "winner": 1
+          },
+          "trajectory_id": "traj_01699abecf524562a60224865dbd830b",
+          "v18_reward": 0.952725,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_d6fbad2051384df7a7c4f51b9caec845",
+          "v18_reward": 0.053285,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "6c066ef527be1d4d07bc3123e97c8d0f1ff878a7e8c1297d1c5d14a5eea52bb6",
+      "reward_spread": 0.89944,
+      "scenario": "bih_open",
+      "source": "v6",
+      "source_task_id": 13039,
+      "state_sha256": "9e4b06b7dc30aac864503f6314b6c52ff73e1d71501503f2392be4ada4dbe82e"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 10,
+            "winner": 1
+          },
+          "trajectory_id": "traj_4929f40c76b049d7a3c866e5448ad6e4",
+          "v18_reward": 0.943041,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 9,
+            "winner": 1
+          },
+          "trajectory_id": "traj_b6ffa298e3424205a693db762d1246e8",
+          "v18_reward": 0.041407,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "ab901e82de1e8db9ee97d381e8e9f9417cb3a2f30f5462334c5319c8bb0e063c",
+      "reward_spread": 0.901634,
+      "scenario": "bih_stripes",
+      "source": "v6",
+      "source_task_id": 7121,
+      "state_sha256": "85364bbc58e4dd3cc34b5b33e2bff5f734b9cb47710bb4b2fcd779a83e2e1f41"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 12,
+            "winner": 0
+          },
+          "trajectory_id": "traj_256d51d54ede4467aa6567f37509b435",
+          "v18_reward": 0.972197,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 15,
+            "winner": 0
+          },
+          "trajectory_id": "traj_a2df82e56a8340dc89b0c953c1feaa2f",
+          "v18_reward": 0.052256,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "44767e0ac52cec274f3c0a0da1e3b617d86b5a706b92c76d90216d760f333825",
+      "reward_spread": 0.919941,
+      "scenario": "broad_open",
+      "source": "v6",
+      "source_task_id": 15802,
+      "state_sha256": "036bc78a847d5395c76a7fde9abb502008455570a934cd285e1aaba0b2667d68"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 11,
+            "winner": 1
+          },
+          "trajectory_id": "traj_12051dd0068c4b2da1e2ddc107ad1be3",
+          "v18_reward": 0.972128,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 3,
+            "winner": 1
+          },
+          "trajectory_id": "traj_6ec8c1e701b14a31abcaffc810c5ae3a",
+          "v18_reward": 0.942,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "6e260fc42e64f1f71ba6cdf58cd0cd7e3bd050e80a32b25e5096c027113844b0",
+      "reward_spread": 0.030128000000000044,
+      "scenario": "broad_solids",
+      "source": "v6",
+      "source_task_id": 20195,
+      "state_sha256": "03dbf8e4d67f975f381a4a0c938be3bd46d0be3b5a9d88a6a281098f7b06dc2c"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 14,
+            "winner": 0
+          },
+          "trajectory_id": "traj_8da2b9cbc9c045b698e2f80b90a68b40",
+          "v18_reward": 0.043052,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 11,
+            "winner": 1
+          },
+          "trajectory_id": "traj_d21bbf59fad846f3abe333265dfa4bcb",
+          "v18_reward": 0.975486,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_reverses_alt_winner",
+      "prompt_sha256": "8b16810cf2b715eab2e5b1da9d66d18be0a8f111ad82a0899d50cc8096ee521d",
+      "reward_spread": 0.932434,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 14664,
+      "state_sha256": "dfd484573a6f4b5e45259fed0ec37136624efd3e0734934c203633df83362899"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 2,
+            "winner": 0
+          },
+          "trajectory_id": "traj_bab048d0c7fe4ca7b25d926f971f2828",
+          "v18_reward": 0.023698,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 2,
+            "winner": 0
+          },
+          "trajectory_id": "traj_d5e9141f36b64475b163c67ae4d1e6f2",
+          "v18_reward": 0.07602,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "ece50ba07a09f7300c458374ae07aafd03c693576f686aa5032344b0bd332c06",
+      "reward_spread": 0.05232200000000001,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 15002,
+      "state_sha256": "53cde48467601ff383462f9a29b95935a04f898ab253936fa95139ba7ebdcc2b"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_17da144e21ae448c807c1b624cdeb94b",
+          "v18_reward": 0.963951,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 3,
+            "winner": 0
+          },
+          "trajectory_id": "traj_f196e4de61b64ab4a08f520c875a041d",
+          "v18_reward": 0.073763,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "7982c44255f60fac4109c0fc38c05858d7e570a76c556d85c341bf61313f0186",
+      "reward_spread": 0.890188,
+      "scenario": "hard_cut",
+      "source": "v6",
+      "source_task_id": 17643,
+      "state_sha256": "e1ef878403af86f91722fabbbfcd10362d33e31515b434cd025c5439ff948f3d"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 2,
+            "winner": 0
+          },
+          "trajectory_id": "traj_1fc0211b910c4a6489db7dfde099dee2",
+          "v18_reward": 0.033173,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 6,
+            "winner": 1
+          },
+          "trajectory_id": "traj_a44e6c209ea44605a51b9c35e6f55882",
+          "v18_reward": 0.921575,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "85af04b804d5bcdfe52c874b174492096a409bce82cf6ef98a2d037bb04d9e75",
+      "reward_spread": 0.888402,
+      "scenario": "last1_stripes",
+      "source": "v6",
+      "source_task_id": 11356,
+      "state_sha256": "ce5b842efbf817f558764526d964bf9b3958064cb7e107235ab3e357006ead3b"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 2,
+            "winner": 1
+          },
+          "trajectory_id": "traj_49a5fd09035f411d8bc75a70d5a56f60",
+          "v18_reward": 0.954602,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_e7067629faa74baab3e084c8fd51196c",
+          "v18_reward": 0.056077,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "f0b23d10043d499f5473f891d19d0162f1d6f9014cb33f401542fcbb2a475c97",
+      "reward_spread": 0.8985249999999999,
+      "scenario": "last2_solids",
+      "source": "v6",
+      "source_task_id": 2917,
+      "state_sha256": "1955be8005ec4c447468059b8a1370b2a9bc871fb0cfd0459f7fd3516662c50f"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 1
+          },
+          "trajectory_id": "traj_5f1b778358314cbd8f703f7d88fda5fd",
+          "v18_reward": 0.071522,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 7,
+            "winner": 0
+          },
+          "trajectory_id": "traj_a4d3a71897f342a4b975db29f8f79069",
+          "v18_reward": 0.99366,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "1edd581dda2a7b9711ff6208764977e70fac1c4225527c2f10fe3570ff67d068",
+      "reward_spread": 0.922138,
+      "scenario": "last2_stripes",
+      "source": "v6",
+      "source_task_id": 9818,
+      "state_sha256": "7774679321c8d23b78c706b6cb3e642d5b35733d11c245ce0234007f492ce09d"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 9,
+            "winner": 1
+          },
+          "trajectory_id": "traj_38890be494be484faf4ee386acff8688",
+          "v18_reward": 0.049066,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 9,
+            "winner": 0
+          },
+          "trajectory_id": "traj_a1e9f800d2a24919ba858f203e36f47a",
+          "v18_reward": 0.946269,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_reverses_alt_winner",
+      "prompt_sha256": "07f436eb5473f9f9bff9cfa5ce1cdd9f33107f4de41e115157ae75477d216251",
+      "reward_spread": 0.897203,
+      "scenario": "position",
+      "source": "v1",
+      "source_task_id": 26,
+      "state_sha256": "fd2c5459965e62de33e05a68b912deba7483ed432ae0003d539c7808f49a2a88"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_0f1b0bc83225436f9b92bcdac745fda6",
+          "v18_reward": 0.020462,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_d082c444a84a4f91ac530e9c40373bd4",
+          "v18_reward": 0.953151,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "c2ceae824b5fe4b06a3c5a11b2a8eff389abdf1a003f4eb117451917440d3622",
+      "reward_spread": 0.932689,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 16,
+      "state_sha256": "bebddf6234298a9b55d2bda25acd1361a175a2daaaf36401071e4ed2466ea6df"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 9,
+            "winner": 1
+          },
+          "trajectory_id": "traj_069ad5626d28463499c15f49a1fb9fa5",
+          "v18_reward": 0.05376,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 8,
+            "winner": 0
+          },
+          "trajectory_id": "traj_a18457cdefd94747a8ffc9696be3d048",
+          "v18_reward": 0.077391,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "9b009d6e49f09bfff5a6fc31c02dec5c0a81786a24ed1e24658ee2b2c8f04af8",
+      "reward_spread": 0.023631,
+      "scenario": "bih_open",
+      "source": "v6",
+      "source_task_id": 9777,
+      "state_sha256": "ba4bf7ad527c4f03aebb872fc1e80b51c242c64a894aabe716539fb572a83417"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 3,
+            "winner": 1
+          },
+          "trajectory_id": "traj_2f3c2690b09e49a2af78246f442463e1",
+          "v18_reward": 0.959104,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 6,
+            "winner": 1
+          },
+          "trajectory_id": "traj_47f4194dad5b44b58b911dcaf4d25e0b",
+          "v18_reward": 0.058979,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "6084eb76b19f5ddd1331400d00977bd2ca4c2227f7676a6824a3b92b46b137d5",
+      "reward_spread": 0.900125,
+      "scenario": "bih_stripes",
+      "source": "v6",
+      "source_task_id": 431,
+      "state_sha256": "a23d009c675e61f1c7974cf931c1819ae8a86602ff82b7b8bc4bfad8497ed6fd"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 11,
+            "winner": 1
+          },
+          "trajectory_id": "traj_5a6c0362c50b47089ab3c2a483b29255",
+          "v18_reward": 0.057854,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 8,
+            "winner": 1
+          },
+          "trajectory_id": "traj_70a6cc7dccd04bac891a49cf8a392c0c",
+          "v18_reward": 0.972005,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "1224959a115a9a75f110a8bc05cb5716e13780433531a73006c3ca97b498617e",
+      "reward_spread": 0.914151,
+      "scenario": "broad_open",
+      "source": "v6",
+      "source_task_id": 23946,
+      "state_sha256": "218989b713ab4973bd610874f2eeb515eb33ce1d26b065034791487006306b9e"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 1,
+            "winner": 0
+          },
+          "trajectory_id": "traj_03dfcd4b659d4d9c8c7e85d42dbeba41",
+          "v18_reward": 0.068263,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 1,
+            "winner": 0
+          },
+          "trajectory_id": "traj_0dc0b1a070b24e1a8b96708cc8f667e4",
+          "v18_reward": 0.017472,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "347e55db0de22a3b3559eaff7f91db5dbfa88c4d1adb55efc138e93339311428",
+      "reward_spread": 0.050791,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 4519,
+      "state_sha256": "8750d1444fe8606aeb30d4aa36d70f275ed08f62889efe481ddd4d7cf5d8faa5"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 2,
+            "winner": 1
+          },
+          "trajectory_id": "traj_5034379fbda9415ca8c7aef897b3c221",
+          "v18_reward": 0.949527,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 4,
+            "winner": 1
+          },
+          "trajectory_id": "traj_d4935900dd094002ba83a51e4aa2eabf",
+          "v18_reward": 0.064815,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "694924f75b5acd44cfc6b380df6282195f8b7988085aa9048ee31c0d1edd778b",
+      "reward_spread": 0.884712,
+      "scenario": "hard_cut",
+      "source": "v6",
+      "source_task_id": 22047,
+      "state_sha256": "98091d18f64431706f9cd6e719044c663b27ccb8679527ad6fa163d62ade4541"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 3,
+            "winner": 0
+          },
+          "trajectory_id": "traj_2b49ab47861245e5b8964043c715e2d4",
+          "v18_reward": 0.990535,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 1,
+            "winner": 0
+          },
+          "trajectory_id": "traj_6297203ea36b47ba81360d16555758fc",
+          "v18_reward": 0.958595,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "c87daf3ed25d2c8adc5c0aba08e71362de59707b282d270d4c5ad301c979fdc1",
+      "reward_spread": 0.03194000000000008,
+      "scenario": "last1_stripes",
+      "source": "v6",
+      "source_task_id": 3081,
+      "state_sha256": "06c5272ee00d4c64c9f4b2688b864f4c0ddcc6be3715cfaa8e921673700293ed"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 11,
+            "winner": 0
+          },
+          "trajectory_id": "traj_06e93283d33a4c2a978715df395ee12d",
+          "v18_reward": 0.075268,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 11,
+            "winner": 1
+          },
+          "trajectory_id": "traj_b08318cf2eab446081b4a76828ece058",
+          "v18_reward": 0.953371,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_reverses_alt_winner",
+      "prompt_sha256": "c1b8521d81649ffcdc57fe8913780e77694541f3dd69c9e373082aee641a17fc",
+      "reward_spread": 0.878103,
+      "scenario": "position",
+      "source": "v1",
+      "source_task_id": 11,
+      "state_sha256": "7b200795aba7706e269603bd55ddd9b82d3e0573e001e17971eecafd8158a5f2"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 13,
+            "winner": 0
+          },
+          "trajectory_id": "traj_54bbe56a4c444920a0f022c8def6ef44",
+          "v18_reward": 0.97653,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 11,
+            "winner": 0
+          },
+          "trajectory_id": "traj_63398ab0edaf45b08efbf9689b262900",
+          "v18_reward": 0.049695,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "9c95cc7003e6068e878392974baa6184049b97b9f0f2099451a902810ec3e06c",
+      "reward_spread": 0.926835,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 1,
+      "state_sha256": "b99e02b172509fc9fb250279f84498d8ae0b13ffc6dc7332db5e995bcd97c30a"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 7,
+            "winner": 0
+          },
+          "trajectory_id": "traj_1ab9a1341d9448e693c35a241cb1e39c",
+          "v18_reward": 0.946747,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 6,
+            "winner": 1
+          },
+          "trajectory_id": "traj_812a8b09d34b44dfa61b05f433a29043",
+          "v18_reward": 0.074999,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "669fd364b3e73cd55fff7eb75e03a54061f18323493b1faf1acfd9feea705670",
+      "reward_spread": 0.871748,
+      "scenario": "bih_stripes",
+      "source": "v6",
+      "source_task_id": 5951,
+      "state_sha256": "a1861bb6acc657649523cfdd2728198bf314baab2da7d182a62e8ed9f59feb80"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 14,
+            "winner": 1
+          },
+          "trajectory_id": "traj_72a5871106854e608bb86cd8aad93ac4",
+          "v18_reward": 0.948343,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 16,
+            "winner": 1
+          },
+          "trajectory_id": "traj_bfd6080568ed4db4a7bc12e9bf07f52c",
+          "v18_reward": 0.044855,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "885c182ebaf6b07f5271fa208d23e452cf75de01416ea12eb784c013a07909c5",
+      "reward_spread": 0.9034880000000001,
+      "scenario": "broad_open",
+      "source": "v6",
+      "source_task_id": 20736,
+      "state_sha256": "36334cb47600447d2aa384cb004d1729ae989cd59f4065a6490c82e2e078a0d1"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 17,
+            "winner": 0
+          },
+          "trajectory_id": "traj_0ee85d953846489092d043688185b3dc",
+          "v18_reward": 0.084521,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 12,
+            "winner": 1
+          },
+          "trajectory_id": "traj_cf5914b3d22647f0b262cad034d9cfaf",
+          "v18_reward": 0.953754,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "f61173ea77b25fdc012fa3a7783aa676d9aad28ae5dabfe558212d389acb41bc",
+      "reward_spread": 0.869233,
+      "scenario": "position",
+      "source": "v1",
+      "source_task_id": 5,
+      "state_sha256": "06efe2d4e6dba516aa4c24a30ae1d8085fc79d04732ed06eeac2810c746fc53e"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 7,
+            "winner": 1
+          },
+          "trajectory_id": "traj_5833bd161d5d489492241c5874c61976",
+          "v18_reward": 0.944608,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 11,
+            "winner": 0
+          },
+          "trajectory_id": "traj_d6cbf70102e940018308627a462e4d29",
+          "v18_reward": 0.041582,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "f6ccead981ea7aecc442ad6ad3046c21ade4ae70ab62aed9dc115b4fcb0e6192",
+      "reward_spread": 0.903026,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 13,
+      "state_sha256": "9a405c9eb9dd108768be3e38768d4de0d5b67a1a3b3c714b12561abe214786ae"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 8,
+            "winner": 0
+          },
+          "trajectory_id": "traj_2771a3ca0fdf42c1b3ced6ca7f32cd31",
+          "v18_reward": 0.97105,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 5,
+            "winner": 1
+          },
+          "trajectory_id": "traj_2d5b8c543a1f4fc5a89706fcf54ef116",
+          "v18_reward": 0.942193,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "876d264a3e7aa6a9667bb2b794b9526043efc2b16a0e0d7898fdf83f08cff8d4",
+      "reward_spread": 0.02885700000000002,
+      "scenario": "position",
+      "source": "v1",
+      "source_task_id": 23,
+      "state_sha256": "0b8443248279c862a1c89aff5581dbab905c4aa8aa1f4bc7cc644d3f69e7f682"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_1baf1e45264a48a78deca6e83b4eba56",
+          "v18_reward": 0.050771,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 8,
+            "winner": 1
+          },
+          "trajectory_id": "traj_37a6760af10d4a93a61bd5f97b10226e",
+          "v18_reward": 0.953408,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "eb98231730369305eeaccf3b48776ec43df0278674d3ff3ac394e133aa6d3b51",
+      "reward_spread": 0.902637,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 10,
+      "state_sha256": "059330e13471559f2515907d13450b061edab149e759a592ad39ece033591dbd"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 9,
+            "winner": 0
+          },
+          "trajectory_id": "traj_1909631e738a4acf8618ff120cc14ad5",
+          "v18_reward": 0.069239,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 14,
+            "winner": 1
+          },
+          "trajectory_id": "traj_c58de5e8b4844e4da81ece3a554babe6",
+          "v18_reward": 0.961602,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_reverses_alt_winner",
+      "prompt_sha256": "82e9d78d169f62c611847de9cef6e545b791ff839dc785be7a6858d3dba3294b",
+      "reward_spread": 0.892363,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 31,
+      "state_sha256": "9c1cb66f7b9fe3091c2c145e05477db6bd21b5f492eef913ff76fd582c97b96c"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 11,
+            "winner": 0
+          },
+          "trajectory_id": "traj_60162b5210834f46afdfa6b087a990c0",
+          "v18_reward": 0.956344,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 12,
+            "winner": 0
+          },
+          "trajectory_id": "traj_8c0c2e36a8ea493d9763611d7d7a2a18",
+          "v18_reward": 0.992662,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "658c605a42ab7c9f8c6dd1a210519d8fdae5f957d00f707a94e0dca1fe7cb7a5",
+      "reward_spread": 0.03631800000000007,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 22,
+      "state_sha256": "1d78ed7f6194b1c218c0b56d2d870caf8c00bb0198b073a8d47b45769ce4ab40"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 7,
+            "winner": 0
+          },
+          "trajectory_id": "traj_aacdb7618a8b4a1baff91ace4f85da9a",
+          "v18_reward": 0.035531,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 4,
+            "winner": 1
+          },
+          "trajectory_id": "traj_ef48584e90a04d15887f98152a734091",
+          "v18_reward": 0.065608,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_reverses_alt_winner",
+      "prompt_sha256": "661a36ef21d8df31b6ba4a905a933cbbebca96615d45eec16c469c6441ce6e6a",
+      "reward_spread": 0.030077,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 34,
+      "state_sha256": "8daa1417f887bb4a0c2b252afc1c4bdfb98d456ec8ee9bb5fce4d6ce58fc02f4"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 0
+          },
+          "trajectory_id": "traj_868184298a4f4a6ab54e9b7188da2160",
+          "v18_reward": 0.015702,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 12,
+            "winner": 1
+          },
+          "trajectory_id": "traj_ecd9ad28971b49d0bb724c9192f56a21",
+          "v18_reward": 0.981047,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "cba58990e12e8250ff993d6b9e5e791d9496d3004e96595ff88fb1a75ec837f2",
+      "reward_spread": 0.965345,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 25,
+      "state_sha256": "af99078ae7293dad0c29b98c6ab9dc4c05985cc32af0378440593acb027b9f38"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 0
+          },
+          "trajectory_id": "traj_892a63dc1ca44b51b6c548c04012e487",
+          "v18_reward": 0.015702,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 12,
+            "winner": 1
+          },
+          "trajectory_id": "traj_ff744e8171d641e1b555f25fa1be3852",
+          "v18_reward": 0.981047,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "cba58990e12e8250ff993d6b9e5e791d9496d3004e96595ff88fb1a75ec837f2",
+      "reward_spread": 0.965345,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 25,
+      "state_sha256": "af99078ae7293dad0c29b98c6ab9dc4c05985cc32af0378440593acb027b9f38"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 0
+          },
+          "trajectory_id": "traj_c761a6ec94df46c2b291819102c3ff35",
+          "v18_reward": 0.015702,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 12,
+            "winner": 1
+          },
+          "trajectory_id": "traj_ecd9ad28971b49d0bb724c9192f56a21",
+          "v18_reward": 0.981047,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "cba58990e12e8250ff993d6b9e5e791d9496d3004e96595ff88fb1a75ec837f2",
+      "reward_spread": 0.965345,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 25,
+      "state_sha256": "af99078ae7293dad0c29b98c6ab9dc4c05985cc32af0378440593acb027b9f38"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 12,
+            "winner": 1
+          },
+          "trajectory_id": "traj_556eba6efc7c4feb9c3d853abb4cc084",
+          "v18_reward": 0.981047,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 0
+          },
+          "trajectory_id": "traj_868184298a4f4a6ab54e9b7188da2160",
+          "v18_reward": 0.015702,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "cba58990e12e8250ff993d6b9e5e791d9496d3004e96595ff88fb1a75ec837f2",
+      "reward_spread": 0.965345,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 25,
+      "state_sha256": "af99078ae7293dad0c29b98c6ab9dc4c05985cc32af0378440593acb027b9f38"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 12,
+            "winner": 1
+          },
+          "trajectory_id": "traj_1b273c8961364d829f8e2a72d79a501a",
+          "v18_reward": 0.981047,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 0
+          },
+          "trajectory_id": "traj_892a63dc1ca44b51b6c548c04012e487",
+          "v18_reward": 0.015702,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "cba58990e12e8250ff993d6b9e5e791d9496d3004e96595ff88fb1a75ec837f2",
+      "reward_spread": 0.965345,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 25,
+      "state_sha256": "af99078ae7293dad0c29b98c6ab9dc4c05985cc32af0378440593acb027b9f38"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 0
+          },
+          "trajectory_id": "traj_c761a6ec94df46c2b291819102c3ff35",
+          "v18_reward": 0.015702,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 12,
+            "winner": 1
+          },
+          "trajectory_id": "traj_ff744e8171d641e1b555f25fa1be3852",
+          "v18_reward": 0.981047,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "cba58990e12e8250ff993d6b9e5e791d9496d3004e96595ff88fb1a75ec837f2",
+      "reward_spread": 0.965345,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 25,
+      "state_sha256": "af99078ae7293dad0c29b98c6ab9dc4c05985cc32af0378440593acb027b9f38"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 12,
+            "winner": 1
+          },
+          "trajectory_id": "traj_556eba6efc7c4feb9c3d853abb4cc084",
+          "v18_reward": 0.981047,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 0
+          },
+          "trajectory_id": "traj_c761a6ec94df46c2b291819102c3ff35",
+          "v18_reward": 0.015702,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "cba58990e12e8250ff993d6b9e5e791d9496d3004e96595ff88fb1a75ec837f2",
+      "reward_spread": 0.965345,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 25,
+      "state_sha256": "af99078ae7293dad0c29b98c6ab9dc4c05985cc32af0378440593acb027b9f38"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 0
+          },
+          "trajectory_id": "traj_892a63dc1ca44b51b6c548c04012e487",
+          "v18_reward": 0.015702,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 12,
+            "winner": 1
+          },
+          "trajectory_id": "traj_ecd9ad28971b49d0bb724c9192f56a21",
+          "v18_reward": 0.981047,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "cba58990e12e8250ff993d6b9e5e791d9496d3004e96595ff88fb1a75ec837f2",
+      "reward_spread": 0.965345,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 25,
+      "state_sha256": "af99078ae7293dad0c29b98c6ab9dc4c05985cc32af0378440593acb027b9f38"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 12,
+            "winner": 1
+          },
+          "trajectory_id": "traj_9cec29da1b70402899d6753fbbcaeede",
+          "v18_reward": 0.981047,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 0
+          },
+          "trajectory_id": "traj_c761a6ec94df46c2b291819102c3ff35",
+          "v18_reward": 0.015702,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "cba58990e12e8250ff993d6b9e5e791d9496d3004e96595ff88fb1a75ec837f2",
+      "reward_spread": 0.965345,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 25,
+      "state_sha256": "af99078ae7293dad0c29b98c6ab9dc4c05985cc32af0378440593acb027b9f38"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 0
+          },
+          "trajectory_id": "traj_868184298a4f4a6ab54e9b7188da2160",
+          "v18_reward": 0.015702,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 12,
+            "winner": 1
+          },
+          "trajectory_id": "traj_ff744e8171d641e1b555f25fa1be3852",
+          "v18_reward": 0.981047,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "cba58990e12e8250ff993d6b9e5e791d9496d3004e96595ff88fb1a75ec837f2",
+      "reward_spread": 0.965345,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 25,
+      "state_sha256": "af99078ae7293dad0c29b98c6ab9dc4c05985cc32af0378440593acb027b9f38"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 0
+          },
+          "trajectory_id": "traj_868184298a4f4a6ab54e9b7188da2160",
+          "v18_reward": 0.015702,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 12,
+            "winner": 1
+          },
+          "trajectory_id": "traj_9cec29da1b70402899d6753fbbcaeede",
+          "v18_reward": 0.981047,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "cba58990e12e8250ff993d6b9e5e791d9496d3004e96595ff88fb1a75ec837f2",
+      "reward_spread": 0.965345,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 25,
+      "state_sha256": "af99078ae7293dad0c29b98c6ab9dc4c05985cc32af0378440593acb027b9f38"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 12,
+            "winner": 1
+          },
+          "trajectory_id": "traj_556eba6efc7c4feb9c3d853abb4cc084",
+          "v18_reward": 0.981047,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 0
+          },
+          "trajectory_id": "traj_892a63dc1ca44b51b6c548c04012e487",
+          "v18_reward": 0.015702,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "cba58990e12e8250ff993d6b9e5e791d9496d3004e96595ff88fb1a75ec837f2",
+      "reward_spread": 0.965345,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 25,
+      "state_sha256": "af99078ae7293dad0c29b98c6ab9dc4c05985cc32af0378440593acb027b9f38"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 12,
+            "winner": 1
+          },
+          "trajectory_id": "traj_1b273c8961364d829f8e2a72d79a501a",
+          "v18_reward": 0.981047,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 0
+          },
+          "trajectory_id": "traj_c761a6ec94df46c2b291819102c3ff35",
+          "v18_reward": 0.015702,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "cba58990e12e8250ff993d6b9e5e791d9496d3004e96595ff88fb1a75ec837f2",
+      "reward_spread": 0.965345,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 25,
+      "state_sha256": "af99078ae7293dad0c29b98c6ab9dc4c05985cc32af0378440593acb027b9f38"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 12,
+            "winner": 1
+          },
+          "trajectory_id": "traj_1b273c8961364d829f8e2a72d79a501a",
+          "v18_reward": 0.981047,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 0
+          },
+          "trajectory_id": "traj_868184298a4f4a6ab54e9b7188da2160",
+          "v18_reward": 0.015702,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "cba58990e12e8250ff993d6b9e5e791d9496d3004e96595ff88fb1a75ec837f2",
+      "reward_spread": 0.965345,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 25,
+      "state_sha256": "af99078ae7293dad0c29b98c6ab9dc4c05985cc32af0378440593acb027b9f38"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 8,
+            "winner": 0
+          },
+          "trajectory_id": "traj_629c5b9e85f6404ca82e5d3c9ae4c1aa",
+          "v18_reward": 0.987809,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 2,
+            "winner": 0
+          },
+          "trajectory_id": "traj_e443ed27a2b9445b886dd74dd4a55d5f",
+          "v18_reward": 0.042409,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "cdc277cba4d85e5ac0f48d7b5520e7dfcb71cf494238f9efd60356ceeb8ef9c9",
+      "reward_spread": 0.9454,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 22430,
+      "state_sha256": "cb67333522ea630b792e28589713f65dc77d91358449596a053d2de317f66234"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 1
+          },
+          "trajectory_id": "traj_5d454070b23844f1b090dc8a54a65d78",
+          "v18_reward": 0.987809,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 2,
+            "winner": 0
+          },
+          "trajectory_id": "traj_e443ed27a2b9445b886dd74dd4a55d5f",
+          "v18_reward": 0.042409,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "cdc277cba4d85e5ac0f48d7b5520e7dfcb71cf494238f9efd60356ceeb8ef9c9",
+      "reward_spread": 0.9454,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 22430,
+      "state_sha256": "cb67333522ea630b792e28589713f65dc77d91358449596a053d2de317f66234"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 1
+          },
+          "trajectory_id": "traj_5d454070b23844f1b090dc8a54a65d78",
+          "v18_reward": 0.987809,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 2,
+            "winner": 0
+          },
+          "trajectory_id": "traj_c9252fdec1f44aa2966add56ca5b6047",
+          "v18_reward": 0.042409,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "cdc277cba4d85e5ac0f48d7b5520e7dfcb71cf494238f9efd60356ceeb8ef9c9",
+      "reward_spread": 0.9454,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 22430,
+      "state_sha256": "cb67333522ea630b792e28589713f65dc77d91358449596a053d2de317f66234"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 2,
+            "winner": 1
+          },
+          "trajectory_id": "traj_2a93f72de81846c3a11dde4f82011ce8",
+          "v18_reward": 0.065003,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 0,
+            "winner": 0
+          },
+          "trajectory_id": "traj_768bf6e987554b66953400e9e8183391",
+          "v18_reward": 1.0,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "ccecfb90aa312acd50f9bfe9f998abae54c5a336826ad62a3a60c5369ee1f1b2",
+      "reward_spread": 0.934997,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 16424,
+      "state_sha256": "70b1776e81644a29a0eba328c36abc4626872368904f3cfec748268781cb0a95"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 0,
+            "winner": 0
+          },
+          "trajectory_id": "traj_7a1fd801bbf64404b91cbebd2129fdcb",
+          "v18_reward": 1.0,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 2,
+            "winner": 1
+          },
+          "trajectory_id": "traj_b342af83689d4c87acf5d294814d37ce",
+          "v18_reward": 0.065003,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "ccecfb90aa312acd50f9bfe9f998abae54c5a336826ad62a3a60c5369ee1f1b2",
+      "reward_spread": 0.934997,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 16424,
+      "state_sha256": "70b1776e81644a29a0eba328c36abc4626872368904f3cfec748268781cb0a95"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 0,
+            "winner": 0
+          },
+          "trajectory_id": "traj_768bf6e987554b66953400e9e8183391",
+          "v18_reward": 1.0,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 2,
+            "winner": 1
+          },
+          "trajectory_id": "traj_b342af83689d4c87acf5d294814d37ce",
+          "v18_reward": 0.065003,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "ccecfb90aa312acd50f9bfe9f998abae54c5a336826ad62a3a60c5369ee1f1b2",
+      "reward_spread": 0.934997,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 16424,
+      "state_sha256": "70b1776e81644a29a0eba328c36abc4626872368904f3cfec748268781cb0a95"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 2,
+            "winner": 1
+          },
+          "trajectory_id": "traj_2a93f72de81846c3a11dde4f82011ce8",
+          "v18_reward": 0.065003,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 0,
+            "winner": 0
+          },
+          "trajectory_id": "traj_d7f1e3d039c74772ba491c0098c43c3d",
+          "v18_reward": 1.0,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "ccecfb90aa312acd50f9bfe9f998abae54c5a336826ad62a3a60c5369ee1f1b2",
+      "reward_spread": 0.934997,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 16424,
+      "state_sha256": "70b1776e81644a29a0eba328c36abc4626872368904f3cfec748268781cb0a95"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 2,
+            "winner": 1
+          },
+          "trajectory_id": "traj_2a93f72de81846c3a11dde4f82011ce8",
+          "v18_reward": 0.065003,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 0,
+            "winner": 0
+          },
+          "trajectory_id": "traj_9ae3f6451fa24643aad320c059b2dce2",
+          "v18_reward": 1.0,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "ccecfb90aa312acd50f9bfe9f998abae54c5a336826ad62a3a60c5369ee1f1b2",
+      "reward_spread": 0.934997,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 16424,
+      "state_sha256": "70b1776e81644a29a0eba328c36abc4626872368904f3cfec748268781cb0a95"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 2,
+            "winner": 1
+          },
+          "trajectory_id": "traj_2a93f72de81846c3a11dde4f82011ce8",
+          "v18_reward": 0.065003,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 0,
+            "winner": 0
+          },
+          "trajectory_id": "traj_7a1fd801bbf64404b91cbebd2129fdcb",
+          "v18_reward": 1.0,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "ccecfb90aa312acd50f9bfe9f998abae54c5a336826ad62a3a60c5369ee1f1b2",
+      "reward_spread": 0.934997,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 16424,
+      "state_sha256": "70b1776e81644a29a0eba328c36abc4626872368904f3cfec748268781cb0a95"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 0,
+            "winner": 0
+          },
+          "trajectory_id": "traj_196443a182f34e78b6d0f4ef30847158",
+          "v18_reward": 1.0,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 2,
+            "winner": 1
+          },
+          "trajectory_id": "traj_b342af83689d4c87acf5d294814d37ce",
+          "v18_reward": 0.065003,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "ccecfb90aa312acd50f9bfe9f998abae54c5a336826ad62a3a60c5369ee1f1b2",
+      "reward_spread": 0.934997,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 16424,
+      "state_sha256": "70b1776e81644a29a0eba328c36abc4626872368904f3cfec748268781cb0a95"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 0,
+            "winner": 0
+          },
+          "trajectory_id": "traj_afce6663eeba4752b1d36b4173af5673",
+          "v18_reward": 1.0,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 2,
+            "winner": 1
+          },
+          "trajectory_id": "traj_b342af83689d4c87acf5d294814d37ce",
+          "v18_reward": 0.065003,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "ccecfb90aa312acd50f9bfe9f998abae54c5a336826ad62a3a60c5369ee1f1b2",
+      "reward_spread": 0.934997,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 16424,
+      "state_sha256": "70b1776e81644a29a0eba328c36abc4626872368904f3cfec748268781cb0a95"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 0,
+            "winner": 0
+          },
+          "trajectory_id": "traj_196443a182f34e78b6d0f4ef30847158",
+          "v18_reward": 1.0,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 2,
+            "winner": 1
+          },
+          "trajectory_id": "traj_2a93f72de81846c3a11dde4f82011ce8",
+          "v18_reward": 0.065003,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "ccecfb90aa312acd50f9bfe9f998abae54c5a336826ad62a3a60c5369ee1f1b2",
+      "reward_spread": 0.934997,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 16424,
+      "state_sha256": "70b1776e81644a29a0eba328c36abc4626872368904f3cfec748268781cb0a95"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 2,
+            "winner": 1
+          },
+          "trajectory_id": "traj_2a93f72de81846c3a11dde4f82011ce8",
+          "v18_reward": 0.065003,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 0,
+            "winner": 0
+          },
+          "trajectory_id": "traj_afce6663eeba4752b1d36b4173af5673",
+          "v18_reward": 1.0,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "ccecfb90aa312acd50f9bfe9f998abae54c5a336826ad62a3a60c5369ee1f1b2",
+      "reward_spread": 0.934997,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 16424,
+      "state_sha256": "70b1776e81644a29a0eba328c36abc4626872368904f3cfec748268781cb0a95"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 0,
+            "winner": 0
+          },
+          "trajectory_id": "traj_9ae3f6451fa24643aad320c059b2dce2",
+          "v18_reward": 1.0,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": false,
+            "followup_shots": 2,
+            "winner": 1
+          },
+          "trajectory_id": "traj_b342af83689d4c87acf5d294814d37ce",
+          "v18_reward": 0.065003,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_agrees_with_alt_winner",
+      "prompt_sha256": "ccecfb90aa312acd50f9bfe9f998abae54c5a336826ad62a3a60c5369ee1f1b2",
+      "reward_spread": 0.934997,
+      "scenario": "eight_stripes",
+      "source": "v6",
+      "source_task_id": 16424,
+      "state_sha256": "70b1776e81644a29a0eba328c36abc4626872368904f3cfec748268781cb0a95"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_5a875de993bd410bac8f1015b0443a2e",
+          "v18_reward": 0.020462,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_d082c444a84a4f91ac530e9c40373bd4",
+          "v18_reward": 0.953151,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "c2ceae824b5fe4b06a3c5a11b2a8eff389abdf1a003f4eb117451917440d3622",
+      "reward_spread": 0.932689,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 16,
+      "state_sha256": "bebddf6234298a9b55d2bda25acd1361a175a2daaaf36401071e4ed2466ea6df"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_878e78bdacf042c29c22b8dda897290c",
+          "v18_reward": 0.020462,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_d082c444a84a4f91ac530e9c40373bd4",
+          "v18_reward": 0.953151,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "c2ceae824b5fe4b06a3c5a11b2a8eff389abdf1a003f4eb117451917440d3622",
+      "reward_spread": 0.932689,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 16,
+      "state_sha256": "bebddf6234298a9b55d2bda25acd1361a175a2daaaf36401071e4ed2466ea6df"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_c0e05075f534425ab01e9735bdabde91",
+          "v18_reward": 0.020462,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_d082c444a84a4f91ac530e9c40373bd4",
+          "v18_reward": 0.953151,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "c2ceae824b5fe4b06a3c5a11b2a8eff389abdf1a003f4eb117451917440d3622",
+      "reward_spread": 0.932689,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 16,
+      "state_sha256": "bebddf6234298a9b55d2bda25acd1361a175a2daaaf36401071e4ed2466ea6df"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_3fe7781fd7624ad3970489fdf092e058",
+          "v18_reward": 0.020462,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_d082c444a84a4f91ac530e9c40373bd4",
+          "v18_reward": 0.953151,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "c2ceae824b5fe4b06a3c5a11b2a8eff389abdf1a003f4eb117451917440d3622",
+      "reward_spread": 0.932689,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 16,
+      "state_sha256": "bebddf6234298a9b55d2bda25acd1361a175a2daaaf36401071e4ed2466ea6df"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_ceb86706e0d8480e910ad06cf362860d",
+          "v18_reward": 0.020462,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_d082c444a84a4f91ac530e9c40373bd4",
+          "v18_reward": 0.953151,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "c2ceae824b5fe4b06a3c5a11b2a8eff389abdf1a003f4eb117451917440d3622",
+      "reward_spread": 0.932689,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 16,
+      "state_sha256": "bebddf6234298a9b55d2bda25acd1361a175a2daaaf36401071e4ed2466ea6df"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_0abdf5400e084689a0ff579f51e9b2e0",
+          "v18_reward": 0.020462,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_d082c444a84a4f91ac530e9c40373bd4",
+          "v18_reward": 0.953151,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "c2ceae824b5fe4b06a3c5a11b2a8eff389abdf1a003f4eb117451917440d3622",
+      "reward_spread": 0.932689,
+      "scenario": "safety",
+      "source": "v1",
+      "source_task_id": 16,
+      "state_sha256": "bebddf6234298a9b55d2bda25acd1361a175a2daaaf36401071e4ed2466ea6df"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 14,
+            "winner": 0
+          },
+          "trajectory_id": "traj_8da2b9cbc9c045b698e2f80b90a68b40",
+          "v18_reward": 0.043052,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 11,
+            "winner": 1
+          },
+          "trajectory_id": "traj_e6eed848e176443c991b6238d2fbfd0c",
+          "v18_reward": 0.975486,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_reverses_alt_winner",
+      "prompt_sha256": "8b16810cf2b715eab2e5b1da9d66d18be0a8f111ad82a0899d50cc8096ee521d",
+      "reward_spread": 0.932434,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 14664,
+      "state_sha256": "dfd484573a6f4b5e45259fed0ec37136624efd3e0734934c203633df83362899"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 14,
+            "winner": 0
+          },
+          "trajectory_id": "traj_0406242bc7fd4269abcb1ae4eed1d863",
+          "v18_reward": 0.043052,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 11,
+            "winner": 1
+          },
+          "trajectory_id": "traj_d21bbf59fad846f3abe333265dfa4bcb",
+          "v18_reward": 0.975486,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_reverses_alt_winner",
+      "prompt_sha256": "8b16810cf2b715eab2e5b1da9d66d18be0a8f111ad82a0899d50cc8096ee521d",
+      "reward_spread": 0.932434,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 14664,
+      "state_sha256": "dfd484573a6f4b5e45259fed0ec37136624efd3e0734934c203633df83362899"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 14,
+            "winner": 0
+          },
+          "trajectory_id": "traj_9830cd1f9d1d4be59fcf5bd308a7f48d",
+          "v18_reward": 0.043052,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 11,
+            "winner": 1
+          },
+          "trajectory_id": "traj_e6eed848e176443c991b6238d2fbfd0c",
+          "v18_reward": 0.975486,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_reverses_alt_winner",
+      "prompt_sha256": "8b16810cf2b715eab2e5b1da9d66d18be0a8f111ad82a0899d50cc8096ee521d",
+      "reward_spread": 0.932434,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 14664,
+      "state_sha256": "dfd484573a6f4b5e45259fed0ec37136624efd3e0734934c203633df83362899"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 11,
+            "winner": 1
+          },
+          "trajectory_id": "traj_e6eed848e176443c991b6238d2fbfd0c",
+          "v18_reward": 0.975486,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 14,
+            "winner": 0
+          },
+          "trajectory_id": "traj_fd3e1deaaf85410484ac848fd9c821a1",
+          "v18_reward": 0.043052,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_reverses_alt_winner",
+      "prompt_sha256": "8b16810cf2b715eab2e5b1da9d66d18be0a8f111ad82a0899d50cc8096ee521d",
+      "reward_spread": 0.932434,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 14664,
+      "state_sha256": "dfd484573a6f4b5e45259fed0ec37136624efd3e0734934c203633df83362899"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 11,
+            "winner": 1
+          },
+          "trajectory_id": "traj_d21bbf59fad846f3abe333265dfa4bcb",
+          "v18_reward": 0.975486,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 14,
+            "winner": 0
+          },
+          "trajectory_id": "traj_fd3e1deaaf85410484ac848fd9c821a1",
+          "v18_reward": 0.043052,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "reward_reverses_alt_winner",
+      "prompt_sha256": "8b16810cf2b715eab2e5b1da9d66d18be0a8f111ad82a0899d50cc8096ee521d",
+      "reward_spread": 0.932434,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 14664,
+      "state_sha256": "dfd484573a6f4b5e45259fed0ec37136624efd3e0734934c203633df83362899"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 14,
+            "winner": 0
+          },
+          "trajectory_id": "traj_0406242bc7fd4269abcb1ae4eed1d863",
+          "v18_reward": 0.043052,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 11,
+            "winner": 1
+          },
+          "trajectory_id": "traj_e6eed848e176443c991b6238d2fbfd0c",
+          "v18_reward": 0.975486,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_reverses_alt_winner",
+      "prompt_sha256": "8b16810cf2b715eab2e5b1da9d66d18be0a8f111ad82a0899d50cc8096ee521d",
+      "reward_spread": 0.932434,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 14664,
+      "state_sha256": "dfd484573a6f4b5e45259fed0ec37136624efd3e0734934c203633df83362899"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 14,
+            "winner": 0
+          },
+          "trajectory_id": "traj_9830cd1f9d1d4be59fcf5bd308a7f48d",
+          "v18_reward": 0.043052,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": false,
+            "first_called_pot": true,
+            "followup_shots": 11,
+            "winner": 1
+          },
+          "trajectory_id": "traj_d21bbf59fad846f3abe333265dfa4bcb",
+          "v18_reward": 0.975486,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "reward_reverses_alt_winner",
+      "prompt_sha256": "8b16810cf2b715eab2e5b1da9d66d18be0a8f111ad82a0899d50cc8096ee521d",
+      "reward_spread": 0.932434,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 14664,
+      "state_sha256": "dfd484573a6f4b5e45259fed0ec37136624efd3e0734934c203633df83362899"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_95f3f5bc6fa14a558ff23e573f94dec7",
+          "v18_reward": 0.974146,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 14,
+            "winner": 0
+          },
+          "trajectory_id": "traj_9830cd1f9d1d4be59fcf5bd308a7f48d",
+          "v18_reward": 0.043052,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "8b16810cf2b715eab2e5b1da9d66d18be0a8f111ad82a0899d50cc8096ee521d",
+      "reward_spread": 0.931094,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 14664,
+      "state_sha256": "dfd484573a6f4b5e45259fed0ec37136624efd3e0734934c203633df83362899"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 14,
+            "winner": 0
+          },
+          "trajectory_id": "traj_0406242bc7fd4269abcb1ae4eed1d863",
+          "v18_reward": 0.043052,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_35d7e21dd3f94c1089ead5d2f56b18f5",
+          "v18_reward": 0.974146,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "8b16810cf2b715eab2e5b1da9d66d18be0a8f111ad82a0899d50cc8096ee521d",
+      "reward_spread": 0.931094,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 14664,
+      "state_sha256": "dfd484573a6f4b5e45259fed0ec37136624efd3e0734934c203633df83362899"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 14,
+            "winner": 0
+          },
+          "trajectory_id": "traj_0406242bc7fd4269abcb1ae4eed1d863",
+          "v18_reward": 0.043052,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_95f3f5bc6fa14a558ff23e573f94dec7",
+          "v18_reward": 0.974146,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "8b16810cf2b715eab2e5b1da9d66d18be0a8f111ad82a0899d50cc8096ee521d",
+      "reward_spread": 0.931094,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 14664,
+      "state_sha256": "dfd484573a6f4b5e45259fed0ec37136624efd3e0734934c203633df83362899"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_35d7e21dd3f94c1089ead5d2f56b18f5",
+          "v18_reward": 0.974146,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 14,
+            "winner": 0
+          },
+          "trajectory_id": "traj_fd3e1deaaf85410484ac848fd9c821a1",
+          "v18_reward": 0.043052,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "8b16810cf2b715eab2e5b1da9d66d18be0a8f111ad82a0899d50cc8096ee521d",
+      "reward_spread": 0.931094,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 14664,
+      "state_sha256": "dfd484573a6f4b5e45259fed0ec37136624efd3e0734934c203633df83362899"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_95f3f5bc6fa14a558ff23e573f94dec7",
+          "v18_reward": 0.974146,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 14,
+            "winner": 0
+          },
+          "trajectory_id": "traj_fd3e1deaaf85410484ac848fd9c821a1",
+          "v18_reward": 0.043052,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "8b16810cf2b715eab2e5b1da9d66d18be0a8f111ad82a0899d50cc8096ee521d",
+      "reward_spread": 0.931094,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 14664,
+      "state_sha256": "dfd484573a6f4b5e45259fed0ec37136624efd3e0734934c203633df83362899"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_35d7e21dd3f94c1089ead5d2f56b18f5",
+          "v18_reward": 0.974146,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 14,
+            "winner": 0
+          },
+          "trajectory_id": "traj_9830cd1f9d1d4be59fcf5bd308a7f48d",
+          "v18_reward": 0.043052,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "8b16810cf2b715eab2e5b1da9d66d18be0a8f111ad82a0899d50cc8096ee521d",
+      "reward_spread": 0.931094,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 14664,
+      "state_sha256": "dfd484573a6f4b5e45259fed0ec37136624efd3e0734934c203633df83362899"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_35d7e21dd3f94c1089ead5d2f56b18f5",
+          "v18_reward": 0.974146,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 14,
+            "winner": 0
+          },
+          "trajectory_id": "traj_8da2b9cbc9c045b698e2f80b90a68b40",
+          "v18_reward": 0.043052,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "8b16810cf2b715eab2e5b1da9d66d18be0a8f111ad82a0899d50cc8096ee521d",
+      "reward_spread": 0.931094,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 14664,
+      "state_sha256": "dfd484573a6f4b5e45259fed0ec37136624efd3e0734934c203633df83362899"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 14,
+            "winner": 0
+          },
+          "trajectory_id": "traj_8da2b9cbc9c045b698e2f80b90a68b40",
+          "v18_reward": 0.043052,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 5,
+            "winner": 0
+          },
+          "trajectory_id": "traj_95f3f5bc6fa14a558ff23e573f94dec7",
+          "v18_reward": 0.974146,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "8b16810cf2b715eab2e5b1da9d66d18be0a8f111ad82a0899d50cc8096ee521d",
+      "reward_spread": 0.931094,
+      "scenario": "broad_stripes",
+      "source": "v6",
+      "source_task_id": 14664,
+      "state_sha256": "dfd484573a6f4b5e45259fed0ec37136624efd3e0734934c203633df83362899"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 10,
+            "winner": 1
+          },
+          "trajectory_id": "traj_631b7abb2ff24a18bd420e2128f2df16",
+          "v18_reward": 0.947368,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 1
+          },
+          "trajectory_id": "traj_b46ee5af72ea4b00935d164c1a24ddb2",
+          "v18_reward": 0.018663,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "36744a470c1a27636f545025df0e29ac8c5be4e60ffd752d661870230da49785",
+      "reward_spread": 0.928705,
+      "scenario": "bih_stripes",
+      "source": "v6",
+      "source_task_id": 3521,
+      "state_sha256": "c24642132bb220f86aa6505e77d976cb4ba5b543f96f50946224e2b2119ecfdb"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 1
+          },
+          "trajectory_id": "traj_b46ee5af72ea4b00935d164c1a24ddb2",
+          "v18_reward": 0.018663,
+          "v18_search24_winner": 0
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 10,
+            "winner": 1
+          },
+          "trajectory_id": "traj_e894a6c2197e4289b6da1791810b67c8",
+          "v18_reward": 0.947368,
+          "v18_search24_winner": 1
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "36744a470c1a27636f545025df0e29ac8c5be4e60ffd752d661870230da49785",
+      "reward_spread": 0.928705,
+      "scenario": "bih_stripes",
+      "source": "v6",
+      "source_task_id": 3521,
+      "state_sha256": "c24642132bb220f86aa6505e77d976cb4ba5b543f96f50946224e2b2119ecfdb"
+    },
+    {
+      "arms": [
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": true,
+            "followup_shots": 10,
+            "winner": 1
+          },
+          "trajectory_id": "traj_509add9333b34512bb54868ff7c334d5",
+          "v18_reward": 0.947368,
+          "v18_search24_winner": 1
+        },
+        {
+          "alternate": {
+            "actor_win": true,
+            "first_called_pot": false,
+            "followup_shots": 13,
+            "winner": 1
+          },
+          "trajectory_id": "traj_b46ee5af72ea4b00935d164c1a24ddb2",
+          "v18_reward": 0.018663,
+          "v18_search24_winner": 0
+        }
+      ],
+      "ordering": "alternate_same_winner",
+      "prompt_sha256": "36744a470c1a27636f545025df0e29ac8c5be4e60ffd752d661870230da49785",
+      "reward_spread": 0.928705,
+      "scenario": "bih_stripes",
+      "source": "v6",
+      "source_task_id": 3521,
+      "state_sha256": "c24642132bb220f86aa6505e77d976cb4ba5b543f96f50946224e2b2119ecfdb"
+    }
+  ],
+  "selected_pair_local_continuation_mismatch_trajectory_ids": [],
+  "source_eval_id": "evr_3b45c559a3d54d13a949568976b1ce94",
+  "version": "v18-native-train-reward-alignment-v1"
+}

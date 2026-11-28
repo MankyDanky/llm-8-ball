@@ -1,0 +1,19 @@
+{
+  "bench_id": "bm_d8d99b64d0944de78d49c3d0f2a976b5",
+  "deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+  "diagnostics": {
+    "0": {
+      "id": "bmd_d68680be7de743af8ab60030ad1f0cdf",
+      "submitted": true
+    },
+    "1": {
+      "id": "bmd_05db289de4a04639a1fc1075880b3599",
+      "submitted": true
+    }
+  },
+  "evals": {
+    "claude": "evr_0bcc3a1b53dd4f01b1f6688e069d19d6",
+    "gpt": "evr_03230d00180740d78e910745de26f821"
+  },
+  "runtime_sha256": "7fbf94a50ec76e13eff2b8b188bcff12797fadedb94339e05da8f44a26889c33"
+}

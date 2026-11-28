@@ -1,0 +1,74 @@
+{
+  "bench_id": "bm_75772203c6ac4ce6bc061f014f3c6198",
+  "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+  "cloud_runtime_content_hash": "d4567c01b5003d8c086aca6c4897a15b7a08c2ba3510d76f9ae2bc5df18bb251",
+  "diagnostic_pricing": {
+    "approved_projection_credits": "1.05891588160000002560",
+    "current_diagnostic_bills_pending": [
+      "evr_48852218e63f4f00b815d24b686baf3a",
+      "evr_e4ecc9651c0c4faca1a34cfbc95808f7",
+      "evr_1589acd2f5d649ba852b4a1be242d3fd",
+      "evr_cdcdbe62893742b8afb574037d77e445",
+      "evr_455723c156a549489709af61b61c0c01",
+      "evr_af34d13a4cda4085b145b9f08b0417a1"
+    ],
+    "eval_run_ids": [
+      "evr_b920f0c91eca4ffdbcfc206afe5a6e40",
+      "evr_bc27eddf0bd84291ae3a27f1db20ff50",
+      "evr_00b97504e20346deb662026536e3cc7e",
+      "evr_83cd3727e25647d9a7f31e546c458714",
+      "evr_20dd25f49558412d9b22477509028872",
+      "evr_67fe632744954e0e81942bc6f08e7bf3"
+    ],
+    "largest_diagnostic_bill_credits": "0.0008412542416666668",
+    "passes_sample_cap": true,
+    "posted_diagnostic_bills_credits": {
+      "evr_00b97504e20346deb662026536e3cc7e": "0.0008247648",
+      "evr_20dd25f49558412d9b22477509028872": "0.000592272",
+      "evr_67fe632744954e0e81942bc6f08e7bf3": "0.0007541568",
+      "evr_83cd3727e25647d9a7f31e546c458714": "0.00048207359999999995",
+      "evr_b920f0c91eca4ffdbcfc206afe5a6e40": "0.00048207359999999995",
+      "evr_bc27eddf0bd84291ae3a27f1db20ff50": "0.0008412542416666668"
+    },
+    "posted_diagnostic_total_credits": "0.00397659504166666670",
+    "price_reference_multiplier": "4",
+    "price_reference_source": "max_prior_and_posted_corrected_diagnostics_price_only",
+    "projected_384_shot_credits_2x": "0.52945794080000001280",
+    "sample_cap_credits": "2",
+    "weighted_384_shot_reference_credits": "0.26472897040000000640"
+  },
+  "diagnostics": {
+    "0": {
+      "id": "bmd_284ecd51128049aaaf2092ac6c5d8fc3",
+      "submitted": true
+    },
+    "1": {
+      "id": "bmd_e2372b00e5ed463e95b69cefbead12db",
+      "submitted": true
+    },
+    "2": {
+      "id": "bmd_999b802e77604cfe9f3e3f8c79551d4f",
+      "submitted": true
+    },
+    "3": {
+      "id": "bmd_7dc40f225944477b9856bb37e99812b1",
+      "submitted": true
+    },
+    "4": {
+      "id": "bmd_b3d8c4004f174703a459c7db5b4e1d2e",
+      "submitted": true
+    },
+    "5": {
+      "id": "bmd_00191281b0c1404bba2634b72eb725c2",
+      "submitted": true
+    }
+  },
+  "eval_id": "evr_c7db2490970e41a4ab915e45f2a0fd66",
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "project_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+  "runtime_sha256": "2c85e2dba803acb75d4994af7884c472652378f89195eb92f7bcf511dedc3c9f",
+  "sample_projection_credits": "1.05891588160000002560",
+  "sample_report_sha256": "01e6ffeefe0732a6c36676db97ea94b46b420aa7fcf78039f73d2965d19cc2a8",
+  "spec_name": "eight-ball-diverse-fullgame-hybrid-v3",
+  "wallet_before_diagnostics": "542.04"
+}

@@ -1,0 +1,29 @@
+{
+  "bench_id": "bm_a1c16958ded947b48f831ef25f51fe74",
+  "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+  "cloud_runtime_content_hash": "f4e4eafe78bd1cb44f0871930e33632f682dfdadcb4c6aee4c07d259f1237454",
+  "eval_id": "evr_2bf039637d2948869866d5507863e282",
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "pilot_cost_projection": {
+    "conservative_unit_credits": "0.0009473119166666666",
+    "estimated_pilot_credits": "19.2760782879999993472",
+    "nominal_train_rollouts": 160,
+    "optimizer_allowance_credits": "10",
+    "passes": true,
+    "pilot_reserve_credits": "70",
+    "posted_v4_diagnostic_total_credits": "0.0030956383166666666",
+    "posted_v4_sample_bill_credits": "0.0910481629",
+    "price_multiplier": "3",
+    "provider_dollar_or_rollout_autostop": false,
+    "train_rollout_allowance": 3200,
+    "validation_rollout_allowance": 64
+  },
+  "pilot_id": "trn_b07b1d247325418f84588877df4d80e2",
+  "pilot_request_options_sha256": "c56e680fff2cca73905866689d4f2d00157e29b938308503c3a9576bbbd5b887",
+  "pilot_wallet_at_submit": "542.04",
+  "project_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+  "runtime_sha256": "a7864583aa44720113cb68e2acb6c9a14be91933544475c8fef216399cbcc6b1",
+  "sample_report_sha256": "e2d16b4ea00a10430f679c1e3f231105f81842eb25eb7dbb681f4db6c79e1698",
+  "spec_name": "eight-ball-diverse-postbreak-fullgame-hybrid-v4",
+  "train_options_sha256": "c56e680fff2cca73905866689d4f2d00157e29b938308503c3a9576bbbd5b887"
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "eval_id": "evr_a2a19ac6edab4430af5ce5bcf7176a64",
+    "bench_id": "bm_d7488e2fe854411ea2e41b34d2946abc",
+    "runtime_hash": "1900206bc982a65eee028da8fc601c4a40a0ebe31b960199bffac2138673f613",
+    "deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+    "opponent_model": "anthropic/claude-sonnet-5.5",
+    "games": 100,
+    "qwen_wins": 79,
+    "opponent_wins": 21,
+    "draws": 0,
+    "qwen_match_score": 0.79,
+    "qwen_rack_bootstrap_95_percent_interval": [
+      0.7,
+      0.87
+    ],
+    "details": {
+      "games": 100,
+      "actor_wins": 21,
+      "qwen_wins": 79,
+      "draws": 0,
+      "by_actor_seat": {
+        "0": {
+          "actor_wins": 9,
+          "qwen_wins": 41,
+          "draws": 0
+        },
+        "1": {
+          "actor_wins": 12,
+          "qwen_wins": 38,
+          "draws": 0
+        }
+      },
+      "actor_match_score": 0.21,
+      "rack_bootstrap_95_percent_interval": [
+        0.13,
+        0.3
+      ],
+      "paired_rack_outcomes": {
+        "split": 15,
+        "qwen_sweep": 32,
+        "actor_sweep": 3
+      },
+      "endings": {
+        "eight_ball": 99,
+        "invalid_actor_shot": 1
+      },
+      "terminal_eight_outcomes": {
+        "qwen_legal_eight": 69,
+        "actor_legal_eight": 8,
+        "actor_early_eight": 7,
+        "actor_scratch_on_eight": 2,
+        "actor_early_eight_and_scratch": 1,
+        "qwen_early_eight": 6,
+        "qwen_scratch_on_eight": 7
+      },
+      "one_shot_games": 0,
+      "one_shot_legal_eight_wins": 0,
+      "open_group_finishes": 1,
+      "mean_shots": 20.04,
+      "actor_fouls": 152,
+      "qwen_fouls": 186,
+      "actor_called_pots": 294,
+      "qwen_called_pots": 661
+    }
+  },
+  {
+    "eval_id": "evr_ec4130d5661444759483be1297e8e170",
+    "bench_id": "bm_d7488e2fe854411ea2e41b34d2946abc",
+    "runtime_hash": "1900206bc982a65eee028da8fc601c4a40a0ebe31b960199bffac2138673f613",
+    "deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+    "opponent_model": "openai/gpt-6.1-sol",
+    "games": 100,
+    "qwen_wins": 74,
+    "opponent_wins": 26,
+    "draws": 0,
+    "qwen_match_score": 0.74,
+    "qwen_rack_bootstrap_95_percent_interval": [
+      0.67,
+      0.81
+    ],
+    "details": {
+      "games": 100,
+      "actor_wins": 26,
+      "qwen_wins": 74,
+      "draws": 0,
+      "by_actor_seat": {
+        "0": {
+          "actor_wins": 16,
+          "qwen_wins": 34,
+          "draws": 0
+        },
+        "1": {
+          "actor_wins": 10,
+          "qwen_wins": 40,
+          "draws": 0
+        }
+      },
+      "actor_match_score": 0.26,
+      "rack_bootstrap_95_percent_interval": [
+        0.19,
+        0.33
+      ],
+      "paired_rack_outcomes": {
+        "split": 24,
+        "qwen_sweep": 25,
+        "actor_sweep": 1
+      },
+      "endings": {
+        "eight_ball": 100
+      },
+      "terminal_eight_outcomes": {
+        "qwen_legal_eight": 64,
+        "actor_legal_eight": 21,
+        "actor_early_eight": 6,
+        "actor_scratch_on_eight": 4,
+        "qwen_scratch_on_eight": 4,
+        "qwen_early_eight": 1
+      },
+      "one_shot_games": 0,
+      "one_shot_legal_eight_wins": 0,
+      "open_group_finishes": 0,
+      "mean_shots": 20.28,
+      "actor_fouls": 103,
+      "qwen_fouls": 152,
+      "actor_called_pots": 432,
+      "qwen_called_pots": 655
+    }
+  }
+]

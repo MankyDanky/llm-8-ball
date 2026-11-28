@@ -1,0 +1,1409 @@
+{
+  "version": "decision-probe-v2-managed-calibration-report",
+  "protocol_id": "two-probe-guarded-physics-only-v2",
+  "run_id": "evr_f8c4686b9898423c94b2ba36f19c37d0",
+  "url": "https://platform.trajectory.ai/sf-hackathon/evaluate/runs/evr_f8c4686b9898423c94b2ba36f19c37d0/trajectories",
+  "bench_id": "bm_d3c5359df46a4abf95a0e1d8826a6641",
+  "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+  "summary": {
+    "completed_native_env_done_rollouts": 30,
+    "states": 15,
+    "repeats_per_state": 2,
+    "final_valid": 30,
+    "first_probe_valid": 30,
+    "mean_final_reward": 0.529667,
+    "mean_first_probe_reward": 0.331333,
+    "mean_final_minus_first": 0.198333,
+    "first_probe_full_game_reused": 9,
+    "states_with_material_valid_action_variation": 7,
+    "material_span_threshold": 0.02,
+    "p95_actor_move_elapsed_seconds": 57.849,
+    "p95_actor_call_latency_seconds": 7.072,
+    "p95_frozen_continuation_elapsed_seconds": 115.518,
+    "p95_whole_rollout_elapsed_seconds": 177.112,
+    "actor_calls": 90,
+    "actor_usage_reported_calls": 90,
+    "frozen_calls": 534,
+    "frozen_usage_reported_calls": 534,
+    "prompt_tokens_when_reported": 781272,
+    "completion_tokens_when_reported": 56687,
+    "deployment_token_usage_complete": true,
+    "estimated_deployment_token_cost_usd": 0.4104,
+    "estimated_cost_excludes_managed_eval_compute": true,
+    "gate": {
+      "all_native_graded": true,
+      "all_final_actions_valid": true,
+      "material_states_at_least_8_of_15": false,
+      "mean_final_exceeds_first_probe": true
+    },
+    "per_state": [
+      {
+        "state_id": 0,
+        "scenario": "broad_open",
+        "unique_valid_final_actions": 2,
+        "final_reward_span_all": 0.9,
+        "valid_distinct_action_reward_span": 0.9,
+        "material_valid_distinct_action_span": true,
+        "final_invalid": 0,
+        "mean_final_reward": 0.55,
+        "mean_first_probe_reward": 0.55
+      },
+      {
+        "state_id": 1,
+        "scenario": "broad_solids",
+        "unique_valid_final_actions": 2,
+        "final_reward_span_all": 0.99,
+        "valid_distinct_action_reward_span": 0.99,
+        "material_valid_distinct_action_span": true,
+        "final_invalid": 0,
+        "mean_final_reward": 0.505,
+        "mean_first_probe_reward": 0.91
+      },
+      {
+        "state_id": 2,
+        "scenario": "broad_stripes",
+        "unique_valid_final_actions": 2,
+        "final_reward_span_all": 0.9,
+        "valid_distinct_action_reward_span": 0.9,
+        "material_valid_distinct_action_span": true,
+        "final_invalid": 0,
+        "mean_final_reward": 0.55,
+        "mean_first_probe_reward": 0.0
+      },
+      {
+        "state_id": 3,
+        "scenario": "eight_solids",
+        "unique_valid_final_actions": 2,
+        "final_reward_span_all": 0.0,
+        "valid_distinct_action_reward_span": 0.0,
+        "material_valid_distinct_action_span": false,
+        "final_invalid": 0,
+        "mean_final_reward": 0.0,
+        "mean_first_probe_reward": 0.0
+      },
+      {
+        "state_id": 4,
+        "scenario": "eight_stripes",
+        "unique_valid_final_actions": 2,
+        "final_reward_span_all": 0.0,
+        "valid_distinct_action_reward_span": 0.0,
+        "material_valid_distinct_action_span": false,
+        "final_invalid": 0,
+        "mean_final_reward": 1.0,
+        "mean_first_probe_reward": 1.0
+      },
+      {
+        "state_id": 5,
+        "scenario": "last1_solids",
+        "unique_valid_final_actions": 2,
+        "final_reward_span_all": 0.0,
+        "valid_distinct_action_reward_span": 0.0,
+        "material_valid_distinct_action_span": false,
+        "final_invalid": 0,
+        "mean_final_reward": 0.0,
+        "mean_first_probe_reward": 0.0
+      },
+      {
+        "state_id": 6,
+        "scenario": "last1_stripes",
+        "unique_valid_final_actions": 1,
+        "final_reward_span_all": 0.0,
+        "valid_distinct_action_reward_span": 0.0,
+        "material_valid_distinct_action_span": false,
+        "final_invalid": 0,
+        "mean_final_reward": 1.0,
+        "mean_first_probe_reward": 1.0
+      },
+      {
+        "state_id": 7,
+        "scenario": "last2_solids",
+        "unique_valid_final_actions": 1,
+        "final_reward_span_all": 0.0,
+        "valid_distinct_action_reward_span": 0.0,
+        "material_valid_distinct_action_span": false,
+        "final_invalid": 0,
+        "mean_final_reward": 0.91,
+        "mean_first_probe_reward": 0.01
+      },
+      {
+        "state_id": 8,
+        "scenario": "last2_stripes",
+        "unique_valid_final_actions": 2,
+        "final_reward_span_all": 0.0,
+        "valid_distinct_action_reward_span": 0.0,
+        "material_valid_distinct_action_span": false,
+        "final_invalid": 0,
+        "mean_final_reward": 0.0,
+        "mean_first_probe_reward": 0.0
+      },
+      {
+        "state_id": 9,
+        "scenario": "bih_open",
+        "unique_valid_final_actions": 2,
+        "final_reward_span_all": 0.9,
+        "valid_distinct_action_reward_span": 0.9,
+        "material_valid_distinct_action_span": true,
+        "final_invalid": 0,
+        "mean_final_reward": 0.46,
+        "mean_first_probe_reward": 0.01
+      },
+      {
+        "state_id": 10,
+        "scenario": "bih_solids",
+        "unique_valid_final_actions": 2,
+        "final_reward_span_all": 0.9,
+        "valid_distinct_action_reward_span": 0.9,
+        "material_valid_distinct_action_span": true,
+        "final_invalid": 0,
+        "mean_final_reward": 0.46,
+        "mean_first_probe_reward": 0.46
+      },
+      {
+        "state_id": 11,
+        "scenario": "bih_stripes",
+        "unique_valid_final_actions": 2,
+        "final_reward_span_all": 0.0,
+        "valid_distinct_action_reward_span": 0.0,
+        "material_valid_distinct_action_span": false,
+        "final_invalid": 0,
+        "mean_final_reward": 1.0,
+        "mean_first_probe_reward": 1.0
+      },
+      {
+        "state_id": 12,
+        "scenario": "hard_no_clear",
+        "unique_valid_final_actions": 2,
+        "final_reward_span_all": 1.0,
+        "valid_distinct_action_reward_span": 1.0,
+        "material_valid_distinct_action_span": true,
+        "final_invalid": 0,
+        "mean_final_reward": 0.5,
+        "mean_first_probe_reward": 0.0
+      },
+      {
+        "state_id": 13,
+        "scenario": "hard_cut",
+        "unique_valid_final_actions": 1,
+        "final_reward_span_all": 0.0,
+        "valid_distinct_action_reward_span": 0.0,
+        "material_valid_distinct_action_span": false,
+        "final_invalid": 0,
+        "mean_final_reward": 1.0,
+        "mean_first_probe_reward": 0.01
+      },
+      {
+        "state_id": 14,
+        "scenario": "break",
+        "unique_valid_final_actions": 2,
+        "final_reward_span_all": 0.02,
+        "valid_distinct_action_reward_span": 0.02,
+        "material_valid_distinct_action_span": true,
+        "final_invalid": 0,
+        "mean_final_reward": 0.01,
+        "mean_first_probe_reward": 0.02
+      }
+    ]
+  },
+  "cases": [
+    {
+      "task_id": "bmt_f4906e9935487c6d34a75a01b71026cc",
+      "trajectory_id": "traj_6153604cdb314983b885b11a56546091",
+      "state_id": 0,
+      "repeat_id": 0,
+      "scenario": "broad_open",
+      "state_sha256": "cf346a45dd0f66f288c8ea6665aa59dc4d1239262cd99d404d744362f5271db7",
+      "probe_raw_sha256": [
+        "cb527b38014f7f6242bfaccadf1a30ca4808fdfb308ca3de5b0b526fd3724d11",
+        "f3d266b7b1f179f92dd56f431de116372e04a3f6261d900ba33e34dc0e73ed83"
+      ],
+      "final_raw_sha256": "cb527b38014f7f6242bfaccadf1a30ca4808fdfb308ca3de5b0b526fd3724d11",
+      "final_action_sha256": "6882840ab9d80d9bfa786cef115398223f301c16a895ee44a45de70aa8680b38",
+      "final_event_sha256": "1186628e6e77b8b277f87359ca96cf331736a658ab2167654bb45b399555717d",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 0.1,
+      "first_probe_reward": 0.1,
+      "first_probe_full_game_reused": true,
+      "final_winner": 1,
+      "first_probe_winner": 1,
+      "actor_move_elapsed_seconds": 56.57,
+      "wall_elapsed_seconds": 115.685,
+      "actor_call_latencies_seconds": [
+        2.706,
+        4.231,
+        3.055
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 6339,
+      "actor_completion_tokens_when_reported": 258,
+      "frozen_calls": 19,
+      "frozen_usage_reported_calls": 19,
+      "frozen_prompt_tokens_when_reported": 22089,
+      "frozen_completion_tokens_when_reported": 1630,
+      "frozen_elapsed_seconds": 57.494
+    },
+    {
+      "task_id": "bmt_bdc2bb3bc3230f467832923f75954b54",
+      "trajectory_id": "traj_4197de31e45b47fa8d60bc2f61fd2710",
+      "state_id": 0,
+      "repeat_id": 1,
+      "scenario": "broad_open",
+      "state_sha256": "cf346a45dd0f66f288c8ea6665aa59dc4d1239262cd99d404d744362f5271db7",
+      "probe_raw_sha256": [
+        "a6c1e290038c91772b6b83be6a1b59388116b82f341d832879e50cb46383157f",
+        "f3d266b7b1f179f92dd56f431de116372e04a3f6261d900ba33e34dc0e73ed83"
+      ],
+      "final_raw_sha256": "a6c1e290038c91772b6b83be6a1b59388116b82f341d832879e50cb46383157f",
+      "final_action_sha256": "0c9a2bf899297d06bd07dc7a19e7f2584dde35e62cd3310ea310f84a9f250892",
+      "final_event_sha256": "dad88bae00e0513919f31105e6df077c643096d10bf6277cbccc6914d623687b",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 1.0,
+      "first_probe_reward": 1.0,
+      "first_probe_full_game_reused": true,
+      "final_winner": 0,
+      "first_probe_winner": 0,
+      "actor_move_elapsed_seconds": 57.849,
+      "wall_elapsed_seconds": 120.601,
+      "actor_call_latencies_seconds": [
+        3.081,
+        3.169,
+        3.167
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 6337,
+      "actor_completion_tokens_when_reported": 256,
+      "frozen_calls": 20,
+      "frozen_usage_reported_calls": 20,
+      "frozen_prompt_tokens_when_reported": 24748,
+      "frozen_completion_tokens_when_reported": 1810,
+      "frozen_elapsed_seconds": 60.838
+    },
+    {
+      "task_id": "bmt_c61621af83a3037e0becc3011e91cf65",
+      "trajectory_id": "traj_cf12d8cd5fa24c3e8639170860101a37",
+      "state_id": 1,
+      "repeat_id": 0,
+      "scenario": "broad_solids",
+      "state_sha256": "e6c5113a0c41d7940bd91a233c662035a3786102ad1b095ea974da5b4c19bd58",
+      "probe_raw_sha256": [
+        "dff41be25b9069c10c902a68652c12e977375c6763ae4cdd2826d3286ec2d1e7",
+        "c06d91da5c0488d0f4bce77dd68456c27cce940726325f595b8ef60e624961de"
+      ],
+      "final_raw_sha256": "c06d91da5c0488d0f4bce77dd68456c27cce940726325f595b8ef60e624961de",
+      "final_action_sha256": "27e5cf5f7e49a1d8f0616d0c4096d723c5f87aba8aa71e89d94d3efc7662e8aa",
+      "final_event_sha256": "6fc47adcc73e89958772c76bd708f80ce128b8b153bfc56626947d8e08922cfb",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 1.0,
+      "first_probe_reward": 0.91,
+      "first_probe_full_game_reused": false,
+      "final_winner": 1,
+      "first_probe_winner": 1,
+      "actor_move_elapsed_seconds": 39.763,
+      "wall_elapsed_seconds": 121.569,
+      "actor_call_latencies_seconds": [
+        7.082,
+        3.242,
+        3.221
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 5582,
+      "actor_completion_tokens_when_reported": 261,
+      "frozen_calls": 26,
+      "frozen_usage_reported_calls": 26,
+      "frozen_prompt_tokens_when_reported": 27974,
+      "frozen_completion_tokens_when_reported": 2338,
+      "frozen_elapsed_seconds": 79.652
+    },
+    {
+      "task_id": "bmt_7e6d7cb076f01933bdb8a11472b421a0",
+      "trajectory_id": "traj_ec1c79b6a409469aaea7b65737759425",
+      "state_id": 1,
+      "repeat_id": 1,
+      "scenario": "broad_solids",
+      "state_sha256": "e6c5113a0c41d7940bd91a233c662035a3786102ad1b095ea974da5b4c19bd58",
+      "probe_raw_sha256": [
+        "dff41be25b9069c10c902a68652c12e977375c6763ae4cdd2826d3286ec2d1e7",
+        "4b4c344a3d13fb6cdb7823cc845f658ca6d819149b3b6f7bbf4aa40d886eff49"
+      ],
+      "final_raw_sha256": "d4b7c54ff5ba3c8d5f75ee9ec7e1e95479a5c8b1bfda53c3b9b0efa916baa4cb",
+      "final_action_sha256": "2d160f5c413f5597ed78975aff8a23e0a146655a95f52aa7307a2e4d4b86c61c",
+      "final_event_sha256": "24222c61aa93ecdb6df3394203ed789871f37cfabac758d10d6e6420361dba9b",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 0.01,
+      "first_probe_reward": 0.91,
+      "first_probe_full_game_reused": false,
+      "final_winner": 0,
+      "first_probe_winner": 1,
+      "actor_move_elapsed_seconds": 41.153,
+      "wall_elapsed_seconds": 117.986,
+      "actor_call_latencies_seconds": [
+        7.184,
+        3.233,
+        3.114
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 5601,
+      "actor_completion_tokens_when_reported": 256,
+      "frozen_calls": 25,
+      "frozen_usage_reported_calls": 25,
+      "frozen_prompt_tokens_when_reported": 27231,
+      "frozen_completion_tokens_when_reported": 2224,
+      "frozen_elapsed_seconds": 74.561
+    },
+    {
+      "task_id": "bmt_8366de95a3b908fb655a47e952b8c3d1",
+      "trajectory_id": "traj_751ee55353f041c58c79c8d37fc2da1e",
+      "state_id": 2,
+      "repeat_id": 0,
+      "scenario": "broad_stripes",
+      "state_sha256": "f730fc74d31fa6e3497fe42d278a9795574bcc2eafda66df343702f75758b52b",
+      "probe_raw_sha256": [
+        "a3542e0b94b835d0bf7891bcd7adc1976256a61a81dcbb2468b9930007fe1155",
+        "872514764721abc4d6bc83e6f754c90f6a75054392b8a7eaf2102b9506fb8be3"
+      ],
+      "final_raw_sha256": "872514764721abc4d6bc83e6f754c90f6a75054392b8a7eaf2102b9506fb8be3",
+      "final_action_sha256": "d51433073449a175f83cca1c185a64cac39dcb249386d830b3ed9febd435c09b",
+      "final_event_sha256": "4ab0f164f33d9a072b1ed47c89ad656223d1381f157cb43457ad120df775d4b7",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 0.1,
+      "first_probe_reward": 0.0,
+      "first_probe_full_game_reused": false,
+      "final_winner": 0,
+      "first_probe_winner": 1,
+      "actor_move_elapsed_seconds": 42.827,
+      "wall_elapsed_seconds": 81.657,
+      "actor_call_latencies_seconds": [
+        4.233,
+        3.109,
+        3.089
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 5750,
+      "actor_completion_tokens_when_reported": 263,
+      "frozen_calls": 13,
+      "frozen_usage_reported_calls": 13,
+      "frozen_prompt_tokens_when_reported": 15241,
+      "frozen_completion_tokens_when_reported": 1201,
+      "frozen_elapsed_seconds": 36.513
+    },
+    {
+      "task_id": "bmt_016e7bfe2c874053ff1e3b4e89614048",
+      "trajectory_id": "traj_0acd8a89229948bbb0348859018e5c89",
+      "state_id": 2,
+      "repeat_id": 1,
+      "scenario": "broad_stripes",
+      "state_sha256": "f730fc74d31fa6e3497fe42d278a9795574bcc2eafda66df343702f75758b52b",
+      "probe_raw_sha256": [
+        "1192dc24eafa45c8db55224b8b06f6e1295e5f73731f6de854b1441ea6ab98bc",
+        "2a320a15d7be2c02e7febf0f8df4479b2b02911ba13b66f4a3beb0a8cf7f3305"
+      ],
+      "final_raw_sha256": "d169c71d58b0ccba83f378ef485c3e7a9a4bc924c1d8bb8dd27b7c6b259914b6",
+      "final_action_sha256": "03c38a30d459a742dcce2bc1189f9ef879b6bfac8be0421706028d8b031941a1",
+      "final_event_sha256": "e6503f5a1250cf787ddf413c3742e9491b6eb6a73ed06570622c726345feccd6",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 1.0,
+      "first_probe_reward": 0.0,
+      "first_probe_full_game_reused": false,
+      "final_winner": 1,
+      "first_probe_winner": 1,
+      "actor_move_elapsed_seconds": 48.93,
+      "wall_elapsed_seconds": 81.717,
+      "actor_call_latencies_seconds": [
+        3.187,
+        4.116,
+        4.353
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 5752,
+      "actor_completion_tokens_when_reported": 265,
+      "frozen_calls": 10,
+      "frozen_usage_reported_calls": 10,
+      "frozen_prompt_tokens_when_reported": 12272,
+      "frozen_completion_tokens_when_reported": 944,
+      "frozen_elapsed_seconds": 31.914
+    },
+    {
+      "task_id": "bmt_3bbc9065a4b7c1157eb858e6457dc2ab",
+      "trajectory_id": "traj_a3a2cb96c4fb49ba9f3070ab1e37c519",
+      "state_id": 3,
+      "repeat_id": 0,
+      "scenario": "eight_solids",
+      "state_sha256": "1d4c2328813e7292afd70a8d988b74168a10db2bad0a53b6063abc270472f0f0",
+      "probe_raw_sha256": [
+        "25ca9a52d07d795452d43f7c5c0f8690da0a355f36fa02ab1de5d78a69ea040f",
+        "e04de77b695b4b23a3fff2e131b64caa60686c2a55650e93dfeedc3118495ca2"
+      ],
+      "final_raw_sha256": "95f8be0b43c637d2a97dfa452958d4a0febe90b4072dcebd479875249b007150",
+      "final_action_sha256": "7233d53a3bfe5fd42834b6f8e9ed65eb0f25ecf1fb5351b281ac35d1994cb76c",
+      "final_event_sha256": "b16680eb64cbce9b9dfed08b92423b87ee0cc9aaef514a39c11e0f560f026677",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 0.0,
+      "first_probe_reward": 0.0,
+      "first_probe_full_game_reused": false,
+      "final_winner": 0,
+      "first_probe_winner": 0,
+      "actor_move_elapsed_seconds": 39.56,
+      "wall_elapsed_seconds": 53.363,
+      "actor_call_latencies_seconds": [
+        3.078,
+        3.693,
+        3.217
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 4512,
+      "actor_completion_tokens_when_reported": 260,
+      "frozen_calls": 4,
+      "frozen_usage_reported_calls": 4,
+      "frozen_prompt_tokens_when_reported": 4726,
+      "frozen_completion_tokens_when_reported": 458,
+      "frozen_elapsed_seconds": 12.752
+    },
+    {
+      "task_id": "bmt_714ee32d0b9ce1c677cfbef33e53397d",
+      "trajectory_id": "traj_b0b3b56f7aa64fc296d9ab25a7aeb512",
+      "state_id": 3,
+      "repeat_id": 1,
+      "scenario": "eight_solids",
+      "state_sha256": "1d4c2328813e7292afd70a8d988b74168a10db2bad0a53b6063abc270472f0f0",
+      "probe_raw_sha256": [
+        "25ca9a52d07d795452d43f7c5c0f8690da0a355f36fa02ab1de5d78a69ea040f",
+        "ef68e1ed0cb2c81e81262ee01e0afec44368a6902213c2c8ce4bc3dc7fee89e7"
+      ],
+      "final_raw_sha256": "db47572073ac3790bf56b0d5418950e5c063c0abd0061eeec0ec24292cf73ba5",
+      "final_action_sha256": "87a59038ef73a71c11c163be6f88dd2cfb044075bfa25c15bfae389b65627c5d",
+      "final_event_sha256": "5954425b23558ca3df1b0967735b43e916e30b232ba65efadba0e720a222b6da",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 0.0,
+      "first_probe_reward": 0.0,
+      "first_probe_full_game_reused": false,
+      "final_winner": 1,
+      "first_probe_winner": 0,
+      "actor_move_elapsed_seconds": 48.241,
+      "wall_elapsed_seconds": 69.381,
+      "actor_call_latencies_seconds": [
+        3.709,
+        4.323,
+        3.197
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 4512,
+      "actor_completion_tokens_when_reported": 263,
+      "frozen_calls": 7,
+      "frozen_usage_reported_calls": 7,
+      "frozen_prompt_tokens_when_reported": 7583,
+      "frozen_completion_tokens_when_reported": 686,
+      "frozen_elapsed_seconds": 20.214
+    },
+    {
+      "task_id": "bmt_cc14ad76fa2c1d3defd5f6906aa12007",
+      "trajectory_id": "traj_0e8fea2f7463425c8e7f38711aed323d",
+      "state_id": 4,
+      "repeat_id": 0,
+      "scenario": "eight_stripes",
+      "state_sha256": "e2cd45cf49c3cc99e8d454043a7ea6e7117af079f90ffa96138d40f63473c352",
+      "probe_raw_sha256": [
+        "27c5f7392e7c9d23edbc939476fcf864166a16039e9214902406b035d5c3cbf1",
+        "27c5f7392e7c9d23edbc939476fcf864166a16039e9214902406b035d5c3cbf1"
+      ],
+      "final_raw_sha256": "27c5f7392e7c9d23edbc939476fcf864166a16039e9214902406b035d5c3cbf1",
+      "final_action_sha256": "0af52de84feb428868a8bd90a4b9495ca07f8032f52f9247499ecad1719c2693",
+      "final_event_sha256": "6c061673c724f18bc6c0e369294a4bb46dcdfac0d558c6dc7dd76671033109af",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 1.0,
+      "first_probe_reward": 1.0,
+      "first_probe_full_game_reused": true,
+      "final_winner": 1,
+      "first_probe_winner": 1,
+      "actor_move_elapsed_seconds": 44.353,
+      "wall_elapsed_seconds": 44.867,
+      "actor_call_latencies_seconds": [
+        3.158,
+        3.09,
+        3.25
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 4081,
+      "actor_completion_tokens_when_reported": 258,
+      "frozen_calls": 0,
+      "frozen_usage_reported_calls": 0,
+      "frozen_prompt_tokens_when_reported": 0,
+      "frozen_completion_tokens_when_reported": 0,
+      "frozen_elapsed_seconds": 0.0
+    },
+    {
+      "task_id": "bmt_c310bd1b2fddc81871f2d66d9b67f97c",
+      "trajectory_id": "traj_1784b88f27734e829287bc2666b8a146",
+      "state_id": 4,
+      "repeat_id": 1,
+      "scenario": "eight_stripes",
+      "state_sha256": "e2cd45cf49c3cc99e8d454043a7ea6e7117af079f90ffa96138d40f63473c352",
+      "probe_raw_sha256": [
+        "6e39e524874497c97566cfadd0066d6ae7bf58b5b563f1a161f001eeb4faccf0",
+        "6e39e524874497c97566cfadd0066d6ae7bf58b5b563f1a161f001eeb4faccf0"
+      ],
+      "final_raw_sha256": "6e39e524874497c97566cfadd0066d6ae7bf58b5b563f1a161f001eeb4faccf0",
+      "final_action_sha256": "88f942f64b3fd82788bd10225bd5f2e468bc9f660473f0470b96a5f120b03cd3",
+      "final_event_sha256": "391bd0cdc6d97d2f2559c1b6e3b33cda6c43bd51360059933cea6e9b66eeffcb",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 1.0,
+      "first_probe_reward": 1.0,
+      "first_probe_full_game_reused": true,
+      "final_winner": 1,
+      "first_probe_winner": 1,
+      "actor_move_elapsed_seconds": 42.343,
+      "wall_elapsed_seconds": 42.841,
+      "actor_call_latencies_seconds": [
+        3.025,
+        3.138,
+        3.206
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 4081,
+      "actor_completion_tokens_when_reported": 258,
+      "frozen_calls": 0,
+      "frozen_usage_reported_calls": 0,
+      "frozen_prompt_tokens_when_reported": 0,
+      "frozen_completion_tokens_when_reported": 0,
+      "frozen_elapsed_seconds": 0.0
+    },
+    {
+      "task_id": "bmt_a9fdfdc3f59877369be5c92157722f6c",
+      "trajectory_id": "traj_fc770c10a11b430395b67b0f8f4e6d15",
+      "state_id": 5,
+      "repeat_id": 0,
+      "scenario": "last1_solids",
+      "state_sha256": "f179bca54487a1c04d4e0faace88747a02092f1649717722b36d83d6117cd3d1",
+      "probe_raw_sha256": [
+        "74bf9ed2efc31950dd9669949807688728c2f4ccbae32797a45826253063395e",
+        "e95c97e62d1330ec60cfb316af53b5e5a3933db74263aa460ee7bd7fd08d1b00"
+      ],
+      "final_raw_sha256": "c668f0517d255aba58a132a77773ce1b6acbfb934332c49c0fcbaa25fc28daf4",
+      "final_action_sha256": "467d9f128994ef96c6f498630d16c3c4be64e38d750dfd7b795d1335d2bfc241",
+      "final_event_sha256": "bc15e0a19795589aca8daa558f9d12c4ae559d0c01111229b68a99994e6da307",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 0.0,
+      "first_probe_reward": 0.0,
+      "first_probe_full_game_reused": false,
+      "final_winner": 1,
+      "first_probe_winner": 1,
+      "actor_move_elapsed_seconds": 45.686,
+      "wall_elapsed_seconds": 61.441,
+      "actor_call_latencies_seconds": [
+        6.276,
+        3.318,
+        2.713
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 4147,
+      "actor_completion_tokens_when_reported": 262,
+      "frozen_calls": 5,
+      "frozen_usage_reported_calls": 5,
+      "frozen_prompt_tokens_when_reported": 4653,
+      "frozen_completion_tokens_when_reported": 512,
+      "frozen_elapsed_seconds": 15.229
+    },
+    {
+      "task_id": "bmt_3170b65ac2caf50f483db41b255a8f81",
+      "trajectory_id": "traj_ca216b57a27b453184a9ddbdb7a70c2d",
+      "state_id": 5,
+      "repeat_id": 1,
+      "scenario": "last1_solids",
+      "state_sha256": "f179bca54487a1c04d4e0faace88747a02092f1649717722b36d83d6117cd3d1",
+      "probe_raw_sha256": [
+        "74bf9ed2efc31950dd9669949807688728c2f4ccbae32797a45826253063395e",
+        "08dba34322fcd0c8b0fdaa927fd0e3ae50941c00c368a85f9232d688c7cb6e0f"
+      ],
+      "final_raw_sha256": "aa7001ee574b1b7f8d5dc01afcaa139344cee4a1c51a8d0d7dec1506379062e0",
+      "final_action_sha256": "4f238701e5582c9b6f0fa2c955cf9c1b9cc8324ca80373e398628b7b6174ef4b",
+      "final_event_sha256": "84bd6e377e2f659e490b3717c093bfe826f4e4f28db999e6885a2627aa567a29",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 0.0,
+      "first_probe_reward": 0.0,
+      "first_probe_full_game_reused": false,
+      "final_winner": 1,
+      "first_probe_winner": 1,
+      "actor_move_elapsed_seconds": 43.036,
+      "wall_elapsed_seconds": 49.866,
+      "actor_call_latencies_seconds": [
+        6.941,
+        3.159,
+        3.121
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 4170,
+      "actor_completion_tokens_when_reported": 261,
+      "frozen_calls": 2,
+      "frozen_usage_reported_calls": 2,
+      "frozen_prompt_tokens_when_reported": 1894,
+      "frozen_completion_tokens_when_reported": 228,
+      "frozen_elapsed_seconds": 6.314
+    },
+    {
+      "task_id": "bmt_854c4498e5f25da4a0c57a50645b404f",
+      "trajectory_id": "traj_2b55a6782ce340a4ba73e0e08fb58847",
+      "state_id": 6,
+      "repeat_id": 0,
+      "scenario": "last1_stripes",
+      "state_sha256": "65e9eb5aed41d38f04f6fd915778da4fd9b8a6c4e10cc5efa061c1a6636cd667",
+      "probe_raw_sha256": [
+        "4439ce2e7212b355dfe05394490191e2c9bbca44c02efbd767a58a3f409bd05c",
+        "4439ce2e7212b355dfe05394490191e2c9bbca44c02efbd767a58a3f409bd05c"
+      ],
+      "final_raw_sha256": "4439ce2e7212b355dfe05394490191e2c9bbca44c02efbd767a58a3f409bd05c",
+      "final_action_sha256": "2593572b45fbccf14e8f456161784e8a453983e461225c3acfd92a1f2d603aaf",
+      "final_event_sha256": "8b9b2a21e9e6d6905efad8bc2bbbe0ca395721fcd855fc89d56ca43fb7028dcf",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 1.0,
+      "first_probe_reward": 1.0,
+      "first_probe_full_game_reused": true,
+      "final_winner": 1,
+      "first_probe_winner": 1,
+      "actor_move_elapsed_seconds": 47.514,
+      "wall_elapsed_seconds": 68.559,
+      "actor_call_latencies_seconds": [
+        6.084,
+        3.336,
+        3.116
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 4600,
+      "actor_completion_tokens_when_reported": 261,
+      "frozen_calls": 6,
+      "frozen_usage_reported_calls": 6,
+      "frozen_prompt_tokens_when_reported": 6523,
+      "frozen_completion_tokens_when_reported": 570,
+      "frozen_elapsed_seconds": 19.467
+    },
+    {
+      "task_id": "bmt_11a846c5197ab62256b2efca7c39cbea",
+      "trajectory_id": "traj_84063865dbeb4f919f769814771e1d65",
+      "state_id": 6,
+      "repeat_id": 1,
+      "scenario": "last1_stripes",
+      "state_sha256": "65e9eb5aed41d38f04f6fd915778da4fd9b8a6c4e10cc5efa061c1a6636cd667",
+      "probe_raw_sha256": [
+        "4439ce2e7212b355dfe05394490191e2c9bbca44c02efbd767a58a3f409bd05c",
+        "4439ce2e7212b355dfe05394490191e2c9bbca44c02efbd767a58a3f409bd05c"
+      ],
+      "final_raw_sha256": "4439ce2e7212b355dfe05394490191e2c9bbca44c02efbd767a58a3f409bd05c",
+      "final_action_sha256": "2593572b45fbccf14e8f456161784e8a453983e461225c3acfd92a1f2d603aaf",
+      "final_event_sha256": "8b9b2a21e9e6d6905efad8bc2bbbe0ca395721fcd855fc89d56ca43fb7028dcf",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 1.0,
+      "first_probe_reward": 1.0,
+      "first_probe_full_game_reused": true,
+      "final_winner": 1,
+      "first_probe_winner": 1,
+      "actor_move_elapsed_seconds": 42.638,
+      "wall_elapsed_seconds": 63.149,
+      "actor_call_latencies_seconds": [
+        3.03,
+        3.143,
+        3.443
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 4600,
+      "actor_completion_tokens_when_reported": 261,
+      "frozen_calls": 6,
+      "frozen_usage_reported_calls": 6,
+      "frozen_prompt_tokens_when_reported": 6523,
+      "frozen_completion_tokens_when_reported": 570,
+      "frozen_elapsed_seconds": 19.031
+    },
+    {
+      "task_id": "bmt_8470487a0d1c4d55e7669b5a9621b81c",
+      "trajectory_id": "traj_d3f053bc29914286848bf1d1c759a0dc",
+      "state_id": 7,
+      "repeat_id": 0,
+      "scenario": "last2_solids",
+      "state_sha256": "50e7e52b62e51c5a3cb5a1fe285a396ad9ec03766837d3d2d4aaba3ae2fa6312",
+      "probe_raw_sha256": [
+        "561fe8daebed55d5963f75f16bc1f4ae4ccb2e6d32b160c86695546fc5f9e212",
+        "b59b7d7af4b51eca15f76ee9fd69bfc2db14978b66b8bd035162896ee817566a"
+      ],
+      "final_raw_sha256": "2c1af35208811916915ca19c13d0a15147ccadb0ad457faeb6424dc84f32012c",
+      "final_action_sha256": "740a6e4ead2a1aa0b988f885fc6aa3ee96816049fe62281d86eba1ca904061a0",
+      "final_event_sha256": "217c49f49f985bb5afa1714a572fe4e5be2c7a1f45a3b763c41433faa37c894a",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 0.91,
+      "first_probe_reward": 0.01,
+      "first_probe_full_game_reused": false,
+      "final_winner": 0,
+      "first_probe_winner": 1,
+      "actor_move_elapsed_seconds": 55.909,
+      "wall_elapsed_seconds": 103.798,
+      "actor_call_latencies_seconds": [
+        3.147,
+        3.265,
+        3.164
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 5129,
+      "actor_completion_tokens_when_reported": 260,
+      "frozen_calls": 15,
+      "frozen_usage_reported_calls": 15,
+      "frozen_prompt_tokens_when_reported": 14527,
+      "frozen_completion_tokens_when_reported": 1373,
+      "frozen_elapsed_seconds": 45.559
+    },
+    {
+      "task_id": "bmt_d17dbe4ca27f3962cc10ab1ae581ffeb",
+      "trajectory_id": "traj_eb4685f013cc4bda98f595d898e46dbe",
+      "state_id": 7,
+      "repeat_id": 1,
+      "scenario": "last2_solids",
+      "state_sha256": "50e7e52b62e51c5a3cb5a1fe285a396ad9ec03766837d3d2d4aaba3ae2fa6312",
+      "probe_raw_sha256": [
+        "561fe8daebed55d5963f75f16bc1f4ae4ccb2e6d32b160c86695546fc5f9e212",
+        "b59b7d7af4b51eca15f76ee9fd69bfc2db14978b66b8bd035162896ee817566a"
+      ],
+      "final_raw_sha256": "2c1af35208811916915ca19c13d0a15147ccadb0ad457faeb6424dc84f32012c",
+      "final_action_sha256": "740a6e4ead2a1aa0b988f885fc6aa3ee96816049fe62281d86eba1ca904061a0",
+      "final_event_sha256": "217c49f49f985bb5afa1714a572fe4e5be2c7a1f45a3b763c41433faa37c894a",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 0.91,
+      "first_probe_reward": 0.01,
+      "first_probe_full_game_reused": false,
+      "final_winner": 0,
+      "first_probe_winner": 1,
+      "actor_move_elapsed_seconds": 37.812,
+      "wall_elapsed_seconds": 83.312,
+      "actor_call_latencies_seconds": [
+        3.008,
+        2.751,
+        3.187
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 5129,
+      "actor_completion_tokens_when_reported": 260,
+      "frozen_calls": 15,
+      "frozen_usage_reported_calls": 15,
+      "frozen_prompt_tokens_when_reported": 14527,
+      "frozen_completion_tokens_when_reported": 1373,
+      "frozen_elapsed_seconds": 44.156
+    },
+    {
+      "task_id": "bmt_ea925469aa1f2f3b199842395431fb76",
+      "trajectory_id": "traj_330bf93a781d4b6fb278e2c92927c1f5",
+      "state_id": 8,
+      "repeat_id": 0,
+      "scenario": "last2_stripes",
+      "state_sha256": "244746f653eb3973566c18e97e5a9815827028eab7310a6d1ac4dfae47de68c1",
+      "probe_raw_sha256": [
+        "5e16faa715d11a8df850fcc3167410d5e6c45a459c1bceee7a7e0bb90dfbcd5e",
+        "c4e6c4247f0fa4b29a90062a8ccfb1783464139779d3c1084e0bb85f854b5d6b"
+      ],
+      "final_raw_sha256": "f0ebbbed7132d3351e440e8af35eca1c375aa593c5f8292e7cb4b480f4ad4b4f",
+      "final_action_sha256": "5b29075653870494f28d880632f8aa39b87c03ddd3a608e714bfcea8056e2a32",
+      "final_event_sha256": "fe08a8f0411dc6e67c42d1c8e68e5820c41a831d1d49c43c6a7948380682c8f9",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 0.0,
+      "first_probe_reward": 0.0,
+      "first_probe_full_game_reused": false,
+      "final_winner": 0,
+      "first_probe_winner": 1,
+      "actor_move_elapsed_seconds": 48.96,
+      "wall_elapsed_seconds": 105.381,
+      "actor_call_latencies_seconds": [
+        6.064,
+        3.101,
+        3.194
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 5708,
+      "actor_completion_tokens_when_reported": 264,
+      "frozen_calls": 18,
+      "frozen_usage_reported_calls": 18,
+      "frozen_prompt_tokens_when_reported": 21141,
+      "frozen_completion_tokens_when_reported": 1632,
+      "frozen_elapsed_seconds": 55.52
+    },
+    {
+      "task_id": "bmt_5ddede7575175788539bbdc18c3965ef",
+      "trajectory_id": "traj_84758d6ceb15418d994c05ca797cabfa",
+      "state_id": 8,
+      "repeat_id": 1,
+      "scenario": "last2_stripes",
+      "state_sha256": "244746f653eb3973566c18e97e5a9815827028eab7310a6d1ac4dfae47de68c1",
+      "probe_raw_sha256": [
+        "433a3156dd3483b4218f8021bcc94e2635efc64e17ff047b1a91b2ea629ea25f",
+        "a0f60400f7a65e81cf0e54f5723e0ebcb2fa349f74acab769c7c85016ac56b53"
+      ],
+      "final_raw_sha256": "d41e7ba698a80f614c1f64f74c0aa66ad33da8c11a8646a6deb8712a63386a9a",
+      "final_action_sha256": "98a8e661a7d40fd769d998b11cb611bf2c79428da9af760c6bdcf57ccf579c95",
+      "final_event_sha256": "b9e050d41a17e13d2a4785fd95898695cecc2cb67a47c0b8393a0d50bbae658f",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 0.0,
+      "first_probe_reward": 0.0,
+      "first_probe_full_game_reused": false,
+      "final_winner": 1,
+      "first_probe_winner": 0,
+      "actor_move_elapsed_seconds": 49.427,
+      "wall_elapsed_seconds": 111.456,
+      "actor_call_latencies_seconds": [
+        6.128,
+        2.827,
+        3.111
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 5701,
+      "actor_completion_tokens_when_reported": 260,
+      "frozen_calls": 20,
+      "frozen_usage_reported_calls": 20,
+      "frozen_prompt_tokens_when_reported": 22746,
+      "frozen_completion_tokens_when_reported": 1776,
+      "frozen_elapsed_seconds": 61.386
+    },
+    {
+      "task_id": "bmt_a1c6337a60ce5f37c415b96fa1065498",
+      "trajectory_id": "traj_f6810723072840dab6be7e2128c4f40a",
+      "state_id": 9,
+      "repeat_id": 0,
+      "scenario": "bih_open",
+      "state_sha256": "656ef65837612f713bb135596dd9026d9186e9bc25800e031353bbc7ab7d92fa",
+      "probe_raw_sha256": [
+        "378ea4d48f3070e769375d8846ba244769fd5f1843a98651e054bed2bbae7374",
+        "e70a2eefb25c2009a151ec10b18c4a6b7615ebf6eb2a1847a25e198bb6be1b75"
+      ],
+      "final_raw_sha256": "378ea4d48f3070e769375d8846ba244769fd5f1843a98651e054bed2bbae7374",
+      "final_action_sha256": "a7a34cd02d7361d1b7e97fbc39466732fb4981228fd5ed5b564410a3448c7808",
+      "final_event_sha256": "978e43edbe30b0047a899248aa64afb3ec5be445368aee1c3e7308ac825d8630",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 0.01,
+      "first_probe_reward": 0.01,
+      "first_probe_full_game_reused": true,
+      "final_winner": 0,
+      "first_probe_winner": 0,
+      "actor_move_elapsed_seconds": 39.254,
+      "wall_elapsed_seconds": 131.698,
+      "actor_call_latencies_seconds": [
+        7.072,
+        4.249,
+        3.142
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 7195,
+      "actor_completion_tokens_when_reported": 345,
+      "frozen_calls": 30,
+      "frozen_usage_reported_calls": 30,
+      "frozen_prompt_tokens_when_reported": 34891,
+      "frozen_completion_tokens_when_reported": 2645,
+      "frozen_elapsed_seconds": 89.972
+    },
+    {
+      "task_id": "bmt_5623e5010ed0832cd417364d8b26088f",
+      "trajectory_id": "traj_7a19b781c7004d1cb8ebfe632bac94b8",
+      "state_id": 9,
+      "repeat_id": 1,
+      "scenario": "bih_open",
+      "state_sha256": "656ef65837612f713bb135596dd9026d9186e9bc25800e031353bbc7ab7d92fa",
+      "probe_raw_sha256": [
+        "378ea4d48f3070e769375d8846ba244769fd5f1843a98651e054bed2bbae7374",
+        "8bfc6342ff68d687792dc31db60964a29bc5060e188d8be8fbad13a7da48bd34"
+      ],
+      "final_raw_sha256": "f4bc5af371b3c588cc5a7f5540c2a4f4ba6d57ffa83b904590be08c490f87faf",
+      "final_action_sha256": "846820d692942c6d1e14d2f3fd0c338c1e0f40a83f470aafc0161ee2bb7141e5",
+      "final_event_sha256": "9bfc7fb5cfa497d0594a75260490207554fb8d5a28d0b7cba0f0becb319fabba",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 0.91,
+      "first_probe_reward": 0.01,
+      "first_probe_full_game_reused": false,
+      "final_winner": 1,
+      "first_probe_winner": 0,
+      "actor_move_elapsed_seconds": 38.356,
+      "wall_elapsed_seconds": 191.158,
+      "actor_call_latencies_seconds": [
+        7.079,
+        3.226,
+        3.106
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 7228,
+      "actor_completion_tokens_when_reported": 346,
+      "frozen_calls": 49,
+      "frozen_usage_reported_calls": 49,
+      "frozen_prompt_tokens_when_reported": 57628,
+      "frozen_completion_tokens_when_reported": 4283,
+      "frozen_elapsed_seconds": 150.327
+    },
+    {
+      "task_id": "bmt_6d81621b80e66b54d3a9e0e00d89997a",
+      "trajectory_id": "traj_e293bd37e7c244a0ad3c81b66bd4c08e",
+      "state_id": 10,
+      "repeat_id": 0,
+      "scenario": "bih_solids",
+      "state_sha256": "b837b5aaeca9085ab43c07de5772d26a504c3a35a9854f57e4bcaaf6acf893f6",
+      "probe_raw_sha256": [
+        "df7750aa403d77f8ed13379cb3674cb7f07a7e7deaf2009c2998f79cb660212b",
+        "93190c103e68effbc1b93c5b30c222cdab6e2a24253025f507cf4c93db48ee3f"
+      ],
+      "final_raw_sha256": "33c10c9d07a4b3a7a83a0a2d1262af93f6b9fb7cc77be93812b4cefd9b9de028",
+      "final_action_sha256": "7a9f0e8ce041b6bd11036fe421ec6ce060487cab089091a0eece3a8b67145f83",
+      "final_event_sha256": "88004cf46654cc82ad679abba1986bcec78936db6c70a0a71e659773b408c7eb",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 0.01,
+      "first_probe_reward": 0.01,
+      "first_probe_full_game_reused": false,
+      "final_winner": 1,
+      "first_probe_winner": 1,
+      "actor_move_elapsed_seconds": 59.725,
+      "wall_elapsed_seconds": 177.112,
+      "actor_call_latencies_seconds": [
+        3.192,
+        2.989,
+        3.213
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 6357,
+      "actor_completion_tokens_when_reported": 341,
+      "frozen_calls": 36,
+      "frozen_usage_reported_calls": 36,
+      "frozen_prompt_tokens_when_reported": 41848,
+      "frozen_completion_tokens_when_reported": 3251,
+      "frozen_elapsed_seconds": 112.952
+    },
+    {
+      "task_id": "bmt_a306b3d41a3940e9fcb4f9c858b5b227",
+      "trajectory_id": "traj_374025cf010149d181cc98b07c5a416d",
+      "state_id": 10,
+      "repeat_id": 1,
+      "scenario": "bih_solids",
+      "state_sha256": "b837b5aaeca9085ab43c07de5772d26a504c3a35a9854f57e4bcaaf6acf893f6",
+      "probe_raw_sha256": [
+        "48bd0ac5c1bc3db152d788cacec4a8e5cad9f038e3c8ccf2a2dbff3a63f8c3bc",
+        "e54cd97ddd1d1c876264abb2ac74bdc0c03a11c85bbd7193cd5cc6aa472f6483"
+      ],
+      "final_raw_sha256": "239301126241671da3db55fb54bf99cbcf47db1735d7e4643717fe535a708a55",
+      "final_action_sha256": "e799121c9b73d59e2d0326adc9c796778220acf4566126bacfae0a5314478397",
+      "final_event_sha256": "293c7d83774ff49b9e222ad996299e7f532a94b281d6f28a55249a348a63ab9f",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 0.91,
+      "first_probe_reward": 0.91,
+      "first_probe_full_game_reused": false,
+      "final_winner": 0,
+      "first_probe_winner": 0,
+      "actor_move_elapsed_seconds": 37.029,
+      "wall_elapsed_seconds": 115.377,
+      "actor_call_latencies_seconds": [
+        3.065,
+        3.713,
+        4.133
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 6355,
+      "actor_completion_tokens_when_reported": 339,
+      "frozen_calls": 25,
+      "frozen_usage_reported_calls": 25,
+      "frozen_prompt_tokens_when_reported": 28626,
+      "frozen_completion_tokens_when_reported": 2176,
+      "frozen_elapsed_seconds": 75.668
+    },
+    {
+      "task_id": "bmt_4febe7335da996800f734eb5f1f3257e",
+      "trajectory_id": "traj_0e9f6b45d34a497e85e984f5fb39f604",
+      "state_id": 11,
+      "repeat_id": 0,
+      "scenario": "bih_stripes",
+      "state_sha256": "cc5bd2d3cf8a732830631c5ac491fe6794df92ee667fcec6763eba1c1b997cb0",
+      "probe_raw_sha256": [
+        "7b2b5d6776d0816cc86d95a20ebdcef4d84c209da38ffa6441b756fbc53f77f8",
+        "cbc0ad4e9a637b169f6e57996e28facde269c72580b274c156849da0a5d5f4d4"
+      ],
+      "final_raw_sha256": "7b2b5d6776d0816cc86d95a20ebdcef4d84c209da38ffa6441b756fbc53f77f8",
+      "final_action_sha256": "59847d69494ffd1b74478f8701233b576143b864dac3c4bee9744f6d5227211c",
+      "final_event_sha256": "03548526c9b490f1339ec8f53c7dd5427d901a0d4d44be0cec65cc0cef401086",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 1.0,
+      "first_probe_reward": 1.0,
+      "first_probe_full_game_reused": true,
+      "final_winner": 0,
+      "first_probe_winner": 0,
+      "actor_move_elapsed_seconds": 47.71,
+      "wall_elapsed_seconds": 53.979,
+      "actor_call_latencies_seconds": [
+        7.11,
+        4.414,
+        2.697
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 5961,
+      "actor_completion_tokens_when_reported": 349,
+      "frozen_calls": 2,
+      "frozen_usage_reported_calls": 2,
+      "frozen_prompt_tokens_when_reported": 2394,
+      "frozen_completion_tokens_when_reported": 172,
+      "frozen_elapsed_seconds": 5.376
+    },
+    {
+      "task_id": "bmt_1d6ac25a9f43f2b7a93f45dd385ba0cf",
+      "trajectory_id": "traj_95bf948d36b64542a750fa3ecc5f1b82",
+      "state_id": 11,
+      "repeat_id": 1,
+      "scenario": "bih_stripes",
+      "state_sha256": "cc5bd2d3cf8a732830631c5ac491fe6794df92ee667fcec6763eba1c1b997cb0",
+      "probe_raw_sha256": [
+        "4a469230538f70ac3f44fbf0636c9e1ecc39ed84220421f5a7ef422aee99e3d5",
+        "7dce0b2187576266a2af6623b053db672cb4a6c6875d5a572b53cc3bc6fb88d4"
+      ],
+      "final_raw_sha256": "4a469230538f70ac3f44fbf0636c9e1ecc39ed84220421f5a7ef422aee99e3d5",
+      "final_action_sha256": "d6ae41eab53a38188a1b3e3368605d7b71b7d411a88cdf78654c21a0bfd14a1e",
+      "final_event_sha256": "53209b41f518e51b8cd3f24048822adc36d846a43f29ca902d669a93c9237c46",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 1.0,
+      "first_probe_reward": 1.0,
+      "first_probe_full_game_reused": true,
+      "final_winner": 0,
+      "first_probe_winner": 0,
+      "actor_move_elapsed_seconds": 48.569,
+      "wall_elapsed_seconds": 55.842,
+      "actor_call_latencies_seconds": [
+        6.092,
+        3.219,
+        3.784
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 5959,
+      "actor_completion_tokens_when_reported": 347,
+      "frozen_calls": 2,
+      "frozen_usage_reported_calls": 2,
+      "frozen_prompt_tokens_when_reported": 2394,
+      "frozen_completion_tokens_when_reported": 172,
+      "frozen_elapsed_seconds": 6.315
+    },
+    {
+      "task_id": "bmt_fd204d2d1ccd05487fa477bcba25f4e4",
+      "trajectory_id": "traj_2f427e96ea724fa59e01cd277bf82e0e",
+      "state_id": 12,
+      "repeat_id": 0,
+      "scenario": "hard_no_clear",
+      "state_sha256": "1c842972cf98fc4f4f4299847b9c4e83ce5a2e981e2e098e6a41eb600a629aed",
+      "probe_raw_sha256": [
+        "2054649e5f60c5889e358d5938c03d23b6fc0db3cbc152cbe5ed92dcbd2d49c4",
+        "b80fb56b5649f3e31669b09a51134463b044cebb5c1ca28a7ee315c73263d853"
+      ],
+      "final_raw_sha256": "ebf479aa7e71f341918d53d907783631c8f8ca0e85d2b42dd51b45c348af6ce9",
+      "final_action_sha256": "f0c933701ef18f49d68eaa1fbba124ed0bef114fbfcefbccb502280894117ac1",
+      "final_event_sha256": "bdb56899af6ca9d8ec9139d7f9078c30f78df272595953fc0f5624dd75e71300",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 0.0,
+      "first_probe_reward": 0.0,
+      "first_probe_full_game_reused": false,
+      "final_winner": 0,
+      "first_probe_winner": 0,
+      "actor_move_elapsed_seconds": 47.756,
+      "wall_elapsed_seconds": 164.649,
+      "actor_call_latencies_seconds": [
+        6.113,
+        4.193,
+        3.107
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 6108,
+      "actor_completion_tokens_when_reported": 267,
+      "frozen_calls": 38,
+      "frozen_usage_reported_calls": 38,
+      "frozen_prompt_tokens_when_reported": 45304,
+      "frozen_completion_tokens_when_reported": 3555,
+      "frozen_elapsed_seconds": 115.518
+    },
+    {
+      "task_id": "bmt_30c41a6e108593277e78fec523dbfae4",
+      "trajectory_id": "traj_c4669c38a27b42ad953d7c4c2a3cfb4e",
+      "state_id": 12,
+      "repeat_id": 1,
+      "scenario": "hard_no_clear",
+      "state_sha256": "1c842972cf98fc4f4f4299847b9c4e83ce5a2e981e2e098e6a41eb600a629aed",
+      "probe_raw_sha256": [
+        "d7ed324d7554d7c5984735d45c411f5dbf40846b0a4f8c32ad2955afece1ae61",
+        "ec26ae45a82aca568f8df566276a5b9232a50c6d324ee9efab12ed6bc4beec6b"
+      ],
+      "final_raw_sha256": "ec26ae45a82aca568f8df566276a5b9232a50c6d324ee9efab12ed6bc4beec6b",
+      "final_action_sha256": "f4c8bb92a404680d6e8229806390f6de42eb8050ea6108c9aab83272c14221e9",
+      "final_event_sha256": "eb8fde73166384e5993248e0f23a4a463e49e281ef5de5af386ffbdd59ae91f9",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 1.0,
+      "first_probe_reward": 0.0,
+      "first_probe_full_game_reused": false,
+      "final_winner": 0,
+      "first_probe_winner": 0,
+      "actor_move_elapsed_seconds": 48.368,
+      "wall_elapsed_seconds": 146.129,
+      "actor_call_latencies_seconds": [
+        4.094,
+        4.119,
+        3.11
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 6134,
+      "actor_completion_tokens_when_reported": 272,
+      "frozen_calls": 31,
+      "frozen_usage_reported_calls": 31,
+      "frozen_prompt_tokens_when_reported": 37601,
+      "frozen_completion_tokens_when_reported": 2869,
+      "frozen_elapsed_seconds": 95.571
+    },
+    {
+      "task_id": "bmt_0758a0342af4c5b27a647e7c4ef9bf3e",
+      "trajectory_id": "traj_8deedb522b784392a993b31c0ecf6cb3",
+      "state_id": 13,
+      "repeat_id": 0,
+      "scenario": "hard_cut",
+      "state_sha256": "6c7970d70df351ad41fe18f1cceedffc7c7e8215478b355690fa8bb8dbd10879",
+      "probe_raw_sha256": [
+        "b7f9c05f34d07b2116b2de558b830c57881c80a7a5f254587e0f0a9fa62cd97c",
+        "7eb561cdcb0a1cce680a67c50cc297faab985cf9f2da89c68b21ca91571776bb"
+      ],
+      "final_raw_sha256": "7eb561cdcb0a1cce680a67c50cc297faab985cf9f2da89c68b21ca91571776bb",
+      "final_action_sha256": "49c9807acb588be457fcc0f085f14312e766165fa9e427033e8541612bed87dd",
+      "final_event_sha256": "4c8d7a5cfde7c959927e41174a4382f3e3f4fd33749c4abee26582cbc7bb7c63",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 1.0,
+      "first_probe_reward": 0.01,
+      "first_probe_full_game_reused": false,
+      "final_winner": 1,
+      "first_probe_winner": 0,
+      "actor_move_elapsed_seconds": 43.68,
+      "wall_elapsed_seconds": 117.506,
+      "actor_call_latencies_seconds": [
+        3.34,
+        3.083,
+        3.102
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 6087,
+      "actor_completion_tokens_when_reported": 265,
+      "frozen_calls": 24,
+      "frozen_usage_reported_calls": 24,
+      "frozen_prompt_tokens_when_reported": 28573,
+      "frozen_completion_tokens_when_reported": 2184,
+      "frozen_elapsed_seconds": 71.393
+    },
+    {
+      "task_id": "bmt_3656ea1c00d8656671df3954fa1937fa",
+      "trajectory_id": "traj_98f7a7cb04be4f79be9a0df3808ac87e",
+      "state_id": 13,
+      "repeat_id": 1,
+      "scenario": "hard_cut",
+      "state_sha256": "6c7970d70df351ad41fe18f1cceedffc7c7e8215478b355690fa8bb8dbd10879",
+      "probe_raw_sha256": [
+        "b7f9c05f34d07b2116b2de558b830c57881c80a7a5f254587e0f0a9fa62cd97c",
+        "7eb561cdcb0a1cce680a67c50cc297faab985cf9f2da89c68b21ca91571776bb"
+      ],
+      "final_raw_sha256": "7eb561cdcb0a1cce680a67c50cc297faab985cf9f2da89c68b21ca91571776bb",
+      "final_action_sha256": "49c9807acb588be457fcc0f085f14312e766165fa9e427033e8541612bed87dd",
+      "final_event_sha256": "4c8d7a5cfde7c959927e41174a4382f3e3f4fd33749c4abee26582cbc7bb7c63",
+      "probe_valid": [
+        true,
+        true
+      ],
+      "final_valid": true,
+      "final_reward": 1.0,
+      "first_probe_reward": 0.01,
+      "first_probe_full_game_reused": false,
+      "final_winner": 1,
+      "first_probe_winner": 0,
+      "actor_move_elapsed_seconds": 44.022,
+      "wall_elapsed_seconds": 116.853,
+      "actor_call_latencies_seconds": [
+        3.109,
+        3.502,
+        3.259
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 6087,
+      "actor_completion_tokens_when_reported": 265,
+      "frozen_calls": 24,
+      "frozen_usage_reported_calls": 24,
+      "frozen_prompt_tokens_when_reported": 28573,
+      "frozen_completion_tokens_when_reported": 2184,
+      "frozen_elapsed_seconds": 70.732
+    },
+    {
+      "task_id": "bmt_107e0927b544f97efc6269ad78589e32",
+      "trajectory_id": "traj_7f6907602a8a43538eba3de9da7d072d",
+      "state_id": 14,
+      "repeat_id": 0,
+      "scenario": "break",
+      "state_sha256": "6825cd01fedf7d1e298f7f9d9637de85a5fb54fa3444014fd0f41083a472b54f",
+      "probe_raw_sha256": [
+        "e6bc62ba7c6254d46f80fd428d367e6aeae1cd60e1433477de08b874277a2e6b",
+        "97db1b516f51fbe398edacee78ab799c45ce8374c7532c89c0f7ea5b1aee7ef9"
+      ],
+      "final_raw_sha256": "8bd0e60f02de399a6cd6670a5994f6df716c1ccabc9ae9a21b283b9e56c11d1b",
+      "final_action_sha256": "7e176a827e7bab9f9a7668f4b429a4df8fa58a2480986a5ccaa6bad94d97ed32",
+      "final_event_sha256": "ef97dd5e8a0e91291bcf69272f930a9d388d65a5a97807c92af92d09487a0695",
+      "probe_valid": [
+        true,
+        false
+      ],
+      "final_valid": true,
+      "final_reward": 0.0,
+      "first_probe_reward": 0.02,
+      "first_probe_full_game_reused": false,
+      "final_winner": 1,
+      "first_probe_winner": 1,
+      "actor_move_elapsed_seconds": 47.636,
+      "wall_elapsed_seconds": 153.465,
+      "actor_call_latencies_seconds": [
+        3.068,
+        2.712,
+        3.152
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 4501,
+      "actor_completion_tokens_when_reported": 254,
+      "frozen_calls": 34,
+      "frozen_usage_reported_calls": 34,
+      "frozen_prompt_tokens_when_reported": 40710,
+      "frozen_completion_tokens_when_reported": 3014,
+      "frozen_elapsed_seconds": 104.473
+    },
+    {
+      "task_id": "bmt_6d5297cb91f02fe9a1be67bc3063599d",
+      "trajectory_id": "traj_78252465127240e78a4f9784ee2b65f4",
+      "state_id": 14,
+      "repeat_id": 1,
+      "scenario": "break",
+      "state_sha256": "6825cd01fedf7d1e298f7f9d9637de85a5fb54fa3444014fd0f41083a472b54f",
+      "probe_raw_sha256": [
+        "e6bc62ba7c6254d46f80fd428d367e6aeae1cd60e1433477de08b874277a2e6b",
+        "97db1b516f51fbe398edacee78ab799c45ce8374c7532c89c0f7ea5b1aee7ef9"
+      ],
+      "final_raw_sha256": "5994a90b49d7f2dd5a3a8ceae4db68d5079d998f689a8499ba6f76ff3c3af941",
+      "final_action_sha256": "0ed458486be4c827acdd8a227ec744956ee63f0cb1e0dc40252f8d20d5e9c890",
+      "final_event_sha256": "c45705e680f846a04f6c2fcc9ccd96addaa7dcac4ff285d9ec3adc21dac20706",
+      "probe_valid": [
+        true,
+        false
+      ],
+      "final_valid": true,
+      "final_reward": 0.02,
+      "first_probe_reward": 0.02,
+      "first_probe_full_game_reused": false,
+      "final_winner": 1,
+      "first_probe_winner": 1,
+      "actor_move_elapsed_seconds": 37.27,
+      "wall_elapsed_seconds": 121.924,
+      "actor_call_latencies_seconds": [
+        3.663,
+        3.137,
+        3.136
+      ],
+      "actor_usage_reported_calls": 3,
+      "actor_prompt_tokens_when_reported": 4501,
+      "actor_completion_tokens_when_reported": 256,
+      "frozen_calls": 28,
+      "frozen_usage_reported_calls": 28,
+      "frozen_prompt_tokens_when_reported": 34128,
+      "frozen_completion_tokens_when_reported": 2524,
+      "frozen_elapsed_seconds": 83.332
+    }
+  ]
+}

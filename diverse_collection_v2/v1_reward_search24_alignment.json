@@ -1,0 +1,307 @@
+{
+  "summary": {
+    "safety": {
+      "reward_agrees_with_winner": 3,
+      "reward_disagrees_with_winner": 3,
+      "reward_tied_winner_differs": 0,
+      "same_winner": 10
+    },
+    "position": {
+      "reward_agrees_with_winner": 4,
+      "reward_disagrees_with_winner": 6,
+      "reward_tied_winner_differs": 0,
+      "same_winner": 6
+    }
+  },
+  "rows": [
+    {
+      "split": "train",
+      "task_id": 1,
+      "scenario": "safety",
+      "v1_witness_reward": 0.94,
+      "v1_counterfactual_reward": 0.1,
+      "v1_comparison": "same_winner",
+      "v2_comparison": "same_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 2,
+      "scenario": "position",
+      "v1_witness_reward": 0.94,
+      "v1_counterfactual_reward": 0.6,
+      "v1_comparison": "reward_disagrees_with_winner",
+      "v2_comparison": "reward_disagrees_with_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 4,
+      "scenario": "safety",
+      "v1_witness_reward": 0.894852,
+      "v1_counterfactual_reward": 0.904701,
+      "v1_comparison": "reward_disagrees_with_winner",
+      "v2_comparison": "reward_disagrees_with_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 5,
+      "scenario": "position",
+      "v1_witness_reward": 0.857478,
+      "v1_counterfactual_reward": 0.6,
+      "v1_comparison": "reward_disagrees_with_winner",
+      "v2_comparison": "reward_disagrees_with_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 7,
+      "scenario": "safety",
+      "v1_witness_reward": 0.913262,
+      "v1_counterfactual_reward": 0.938735,
+      "v1_comparison": "same_winner",
+      "v2_comparison": "same_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 8,
+      "scenario": "position",
+      "v1_witness_reward": 0.854419,
+      "v1_counterfactual_reward": 0.6,
+      "v1_comparison": "reward_disagrees_with_winner",
+      "v2_comparison": "reward_disagrees_with_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 10,
+      "scenario": "safety",
+      "v1_witness_reward": 0.881544,
+      "v1_counterfactual_reward": 0.0,
+      "v1_comparison": "same_winner",
+      "v2_comparison": "same_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 11,
+      "scenario": "position",
+      "v1_witness_reward": 0.887582,
+      "v1_counterfactual_reward": 0.6,
+      "v1_comparison": "reward_disagrees_with_winner",
+      "v2_comparison": "reward_disagrees_with_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 13,
+      "scenario": "safety",
+      "v1_witness_reward": 0.8764,
+      "v1_counterfactual_reward": 0.0,
+      "v1_comparison": "same_winner",
+      "v2_comparison": "same_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 14,
+      "scenario": "position",
+      "v1_witness_reward": 0.86128,
+      "v1_counterfactual_reward": 0.6,
+      "v1_comparison": "reward_agrees_with_winner",
+      "v2_comparison": "reward_agrees_with_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 16,
+      "scenario": "safety",
+      "v1_witness_reward": 0.890884,
+      "v1_counterfactual_reward": 0.0,
+      "v1_comparison": "same_winner",
+      "v2_comparison": "same_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 17,
+      "scenario": "position",
+      "v1_witness_reward": 0.858035,
+      "v1_counterfactual_reward": 0.6,
+      "v1_comparison": "same_winner",
+      "v2_comparison": "same_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 19,
+      "scenario": "safety",
+      "v1_witness_reward": 0.891291,
+      "v1_counterfactual_reward": 0.932382,
+      "v1_comparison": "reward_agrees_with_winner",
+      "v2_comparison": "reward_agrees_with_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 20,
+      "scenario": "position",
+      "v1_witness_reward": 0.855957,
+      "v1_counterfactual_reward": 0.6,
+      "v1_comparison": "reward_agrees_with_winner",
+      "v2_comparison": "reward_agrees_with_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 22,
+      "scenario": "safety",
+      "v1_witness_reward": 0.893371,
+      "v1_counterfactual_reward": 0.1,
+      "v1_comparison": "same_winner",
+      "v2_comparison": "same_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 23,
+      "scenario": "position",
+      "v1_witness_reward": 0.886625,
+      "v1_counterfactual_reward": 0.6,
+      "v1_comparison": "same_winner",
+      "v2_comparison": "same_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 25,
+      "scenario": "safety",
+      "v1_witness_reward": 0.932701,
+      "v1_counterfactual_reward": 0.934279,
+      "v1_comparison": "reward_agrees_with_winner",
+      "v2_comparison": "reward_agrees_with_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 26,
+      "scenario": "position",
+      "v1_witness_reward": 0.870247,
+      "v1_counterfactual_reward": 0.6,
+      "v1_comparison": "same_winner",
+      "v2_comparison": "same_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 28,
+      "scenario": "safety",
+      "v1_witness_reward": 0.89165,
+      "v1_counterfactual_reward": 0.90932,
+      "v1_comparison": "same_winner",
+      "v2_comparison": "same_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 29,
+      "scenario": "position",
+      "v1_witness_reward": 0.880802,
+      "v1_counterfactual_reward": 0.6,
+      "v1_comparison": "same_winner",
+      "v2_comparison": "same_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 31,
+      "scenario": "safety",
+      "v1_witness_reward": 0.94,
+      "v1_counterfactual_reward": 0.1,
+      "v1_comparison": "same_winner",
+      "v2_comparison": "same_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 32,
+      "scenario": "position",
+      "v1_witness_reward": 0.853925,
+      "v1_counterfactual_reward": 0.6,
+      "v1_comparison": "reward_disagrees_with_winner",
+      "v2_comparison": "reward_disagrees_with_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 34,
+      "scenario": "safety",
+      "v1_witness_reward": 0.897781,
+      "v1_counterfactual_reward": 0.0,
+      "v1_comparison": "reward_agrees_with_winner",
+      "v2_comparison": "reward_agrees_with_winner"
+    },
+    {
+      "split": "train",
+      "task_id": 35,
+      "scenario": "position",
+      "v1_witness_reward": 0.923596,
+      "v1_counterfactual_reward": 0.6,
+      "v1_comparison": "reward_disagrees_with_winner",
+      "v2_comparison": "reward_disagrees_with_winner"
+    },
+    {
+      "split": "test",
+      "task_id": 1,
+      "scenario": "safety",
+      "v1_witness_reward": 0.882665,
+      "v1_counterfactual_reward": 0.1,
+      "v1_comparison": "same_winner",
+      "v2_comparison": "same_winner"
+    },
+    {
+      "split": "test",
+      "task_id": 2,
+      "scenario": "position",
+      "v1_witness_reward": 0.892776,
+      "v1_counterfactual_reward": 0.6,
+      "v1_comparison": "reward_agrees_with_winner",
+      "v2_comparison": "reward_agrees_with_winner"
+    },
+    {
+      "split": "test",
+      "task_id": 4,
+      "scenario": "safety",
+      "v1_witness_reward": 0.920827,
+      "v1_counterfactual_reward": 0.923094,
+      "v1_comparison": "reward_disagrees_with_winner",
+      "v2_comparison": "reward_disagrees_with_winner"
+    },
+    {
+      "split": "test",
+      "task_id": 5,
+      "scenario": "position",
+      "v1_witness_reward": 0.853292,
+      "v1_counterfactual_reward": 0.6,
+      "v1_comparison": "reward_agrees_with_winner",
+      "v2_comparison": "reward_agrees_with_winner"
+    },
+    {
+      "split": "test",
+      "task_id": 7,
+      "scenario": "safety",
+      "v1_witness_reward": 0.90185,
+      "v1_counterfactual_reward": 0.0,
+      "v1_comparison": "same_winner",
+      "v2_comparison": "same_winner"
+    },
+    {
+      "split": "test",
+      "task_id": 8,
+      "scenario": "position",
+      "v1_witness_reward": 0.887852,
+      "v1_counterfactual_reward": 0.6,
+      "v1_comparison": "same_winner",
+      "v2_comparison": "same_winner"
+    },
+    {
+      "split": "test",
+      "task_id": 10,
+      "scenario": "safety",
+      "v1_witness_reward": 0.913686,
+      "v1_counterfactual_reward": 0.0,
+      "v1_comparison": "reward_disagrees_with_winner",
+      "v2_comparison": "reward_disagrees_with_winner"
+    },
+    {
+      "split": "test",
+      "task_id": 11,
+      "scenario": "position",
+      "v1_witness_reward": 0.855627,
+      "v1_counterfactual_reward": 0.6,
+      "v1_comparison": "same_winner",
+      "v2_comparison": "same_winner"
+    }
+  ],
+  "same_full_game_report": "game_alignment_search24_report.json"
+}

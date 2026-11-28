@@ -1,0 +1,112 @@
+{
+  "operations": {
+    "4830c2b0bace730bdad6e2c432f1a9537555b8e393f1f272548228e58fcf9f3d": {
+      "idempotency_key": "fd432040-3247-5255-9d0b-32aaf9270d95",
+      "request": {
+        "bench_id": "bm_26100f4b1527458187c01baa3902b6a9",
+        "checkpoint_id": "cpt_da082c1f-1f08-4f9b-9790-4f4a1e67a009",
+        "kind": "eval",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "project": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "role": "candidate",
+        "selected_candidate_checkpoint_id": "cpt_da082c1f-1f08-4f9b-9790-4f4a1e67a009",
+        "task_count": 200,
+        "task_split": "test"
+      },
+      "run_id": "evr_a953f3558e654306a56d46b5eec30127"
+    },
+    "6142d677230d0093b7bff9356f10cdf6b89654e1362177171c27e754b42813b4": {
+      "diagnostic_id": "bmd_04a553b872b34a36acff2eb4aeeadce7",
+      "idempotency_key": "32941785-98c5-55ba-8ead-7076448f2760",
+      "request": {
+        "episode_id": 0,
+        "kind": "diagnostic",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "runtime_digest": "9f553c26b347226300178124549470a958d4e2da69b26f2a3f2de6e6dbc38f94",
+        "seat": 0
+      },
+      "submitted": true
+    },
+    "68e0f29e8f35edb8731a1ba9e18c3b4c553136cdbfd98ec5cf5569993245e918": {
+      "diagnostic_id": "bmd_5efd59fbccda4a339919ad693688d47a",
+      "idempotency_key": "d21baa54-6069-5f69-8b06-41940abeef70",
+      "request": {
+        "episode_id": 1,
+        "kind": "diagnostic",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "runtime_digest": "9f553c26b347226300178124549470a958d4e2da69b26f2a3f2de6e6dbc38f94",
+        "seat": 1
+      },
+      "submitted": true
+    },
+    "8b095135df6c52b85454e10e26c7ae817853756340833966ef8d6f5d9f68e096": {
+      "idempotency_key": "0111720b-2fbe-528e-ac0c-d9e9a0e81149",
+      "request": {
+        "bench_id": "bm_26100f4b1527458187c01baa3902b6a9",
+        "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+        "kind": "eval",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "project": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "role": "baseline",
+        "selected_candidate_checkpoint_id": "cpt_da082c1f-1f08-4f9b-9790-4f4a1e67a009",
+        "task_count": 200,
+        "task_split": "test"
+      },
+      "run_id": "evr_fe3e7d03112249c39d9887a9474916e1"
+    },
+    "b3582c08b8b644778910fca2028345521860afd9c9093dabdd1f0c38051a39ce": {
+      "bench_id": "bm_26100f4b1527458187c01baa3902b6a9",
+      "idempotency_key": "1f78f85c-9528-5783-aabd-e576b6108801",
+      "operation_id": "iop_5eea61679bc352be9c02ce017b7bbeb3",
+      "request": {
+        "kind": "upload",
+        "opponent_deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+        "project": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "runtime_digest": "9f553c26b347226300178124549470a958d4e2da69b26f2a3f2de6e6dbc38f94",
+        "spec_name": "eight-ball-final-holdout-v10",
+        "test_games": 200
+      }
+    }
+  },
+  "selection": {
+    "bench_id": "bm_26100f4b1527458187c01baa3902b6a9",
+    "checkpoint_id": "cpt_da082c1f-1f08-4f9b-9790-4f4a1e67a009",
+    "runtime_digest": "9f553c26b347226300178124549470a958d4e2da69b26f2a3f2de6e6dbc38f94",
+    "training_id": "trn_8926f7ec50144e02932b402d21edb59b"
+  },
+  "specs": {
+    "9f553c26b347226300178124549470a958d4e2da69b26f2a3f2de6e6dbc38f94": "bm_26100f4b1527458187c01baa3902b6a9"
+  }
+}

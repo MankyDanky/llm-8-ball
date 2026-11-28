@@ -1,0 +1,118 @@
+{
+  "training_run_id": "trn_315602968da747ada47f4893276da893",
+  "steps_completed": 5,
+  "nominal_rollouts": 40,
+  "attempted_rollouts": 101,
+  "native_env_done_rollouts": 101,
+  "validation_rounds": [
+    {
+      "step": 0,
+      "native_games": 15,
+      "reward_mean": 0.40599999999999997
+    },
+    {
+      "step": 5,
+      "native_games": 15,
+      "reward_mean": 0.23600000000000004
+    }
+  ],
+  "group_signal": {
+    "used_nonflat_groups": 10,
+    "completed_groups": 27,
+    "flat_groups": 16,
+    "used_fraction": 0.3704,
+    "passed": true,
+    "criteria": {
+      "at_least_two_used_groups_per_update_on_average": true,
+      "at_least_three_sampling_windows_with_used_groups": true,
+      "at_least_20_percent_groups_used": true
+    }
+  },
+  "step_rows": [
+    {
+      "step": 0,
+      "attempted": 38,
+      "native_env_done": 38,
+      "reward_mean": 0.363158,
+      "distinct_rewards": 5,
+      "group_size": 4,
+      "groups": 10,
+      "completed_groups": 10,
+      "flat_groups": 7,
+      "used_nonflat_groups": 3,
+      "discarded_nonflat_groups": 0,
+      "pending_nonflat_groups": 0,
+      "termination_reasons": {
+        "ENV_DONE": 38
+      }
+    },
+    {
+      "step": 1,
+      "attempted": 26,
+      "native_env_done": 26,
+      "reward_mean": 0.466154,
+      "distinct_rewards": 6,
+      "group_size": 4,
+      "groups": 7,
+      "completed_groups": 7,
+      "flat_groups": 4,
+      "used_nonflat_groups": 3,
+      "discarded_nonflat_groups": 0,
+      "pending_nonflat_groups": 0,
+      "termination_reasons": {
+        "ENV_DONE": 26
+      }
+    },
+    {
+      "step": 2,
+      "attempted": 8,
+      "native_env_done": 8,
+      "reward_mean": 0.3125,
+      "distinct_rewards": 3,
+      "group_size": 4,
+      "groups": 2,
+      "completed_groups": 2,
+      "flat_groups": 1,
+      "used_nonflat_groups": 1,
+      "discarded_nonflat_groups": 0,
+      "pending_nonflat_groups": 0,
+      "termination_reasons": {
+        "ENV_DONE": 8
+      }
+    },
+    {
+      "step": 3,
+      "attempted": 16,
+      "native_env_done": 16,
+      "reward_mean": 0.638125,
+      "distinct_rewards": 4,
+      "group_size": 4,
+      "groups": 4,
+      "completed_groups": 4,
+      "flat_groups": 1,
+      "used_nonflat_groups": 3,
+      "discarded_nonflat_groups": 0,
+      "pending_nonflat_groups": 0,
+      "termination_reasons": {
+        "ENV_DONE": 16
+      }
+    },
+    {
+      "step": 4,
+      "attempted": 13,
+      "native_env_done": 13,
+      "reward_mean": 0.653846,
+      "distinct_rewards": 2,
+      "group_size": 4,
+      "groups": 4,
+      "completed_groups": 4,
+      "flat_groups": 3,
+      "used_nonflat_groups": 0,
+      "discarded_nonflat_groups": 1,
+      "pending_nonflat_groups": 0,
+      "termination_reasons": {
+        "ENV_DONE": 13
+      }
+    }
+  ]
+}

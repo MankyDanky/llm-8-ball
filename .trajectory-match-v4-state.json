@@ -1,0 +1,11 @@
+{
+  "deployment_id": "dpy_985a08d1b4364e8a88cc9fe3659bc532",
+  "bench_id": "bm_c917571215574488a4bb045bbeabd42f",
+  "bench_deployment_id": "dpy_985a08d1b4364e8a88cc9fe3659bc532",
+  "diagnostic_ids": {
+    "0": "bmd_0e1f914741ae4eeda27f59627b437078",
+    "1": "bmd_d359ed3fb30043edb755997b354822dc"
+  },
+  "claude_eval_id": "evr_d86da488fdcd453885bcfd8b2f8141a8",
+  "gpt_eval_id": "evr_e8a54e1a4d284f9aaee580436fd3c48a"
+}

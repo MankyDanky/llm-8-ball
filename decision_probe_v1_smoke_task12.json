@@ -1,0 +1,481 @@
+{
+  "version": "decision-probe-v1-calibration",
+  "deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+  "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+  "probe_count": 2,
+  "managed_eval_native_grade": false,
+  "grade_source": "local_guarded_v11_replay_with_pinned_step49",
+  "calibration_only_first_probe_full_game_grade": true,
+  "summary": {
+    "cases": 1,
+    "final_valid": 1,
+    "final_env_done": 1,
+    "first_probe_valid": 1,
+    "mean_first_probe_reward": 0.0,
+    "mean_final_reward": 0.0,
+    "mean_final_minus_first": 0.0,
+    "per_state_final_reward_span": {
+      "12": 0.0
+    },
+    "per_state_unique_valid_final_actions": {
+      "12": 1
+    },
+    "per_state_valid_action_reward_span": {
+      "12": 0.0
+    },
+    "states_with_material_final_span_0_02": 0,
+    "p95_actor_move_elapsed_seconds": 18.6,
+    "p95_actor_call_latency_seconds": 4.397,
+    "p95_frozen_call_latency_seconds": 3.365,
+    "actor_calls": 3,
+    "frozen_calls": 25,
+    "reported_prompt_tokens": 36614,
+    "reported_completion_tokens": 2616
+  },
+  "cases": [
+    {
+      "state_sha256": "1c842972cf98fc4f4f4299847b9c4e83ce5a2e981e2e098e6a41eb600a629aed",
+      "probe_count": 2,
+      "probes": [
+        {
+          "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 305.92,\n  \"power\": 0.06,\n  \"side_spin\": 0,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"12\",\n  \"call_pocket\": \"rb\"\n}",
+          "feedback": {
+            "probe": 1,
+            "schema_valid": true,
+            "original_state_sha256": "1c842972cf98fc4f4f4299847b9c4e83ce5a2e981e2e098e6a41eb600a629aed",
+            "first_hit": "4",
+            "foul": true,
+            "scratch": false,
+            "called_pot": true,
+            "pocketed": [
+              "12"
+            ],
+            "winner_after": null,
+            "next_turn": 1,
+            "next_group": "solids",
+            "next_placement": "anywhere",
+            "next_legal_targets": [
+              "1",
+              "2",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "successor_balls": [
+              {
+                "id": "cue",
+                "x": 0.81846,
+                "y": 0.0898
+              },
+              {
+                "id": "5",
+                "x": 0.21726,
+                "y": 0.75232
+              },
+              {
+                "id": "2",
+                "x": 0.35776,
+                "y": 1.77787
+              },
+              {
+                "id": "15",
+                "x": 0.83454,
+                "y": 0.03233
+              },
+              {
+                "id": "7",
+                "x": 0.24614,
+                "y": 1.70263
+              },
+              {
+                "id": "8",
+                "x": 0.27988,
+                "y": 1.15367
+              },
+              {
+                "id": "1",
+                "x": 0.91586,
+                "y": 0.34591
+              },
+              {
+                "id": "6",
+                "x": 0.54525,
+                "y": 1.47631
+              },
+              {
+                "id": "10",
+                "x": 0.20424,
+                "y": 1.76168
+              },
+              {
+                "id": "4",
+                "x": 0.40289,
+                "y": 0.73441
+              },
+              {
+                "id": "11",
+                "x": 0.2979,
+                "y": 1.83642
+              }
+            ]
+          },
+          "first_event": {
+            "player": 0,
+            "phase_before": "regular",
+            "group_before": "stripes",
+            "legal_targets_before": [
+              "10",
+              "11",
+              "12",
+              "15"
+            ],
+            "action": {
+              "angle_deg": 305.92,
+              "power": 0.06,
+              "side_spin": 0.0,
+              "top_spin": 0.1,
+              "elevation_deg": 0.0,
+              "call_ball": "12",
+              "call_pocket": "rb"
+            },
+            "turn_after": 1,
+            "winner_after": null,
+            "first_hit": "4",
+            "pocketed": [
+              "12"
+            ],
+            "foul": true,
+            "scratch": false,
+            "rail_after_contact": true,
+            "called_pot": true,
+            "pocket_events": [
+              [
+                "12",
+                "rb"
+              ]
+            ],
+            "event_count": 22,
+            "cue_final": [
+              0.81846,
+              0.0898
+            ],
+            "ignored_separating_cushion_events": 0
+          },
+          "raw_sha256": "041c577f26a4a3332370ad81ca52e4545cc6a98ea3d8266c2d596d671ced0bdc",
+          "action_sha256": "3a3d88118d5c7a78e763a6bda29deb722aa51409720a184f8ad8027840804521",
+          "event_sha256": "7533c7ef5b8e098402a10ea6eba869f2e216f2b68eb27d2c0b953ee1083e3f0f"
+        },
+        {
+          "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 305.92,\n  \"power\": 0.05,\n  \"side_spin\": 0,\n  \"top_spin\": 0.05,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"12\",\n  \"call_pocket\": \"rb\"\n}",
+          "feedback": {
+            "probe": 2,
+            "schema_valid": true,
+            "original_state_sha256": "1c842972cf98fc4f4f4299847b9c4e83ce5a2e981e2e098e6a41eb600a629aed",
+            "first_hit": "4",
+            "foul": true,
+            "scratch": false,
+            "called_pot": true,
+            "pocketed": [
+              "12"
+            ],
+            "winner_after": null,
+            "next_turn": 1,
+            "next_group": "solids",
+            "next_placement": "anywhere",
+            "next_legal_targets": [
+              "1",
+              "2",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "successor_balls": [
+              {
+                "id": "cue",
+                "x": 0.85136,
+                "y": 0.08805
+              },
+              {
+                "id": "5",
+                "x": 0.21726,
+                "y": 0.75232
+              },
+              {
+                "id": "2",
+                "x": 0.35776,
+                "y": 1.77787
+              },
+              {
+                "id": "15",
+                "x": 0.83681,
+                "y": 0.03092
+              },
+              {
+                "id": "7",
+                "x": 0.24614,
+                "y": 1.70263
+              },
+              {
+                "id": "8",
+                "x": 0.27988,
+                "y": 1.15367
+              },
+              {
+                "id": "1",
+                "x": 0.91586,
+                "y": 0.34591
+              },
+              {
+                "id": "6",
+                "x": 0.54525,
+                "y": 1.47631
+              },
+              {
+                "id": "10",
+                "x": 0.20424,
+                "y": 1.76168
+              },
+              {
+                "id": "4",
+                "x": 0.40471,
+                "y": 0.73608
+              },
+              {
+                "id": "11",
+                "x": 0.2979,
+                "y": 1.83642
+              }
+            ]
+          },
+          "first_event": {
+            "player": 0,
+            "phase_before": "regular",
+            "group_before": "stripes",
+            "legal_targets_before": [
+              "10",
+              "11",
+              "12",
+              "15"
+            ],
+            "action": {
+              "angle_deg": 305.92,
+              "power": 0.05,
+              "side_spin": 0.0,
+              "top_spin": 0.05,
+              "elevation_deg": 0.0,
+              "call_ball": "12",
+              "call_pocket": "rb"
+            },
+            "turn_after": 1,
+            "winner_after": null,
+            "first_hit": "4",
+            "pocketed": [
+              "12"
+            ],
+            "foul": true,
+            "scratch": false,
+            "rail_after_contact": true,
+            "called_pot": true,
+            "pocket_events": [
+              [
+                "12",
+                "rb"
+              ]
+            ],
+            "event_count": 20,
+            "cue_final": [
+              0.85136,
+              0.08805
+            ],
+            "ignored_separating_cushion_events": 0
+          },
+          "raw_sha256": "dc305bcec9c617d4df5029f32535b0deb5d18979dc54736a79c28c5577a5f3bd",
+          "action_sha256": "c34926587e1f1a59d43805bd1933d3c75c66b017129738ce568d8780ef4adf77",
+          "event_sha256": "5be519d56eb0bb4a8e31d9e535e026e850e7d5c7617455ab98aa0c2f267fd2c1"
+        }
+      ],
+      "final_raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 299.17,\n  \"power\": 0.08,\n  \"side_spin\": 0,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"15\",\n  \"call_pocket\": \"rb\"\n}",
+      "final_raw_sha256": "cecb71d2c48fb1e4f828d91502a664ff273a05e068ebd4ae871ca41a0460373d",
+      "final_action_sha256": "1180977cff1aac6b4628f4dccfeff2cfee3baa0cbd4ed895ee5b5114534288a6",
+      "final_event_sha256": "3a99d9a5a0a1afc52298d5bf9aaa90226f71a4d3812e90eb11371c4740645214",
+      "final": {
+        "task_id": 12,
+        "split": "test",
+        "scenario": "hard_no_clear",
+        "state_sha256": "1c842972cf98fc4f4f4299847b9c4e83ce5a2e981e2e098e6a41eb600a629aed",
+        "actor_seat": 0,
+        "schema_valid": true,
+        "termination_reason": "ENV_DONE",
+        "reward": 0.0,
+        "winner": 0,
+        "first_event": {
+          "player": 0,
+          "phase_before": "regular",
+          "group_before": "stripes",
+          "legal_targets_before": [
+            "10",
+            "11",
+            "12",
+            "15"
+          ],
+          "action": {
+            "angle_deg": 299.17,
+            "power": 0.08,
+            "side_spin": 0.0,
+            "top_spin": 0.1,
+            "elevation_deg": 0.0,
+            "call_ball": "15",
+            "call_pocket": "rb"
+          },
+          "turn_after": 1,
+          "winner_after": null,
+          "first_hit": "4",
+          "pocketed": [
+            "12"
+          ],
+          "foul": true,
+          "scratch": false,
+          "rail_after_contact": true,
+          "called_pot": false,
+          "pocket_events": [
+            [
+              "12",
+              "rb"
+            ]
+          ],
+          "event_count": 27,
+          "cue_final": [
+            0.43439,
+            0.32786
+          ],
+          "ignored_separating_cushion_events": 0
+        },
+        "followup_shots": 14,
+        "continuation_outcome": 1.0,
+        "continuation_ending": "eight_ball",
+        "reward_details": {
+          "kind": "foul",
+          "immediate_quality": 0.0,
+          "continuation_outcome": 1.0
+        },
+        "invalid_action": null,
+        "followup_invalid_action": null
+      },
+      "first_probe_counterfactual": {
+        "task_id": 12,
+        "split": "test",
+        "scenario": "hard_no_clear",
+        "state_sha256": "1c842972cf98fc4f4f4299847b9c4e83ce5a2e981e2e098e6a41eb600a629aed",
+        "actor_seat": 0,
+        "schema_valid": true,
+        "termination_reason": "ENV_DONE",
+        "reward": 0.0,
+        "winner": 0,
+        "first_event": {
+          "player": 0,
+          "phase_before": "regular",
+          "group_before": "stripes",
+          "legal_targets_before": [
+            "10",
+            "11",
+            "12",
+            "15"
+          ],
+          "action": {
+            "angle_deg": 305.92,
+            "power": 0.06,
+            "side_spin": 0.0,
+            "top_spin": 0.1,
+            "elevation_deg": 0.0,
+            "call_ball": "12",
+            "call_pocket": "rb"
+          },
+          "turn_after": 1,
+          "winner_after": null,
+          "first_hit": "4",
+          "pocketed": [
+            "12"
+          ],
+          "foul": true,
+          "scratch": false,
+          "rail_after_contact": true,
+          "called_pot": true,
+          "pocket_events": [
+            [
+              "12",
+              "rb"
+            ]
+          ],
+          "event_count": 22,
+          "cue_final": [
+            0.81846,
+            0.0898
+          ],
+          "ignored_separating_cushion_events": 0
+        },
+        "followup_shots": 11,
+        "continuation_outcome": 1.0,
+        "continuation_ending": "eight_ball",
+        "reward_details": {
+          "kind": "foul",
+          "immediate_quality": 0.0,
+          "continuation_outcome": 1.0
+        },
+        "invalid_action": null,
+        "followup_invalid_action": null
+      },
+      "task_id": 12,
+      "split": "test",
+      "scenario": "hard_no_clear",
+      "actor_trajectory_id": "traj_a1394aab0bd4437d92aa83cccbd74540",
+      "frozen_trajectory_id": "traj_78c1638140574c7598f34558de9cd6b3",
+      "actor_move_elapsed_seconds": 18.6,
+      "actor_usage": {
+        "calls": 3,
+        "latencies_seconds": [
+          3.131,
+          4.397,
+          3.242
+        ],
+        "usage_reported_calls": 3,
+        "prompt_tokens_when_reported": 5919,
+        "completion_tokens_when_reported": 262
+      },
+      "frozen_usage": {
+        "calls": 25,
+        "latencies_seconds": [
+          3.129,
+          3.141,
+          3.167,
+          3.315,
+          3.117,
+          3.153,
+          3.137,
+          3.194,
+          3.18,
+          2.784,
+          3.169,
+          3.365,
+          2.755,
+          3.136,
+          3.234,
+          2.733,
+          3.165,
+          3.346,
+          3.209,
+          2.773,
+          2.727,
+          3.127,
+          3.128,
+          3.166,
+          3.751
+        ],
+        "usage_reported_calls": 25,
+        "prompt_tokens_when_reported": 30695,
+        "completion_tokens_when_reported": 2354
+      }
+    }
+  ]
+}

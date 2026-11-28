@@ -1,0 +1,21 @@
+{
+  "candidate_deployment": {
+    "deployment_id": "dpy_ebf8889f6adb47908d434f812cc0a6de"
+  },
+  "identity": {
+    "checkpoint_id": "cpt_ff4479c7-e765-4c12-bf24-a89ea3a74ade",
+    "checkpoint_step": 5,
+    "dev_eval_id": "evr_bc9f2c75d1404efe8aa69db538b0c9b2",
+    "dev_report_sha256": "1dbb89696c6869bcb4fba8018af902bd9246224d6a3ebe9a21ca83ec52059dd5"
+  },
+  "stages": {
+    "dev": {
+      "bench_id": "bm_d14b79c8a5064f03bc7143bd0cee75b0",
+      "checkpoint_id": "cpt_ff4479c7-e765-4c12-bf24-a89ea3a74ade",
+      "deployment_id": "dpy_ebf8889f6adb47908d434f812cc0a6de",
+      "operation_id": "iop_175814cf8cb4fd1a3e01f9c075313264",
+      "runtime_content_hash": "6f0ffc5f64d361f29abc082b993c44ef8297bed37d2708cd70a323d20d6aca19",
+      "runtime_sha256": "f77fcb4cda26ff023235b42d01d9e5d8d55d4c14cec393ddf61c61d1824f449e"
+    }
+  }
+}

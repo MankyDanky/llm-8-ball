@@ -1,0 +1,1901 @@
+{
+  "allowance_note": "Raised from 0.1 to 0.12 after the first 18 replies to cover two further train states; 30 calls total",
+  "cases": {
+    "test-2-0": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 306.11,\n  \"power\": 0.14,\n  \"side_spin\": 0.55,\n  \"top_spin\": 0,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"11\",\n  \"call_pocket\": \"rb\"\n}",
+      "split": "test",
+      "state_index": 2,
+      "state_sha256": "2b9a70c0552750084e346618f6c909772c3fc3230ea4299e2adeebff835fc36c",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 306.11,
+            "call_ball": "11",
+            "call_pocket": "rb",
+            "elevation_deg": 0.0,
+            "power": 0.14,
+            "side_spin": 0.55,
+            "top_spin": 0.0
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.83772,
+            0.47033
+          ],
+          "event_count": 12,
+          "first_hit": "11",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "11",
+            "13"
+          ],
+          "phase_before": "regular",
+          "player": 0,
+          "pocket_events": [
+            [
+              "11",
+              "rb"
+            ]
+          ],
+          "pocketed": [
+            "11"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 0,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.512258,
+          "positive_spin_gain": 0.478811,
+          "zero_spin_after": 0.033447,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.687149,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_b93b58ccec9a44fbab904a1834df0274"
+    },
+    "test-2-1": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 306.11,\n  \"power\": 0.14,\n  \"side_spin\": 0,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"11\",\n  \"call_pocket\": \"rb\"\n}",
+      "split": "test",
+      "state_index": 2,
+      "state_sha256": "2b9a70c0552750084e346618f6c909772c3fc3230ea4299e2adeebff835fc36c",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 306.11,
+            "call_ball": "11",
+            "call_pocket": "rb",
+            "elevation_deg": 0.0,
+            "power": 0.14,
+            "side_spin": 0.0,
+            "top_spin": 0.1
+          },
+          "called_pot": false,
+          "cue_final": [
+            0.7784,
+            0.99323
+          ],
+          "event_count": 17,
+          "first_hit": "11",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "11",
+            "13"
+          ],
+          "phase_before": "regular",
+          "player": 0,
+          "pocket_events": [],
+          "pocketed": [],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 1,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "no_retained_called_pot",
+        "metrics": {},
+        "reward": 0.05,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_20061729e73f44af8693afe9c89a2f8f"
+    },
+    "test-2-2": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 306.11,\n  \"power\": 0.14,\n  \"side_spin\": 0.55,\n  \"top_spin\": 0,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"11\",\n  \"call_pocket\": \"rb\"\n}",
+      "split": "test",
+      "state_index": 2,
+      "state_sha256": "2b9a70c0552750084e346618f6c909772c3fc3230ea4299e2adeebff835fc36c",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 306.11,
+            "call_ball": "11",
+            "call_pocket": "rb",
+            "elevation_deg": 0.0,
+            "power": 0.14,
+            "side_spin": 0.55,
+            "top_spin": 0.0
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.83772,
+            0.47033
+          ],
+          "event_count": 12,
+          "first_hit": "11",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "11",
+            "13"
+          ],
+          "phase_before": "regular",
+          "player": 0,
+          "pocket_events": [
+            [
+              "11",
+              "rb"
+            ]
+          ],
+          "pocketed": [
+            "11"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 0,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.512258,
+          "positive_spin_gain": 0.478811,
+          "zero_spin_after": 0.033447,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.687149,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_43bb7ed7c91d4866ae24a714cfd9a97b"
+    },
+    "test-2-3": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 306.11,\n  \"power\": 0.14,\n  \"side_spin\": 0.55,\n  \"top_spin\": 0,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"11\",\n  \"call_pocket\": \"rb\"\n}",
+      "split": "test",
+      "state_index": 2,
+      "state_sha256": "2b9a70c0552750084e346618f6c909772c3fc3230ea4299e2adeebff835fc36c",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 306.11,
+            "call_ball": "11",
+            "call_pocket": "rb",
+            "elevation_deg": 0.0,
+            "power": 0.14,
+            "side_spin": 0.55,
+            "top_spin": 0.0
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.83772,
+            0.47033
+          ],
+          "event_count": 12,
+          "first_hit": "11",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "11",
+            "13"
+          ],
+          "phase_before": "regular",
+          "player": 0,
+          "pocket_events": [
+            [
+              "11",
+              "rb"
+            ]
+          ],
+          "pocketed": [
+            "11"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 0,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.512258,
+          "positive_spin_gain": 0.478811,
+          "zero_spin_after": 0.033447,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.687149,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_54d2cc9bf9e841df96a7d18d74eebea3"
+    },
+    "test-2-4": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 306.11,\n  \"power\": 0.14,\n  \"side_spin\": 0.55,\n  \"top_spin\": 0,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"11\",\n  \"call_pocket\": \"rb\"\n}",
+      "split": "test",
+      "state_index": 2,
+      "state_sha256": "2b9a70c0552750084e346618f6c909772c3fc3230ea4299e2adeebff835fc36c",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 306.11,
+            "call_ball": "11",
+            "call_pocket": "rb",
+            "elevation_deg": 0.0,
+            "power": 0.14,
+            "side_spin": 0.55,
+            "top_spin": 0.0
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.83772,
+            0.47033
+          ],
+          "event_count": 12,
+          "first_hit": "11",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "11",
+            "13"
+          ],
+          "phase_before": "regular",
+          "player": 0,
+          "pocket_events": [
+            [
+              "11",
+              "rb"
+            ]
+          ],
+          "pocketed": [
+            "11"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 0,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.512258,
+          "positive_spin_gain": 0.478811,
+          "zero_spin_after": 0.033447,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.687149,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_63b8375da6d343cc828dd379826126bc"
+    },
+    "test-2-5": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 306.11,\n  \"power\": 0.14,\n  \"side_spin\": 0,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"11\",\n  \"call_pocket\": \"rb\"\n}",
+      "split": "test",
+      "state_index": 2,
+      "state_sha256": "2b9a70c0552750084e346618f6c909772c3fc3230ea4299e2adeebff835fc36c",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 306.11,
+            "call_ball": "11",
+            "call_pocket": "rb",
+            "elevation_deg": 0.0,
+            "power": 0.14,
+            "side_spin": 0.0,
+            "top_spin": 0.1
+          },
+          "called_pot": false,
+          "cue_final": [
+            0.7784,
+            0.99323
+          ],
+          "event_count": 17,
+          "first_hit": "11",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "11",
+            "13"
+          ],
+          "phase_before": "regular",
+          "player": 0,
+          "pocket_events": [],
+          "pocketed": [],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 1,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "no_retained_called_pot",
+        "metrics": {},
+        "reward": 0.05,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_2347c1f5930c4139957641cfa4e68565"
+    },
+    "train-11-0": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 66.78,\n  \"power\": 0.05,\n  \"side_spin\": 0,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"12\",\n  \"call_pocket\": \"rt\"\n}",
+      "split": "train",
+      "state_index": 11,
+      "state_sha256": "7b200795aba7706e269603bd55ddd9b82d3e0573e001e17971eecafd8158a5f2",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 66.78,
+            "call_ball": "12",
+            "call_pocket": "rt",
+            "elevation_deg": 0.0,
+            "power": 0.05,
+            "side_spin": 0.0,
+            "top_spin": 0.1
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.87656,
+            1.80292
+          ],
+          "event_count": 11,
+          "first_hit": "12",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "phase_before": "regular",
+          "player": 0,
+          "pocket_events": [
+            [
+              "12",
+              "rt"
+            ]
+          ],
+          "pocketed": [
+            "12"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 0,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.296498,
+          "positive_spin_gain": 0.0,
+          "zero_spin_after": 0.296498,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.538599,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_3733c6c4ad794e1d8f6c81f9a6805d8e"
+    },
+    "train-11-1": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 66.78,\n  \"power\": 0.14,\n  \"side_spin\": 0,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"12\",\n  \"call_pocket\": \"rt\"\n}",
+      "split": "train",
+      "state_index": 11,
+      "state_sha256": "7b200795aba7706e269603bd55ddd9b82d3e0573e001e17971eecafd8158a5f2",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 66.78,
+            "call_ball": "12",
+            "call_pocket": "rt",
+            "elevation_deg": 0.0,
+            "power": 0.14,
+            "side_spin": 0.0,
+            "top_spin": 0.1
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.94357,
+            1.83986
+          ],
+          "event_count": 14,
+          "first_hit": "12",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "phase_before": "regular",
+          "player": 0,
+          "pocket_events": [
+            [
+              "12",
+              "rt"
+            ]
+          ],
+          "pocketed": [
+            "12"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 0,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.282485,
+          "positive_spin_gain": 0.0,
+          "zero_spin_after": 0.282485,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.532994,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_9a00f9747fb54051909e956255f159f3"
+    },
+    "train-11-2": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 66.78,\n  \"power\": 0.08,\n  \"side_spin\": 0,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"12\",\n  \"call_pocket\": \"rt\"\n}",
+      "split": "train",
+      "state_index": 11,
+      "state_sha256": "7b200795aba7706e269603bd55ddd9b82d3e0573e001e17971eecafd8158a5f2",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 66.78,
+            "call_ball": "12",
+            "call_pocket": "rt",
+            "elevation_deg": 0.0,
+            "power": 0.08,
+            "side_spin": 0.0,
+            "top_spin": 0.1
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.91354,
+            1.95062
+          ],
+          "event_count": 13,
+          "first_hit": "12",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "phase_before": "regular",
+          "player": 0,
+          "pocket_events": [
+            [
+              "12",
+              "rt"
+            ]
+          ],
+          "pocketed": [
+            "12"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 0,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.260744,
+          "positive_spin_gain": 0.0,
+          "zero_spin_after": 0.260744,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.524298,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_a83e4647828b4503bbc255b2761628bc"
+    },
+    "train-11-3": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 66.78,\n  \"power\": 0.06,\n  \"side_spin\": 0,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"12\",\n  \"call_pocket\": \"rt\"\n}",
+      "split": "train",
+      "state_index": 11,
+      "state_sha256": "7b200795aba7706e269603bd55ddd9b82d3e0573e001e17971eecafd8158a5f2",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 66.78,
+            "call_ball": "12",
+            "call_pocket": "rt",
+            "elevation_deg": 0.0,
+            "power": 0.06,
+            "side_spin": 0.0,
+            "top_spin": 0.1
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.88732,
+            1.85136
+          ],
+          "event_count": 11,
+          "first_hit": "12",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "phase_before": "regular",
+          "player": 0,
+          "pocket_events": [
+            [
+              "12",
+              "rt"
+            ]
+          ],
+          "pocketed": [
+            "12"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 0,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.284262,
+          "positive_spin_gain": 0.0,
+          "zero_spin_after": 0.284262,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.533705,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_752edc5274de40209c571c4c856e5627"
+    },
+    "train-11-4": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 66.78,\n  \"power\": 0.14,\n  \"side_spin\": 0,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"12\",\n  \"call_pocket\": \"rt\"\n}",
+      "split": "train",
+      "state_index": 11,
+      "state_sha256": "7b200795aba7706e269603bd55ddd9b82d3e0573e001e17971eecafd8158a5f2",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 66.78,
+            "call_ball": "12",
+            "call_pocket": "rt",
+            "elevation_deg": 0.0,
+            "power": 0.14,
+            "side_spin": 0.0,
+            "top_spin": 0.1
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.94357,
+            1.83986
+          ],
+          "event_count": 14,
+          "first_hit": "12",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "phase_before": "regular",
+          "player": 0,
+          "pocket_events": [
+            [
+              "12",
+              "rt"
+            ]
+          ],
+          "pocketed": [
+            "12"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 0,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.282485,
+          "positive_spin_gain": 0.0,
+          "zero_spin_after": 0.282485,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.532994,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_1d291e61a75e476ba7b08452e02da184"
+    },
+    "train-11-5": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 66.78,\n  \"power\": 0.06,\n  \"side_spin\": 0,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"12\",\n  \"call_pocket\": \"rt\"\n}",
+      "split": "train",
+      "state_index": 11,
+      "state_sha256": "7b200795aba7706e269603bd55ddd9b82d3e0573e001e17971eecafd8158a5f2",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 66.78,
+            "call_ball": "12",
+            "call_pocket": "rt",
+            "elevation_deg": 0.0,
+            "power": 0.06,
+            "side_spin": 0.0,
+            "top_spin": 0.1
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.88732,
+            1.85136
+          ],
+          "event_count": 11,
+          "first_hit": "12",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "phase_before": "regular",
+          "player": 0,
+          "pocket_events": [
+            [
+              "12",
+              "rt"
+            ]
+          ],
+          "pocketed": [
+            "12"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 0,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.284262,
+          "positive_spin_gain": 0.0,
+          "zero_spin_after": 0.284262,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.533705,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_e0429cac7b2f4b92852bddb8d0b47bc6"
+    },
+    "train-14-0": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 15.5,\n  \"power\": 0.3436,\n  \"side_spin\": -0.55,\n  \"top_spin\": 0,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"9\",\n  \"call_pocket\": \"rt\"\n}",
+      "split": "train",
+      "state_index": 14,
+      "state_sha256": "7e5770fd0cd76f47205b559a5110776db5b3dc2b9ff918aad54917ca868bf1b9",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 15.5,
+            "call_ball": "9",
+            "call_pocket": "rt",
+            "elevation_deg": 0.0,
+            "power": 0.3436,
+            "side_spin": -0.55,
+            "top_spin": 0.0
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.3062,
+            1.69039
+          ],
+          "event_count": 9,
+          "first_hit": "9",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "9",
+            "10",
+            "12",
+            "15"
+          ],
+          "phase_before": "regular",
+          "player": 1,
+          "pocket_events": [
+            [
+              "9",
+              "rt"
+            ]
+          ],
+          "pocketed": [
+            "9"
+          ],
+          "rail_after_contact": false,
+          "scratch": false,
+          "turn_after": 1,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.635547,
+          "positive_spin_gain": 0.146223,
+          "zero_spin_after": 0.489324,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.693228,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_ef45d8a0a7be4e8e8df288a27ae6e3ae"
+    },
+    "train-14-1": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 15.5,\n  \"power\": 0.34,\n  \"side_spin\": -0.1,\n  \"top_spin\": 0.2,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"9\",\n  \"call_pocket\": \"rt\"\n}",
+      "split": "train",
+      "state_index": 14,
+      "state_sha256": "7e5770fd0cd76f47205b559a5110776db5b3dc2b9ff918aad54917ca868bf1b9",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 15.5,
+            "call_ball": "9",
+            "call_pocket": "rt",
+            "elevation_deg": 0.0,
+            "power": 0.34,
+            "side_spin": -0.1,
+            "top_spin": 0.2
+          },
+          "called_pot": false,
+          "cue_final": [
+            0.56647,
+            1.51609
+          ],
+          "event_count": 41,
+          "first_hit": "9",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "9",
+            "10",
+            "12",
+            "15"
+          ],
+          "phase_before": "regular",
+          "player": 1,
+          "pocket_events": [],
+          "pocketed": [],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 0,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "no_retained_called_pot",
+        "metrics": {},
+        "reward": 0.05,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_7f2bddd6b77d4cd3941e583a4f18a964"
+    },
+    "train-14-2": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 15.5,\n  \"power\": 0.3436,\n  \"side_spin\": -0.55,\n  \"top_spin\": 0,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"9\",\n  \"call_pocket\": \"rt\"\n}",
+      "split": "train",
+      "state_index": 14,
+      "state_sha256": "7e5770fd0cd76f47205b559a5110776db5b3dc2b9ff918aad54917ca868bf1b9",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 15.5,
+            "call_ball": "9",
+            "call_pocket": "rt",
+            "elevation_deg": 0.0,
+            "power": 0.3436,
+            "side_spin": -0.55,
+            "top_spin": 0.0
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.3062,
+            1.69039
+          ],
+          "event_count": 9,
+          "first_hit": "9",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "9",
+            "10",
+            "12",
+            "15"
+          ],
+          "phase_before": "regular",
+          "player": 1,
+          "pocket_events": [
+            [
+              "9",
+              "rt"
+            ]
+          ],
+          "pocketed": [
+            "9"
+          ],
+          "rail_after_contact": false,
+          "scratch": false,
+          "turn_after": 1,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.635547,
+          "positive_spin_gain": 0.146223,
+          "zero_spin_after": 0.489324,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.693228,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_dd4665c4f69d4538bd12af19b32a5d9a"
+    },
+    "train-14-3": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 15.5,\n  \"power\": 0.3436,\n  \"side_spin\": -0.55,\n  \"top_spin\": 0,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"9\",\n  \"call_pocket\": \"rt\"\n}",
+      "split": "train",
+      "state_index": 14,
+      "state_sha256": "7e5770fd0cd76f47205b559a5110776db5b3dc2b9ff918aad54917ca868bf1b9",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 15.5,
+            "call_ball": "9",
+            "call_pocket": "rt",
+            "elevation_deg": 0.0,
+            "power": 0.3436,
+            "side_spin": -0.55,
+            "top_spin": 0.0
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.3062,
+            1.69039
+          ],
+          "event_count": 9,
+          "first_hit": "9",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "9",
+            "10",
+            "12",
+            "15"
+          ],
+          "phase_before": "regular",
+          "player": 1,
+          "pocket_events": [
+            [
+              "9",
+              "rt"
+            ]
+          ],
+          "pocketed": [
+            "9"
+          ],
+          "rail_after_contact": false,
+          "scratch": false,
+          "turn_after": 1,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.635547,
+          "positive_spin_gain": 0.146223,
+          "zero_spin_after": 0.489324,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.693228,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_b74937fcf10a400e8fbe5fdcd8b09928"
+    },
+    "train-14-4": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 15.5,\n  \"power\": 0.34,\n  \"side_spin\": -0.1,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"9\",\n  \"call_pocket\": \"rt\"\n}",
+      "split": "train",
+      "state_index": 14,
+      "state_sha256": "7e5770fd0cd76f47205b559a5110776db5b3dc2b9ff918aad54917ca868bf1b9",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 15.5,
+            "call_ball": "9",
+            "call_pocket": "rt",
+            "elevation_deg": 0.0,
+            "power": 0.34,
+            "side_spin": -0.1,
+            "top_spin": 0.1
+          },
+          "called_pot": false,
+          "cue_final": [
+            0.68181,
+            0.95511
+          ],
+          "event_count": 48,
+          "first_hit": "9",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "9",
+            "10",
+            "12",
+            "15"
+          ],
+          "phase_before": "regular",
+          "player": 1,
+          "pocket_events": [],
+          "pocketed": [],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 0,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "no_retained_called_pot",
+        "metrics": {},
+        "reward": 0.05,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_dbb8101c6b4b4b00a029544677885485"
+    },
+    "train-14-5": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 15.5,\n  \"power\": 0.3436,\n  \"side_spin\": -0.55,\n  \"top_spin\": 0,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"9\",\n  \"call_pocket\": \"rt\"\n}",
+      "split": "train",
+      "state_index": 14,
+      "state_sha256": "7e5770fd0cd76f47205b559a5110776db5b3dc2b9ff918aad54917ca868bf1b9",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 15.5,
+            "call_ball": "9",
+            "call_pocket": "rt",
+            "elevation_deg": 0.0,
+            "power": 0.3436,
+            "side_spin": -0.55,
+            "top_spin": 0.0
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.3062,
+            1.69039
+          ],
+          "event_count": 9,
+          "first_hit": "9",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "9",
+            "10",
+            "12",
+            "15"
+          ],
+          "phase_before": "regular",
+          "player": 1,
+          "pocket_events": [
+            [
+              "9",
+              "rt"
+            ]
+          ],
+          "pocketed": [
+            "9"
+          ],
+          "rail_after_contact": false,
+          "scratch": false,
+          "turn_after": 1,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.635547,
+          "positive_spin_gain": 0.146223,
+          "zero_spin_after": 0.489324,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.693228,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_c01424efc925424bae5cc8504acbfd8b"
+    },
+    "train-17-0": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 24.3,\n  \"power\": 0.14,\n  \"side_spin\": 0.55,\n  \"top_spin\": 0,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"2\",\n  \"call_pocket\": \"rc\"\n}",
+      "split": "train",
+      "state_index": 17,
+      "state_sha256": "0f8739a0dc8443f10cb7b9d2192590f937fcb205fc722615802cd4a5f419b5c2",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 24.3,
+            "call_ball": "2",
+            "call_pocket": "rc",
+            "elevation_deg": 0.0,
+            "power": 0.14,
+            "side_spin": 0.55,
+            "top_spin": 0.0
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.94183,
+            1.25398
+          ],
+          "event_count": 17,
+          "first_hit": "2",
+          "foul": false,
+          "group_before": "solids",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "phase_before": "regular",
+          "player": 1,
+          "pocket_events": [
+            [
+              "2",
+              "rc"
+            ]
+          ],
+          "pocketed": [
+            "2"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 1,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.541456,
+          "positive_spin_gain": 0.053739,
+          "zero_spin_after": 0.487717,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.643568,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_1d0c1a47f5c648638cf2e379ddb9129b"
+    },
+    "train-17-1": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 24.3,\n  \"power\": 0.14,\n  \"side_spin\": 0.55,\n  \"top_spin\": 0,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"2\",\n  \"call_pocket\": \"rc\"\n}",
+      "split": "train",
+      "state_index": 17,
+      "state_sha256": "0f8739a0dc8443f10cb7b9d2192590f937fcb205fc722615802cd4a5f419b5c2",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 24.3,
+            "call_ball": "2",
+            "call_pocket": "rc",
+            "elevation_deg": 0.0,
+            "power": 0.14,
+            "side_spin": 0.55,
+            "top_spin": 0.0
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.94183,
+            1.25398
+          ],
+          "event_count": 17,
+          "first_hit": "2",
+          "foul": false,
+          "group_before": "solids",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "phase_before": "regular",
+          "player": 1,
+          "pocket_events": [
+            [
+              "2",
+              "rc"
+            ]
+          ],
+          "pocketed": [
+            "2"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 1,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.541456,
+          "positive_spin_gain": 0.053739,
+          "zero_spin_after": 0.487717,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.643568,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_11d5aa4a2917433da7ff112f88cdfd7f"
+    },
+    "train-17-2": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 24.3,\n  \"power\": 0.14,\n  \"side_spin\": 0.55,\n  \"top_spin\": 0,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"2\",\n  \"call_pocket\": \"rc\"\n}",
+      "split": "train",
+      "state_index": 17,
+      "state_sha256": "0f8739a0dc8443f10cb7b9d2192590f937fcb205fc722615802cd4a5f419b5c2",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 24.3,
+            "call_ball": "2",
+            "call_pocket": "rc",
+            "elevation_deg": 0.0,
+            "power": 0.14,
+            "side_spin": 0.55,
+            "top_spin": 0.0
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.94183,
+            1.25398
+          ],
+          "event_count": 17,
+          "first_hit": "2",
+          "foul": false,
+          "group_before": "solids",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "phase_before": "regular",
+          "player": 1,
+          "pocket_events": [
+            [
+              "2",
+              "rc"
+            ]
+          ],
+          "pocketed": [
+            "2"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 1,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.541456,
+          "positive_spin_gain": 0.053739,
+          "zero_spin_after": 0.487717,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.643568,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_e50b30397d6a4ca19c052940fd045922"
+    },
+    "train-17-3": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 24.3,\n  \"power\": 0.14,\n  \"side_spin\": 0.55,\n  \"top_spin\": 0,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"2\",\n  \"call_pocket\": \"rc\"\n}",
+      "split": "train",
+      "state_index": 17,
+      "state_sha256": "0f8739a0dc8443f10cb7b9d2192590f937fcb205fc722615802cd4a5f419b5c2",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 24.3,
+            "call_ball": "2",
+            "call_pocket": "rc",
+            "elevation_deg": 0.0,
+            "power": 0.14,
+            "side_spin": 0.55,
+            "top_spin": 0.0
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.94183,
+            1.25398
+          ],
+          "event_count": 17,
+          "first_hit": "2",
+          "foul": false,
+          "group_before": "solids",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "phase_before": "regular",
+          "player": 1,
+          "pocket_events": [
+            [
+              "2",
+              "rc"
+            ]
+          ],
+          "pocketed": [
+            "2"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 1,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.541456,
+          "positive_spin_gain": 0.053739,
+          "zero_spin_after": 0.487717,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.643568,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_b9e1f851dd484851a3a8c2c0ef804cc3"
+    },
+    "train-17-4": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 24.3,\n  \"power\": 0.14,\n  \"side_spin\": 0.55,\n  \"top_spin\": 0,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"2\",\n  \"call_pocket\": \"rc\"\n}",
+      "split": "train",
+      "state_index": 17,
+      "state_sha256": "0f8739a0dc8443f10cb7b9d2192590f937fcb205fc722615802cd4a5f419b5c2",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 24.3,
+            "call_ball": "2",
+            "call_pocket": "rc",
+            "elevation_deg": 0.0,
+            "power": 0.14,
+            "side_spin": 0.55,
+            "top_spin": 0.0
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.94183,
+            1.25398
+          ],
+          "event_count": 17,
+          "first_hit": "2",
+          "foul": false,
+          "group_before": "solids",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "phase_before": "regular",
+          "player": 1,
+          "pocket_events": [
+            [
+              "2",
+              "rc"
+            ]
+          ],
+          "pocketed": [
+            "2"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 1,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.541456,
+          "positive_spin_gain": 0.053739,
+          "zero_spin_after": 0.487717,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.643568,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_98f9b7519e7a4860a0910ef77117803c"
+    },
+    "train-17-5": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 24.3,\n  \"power\": 0.14,\n  \"side_spin\": 0.55,\n  \"top_spin\": 0,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"2\",\n  \"call_pocket\": \"rc\"\n}",
+      "split": "train",
+      "state_index": 17,
+      "state_sha256": "0f8739a0dc8443f10cb7b9d2192590f937fcb205fc722615802cd4a5f419b5c2",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 24.3,
+            "call_ball": "2",
+            "call_pocket": "rc",
+            "elevation_deg": 0.0,
+            "power": 0.14,
+            "side_spin": 0.55,
+            "top_spin": 0.0
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.94183,
+            1.25398
+          ],
+          "event_count": 17,
+          "first_hit": "2",
+          "foul": false,
+          "group_before": "solids",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "phase_before": "regular",
+          "player": 1,
+          "pocket_events": [
+            [
+              "2",
+              "rc"
+            ]
+          ],
+          "pocketed": [
+            "2"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 1,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.541456,
+          "positive_spin_gain": 0.053739,
+          "zero_spin_after": 0.487717,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.643568,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_9b9e8758252944b182036e1a459e2919"
+    },
+    "train-5-0": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 285.16,\n  \"power\": 0.12,\n  \"side_spin\": 0,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"14\",\n  \"call_pocket\": \"rb\"\n}",
+      "split": "train",
+      "state_index": 5,
+      "state_sha256": "06efe2d4e6dba516aa4c24a30ae1d8085fc79d04732ed06eeac2810c746fc53e",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 285.16,
+            "call_ball": "14",
+            "call_pocket": "rb",
+            "elevation_deg": 0.0,
+            "power": 0.12,
+            "side_spin": 0.0,
+            "top_spin": 0.1
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.9527,
+            1.0338
+          ],
+          "event_count": 14,
+          "first_hit": "14",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "9",
+            "10",
+            "11",
+            "13",
+            "14",
+            "15"
+          ],
+          "phase_before": "regular",
+          "player": 1,
+          "pocket_events": [
+            [
+              "14",
+              "rb"
+            ]
+          ],
+          "pocketed": [
+            "14"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 1,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.366974,
+          "positive_spin_gain": 0.0,
+          "zero_spin_after": 0.366974,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.56679,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_585660b09b864f7f84d41fb5e5a7688e"
+    },
+    "train-5-1": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 285.16,\n  \"power\": 0.06,\n  \"side_spin\": 0,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"14\",\n  \"call_pocket\": \"rb\"\n}",
+      "split": "train",
+      "state_index": 5,
+      "state_sha256": "06efe2d4e6dba516aa4c24a30ae1d8085fc79d04732ed06eeac2810c746fc53e",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 285.16,
+            "call_ball": "14",
+            "call_pocket": "rb",
+            "elevation_deg": 0.0,
+            "power": 0.06,
+            "side_spin": 0.0,
+            "top_spin": 0.1
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.89995,
+            1.10785
+          ],
+          "event_count": 13,
+          "first_hit": "14",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "9",
+            "10",
+            "11",
+            "13",
+            "14",
+            "15"
+          ],
+          "phase_before": "regular",
+          "player": 1,
+          "pocket_events": [
+            [
+              "14",
+              "rb"
+            ]
+          ],
+          "pocketed": [
+            "14"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 1,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.29386,
+          "positive_spin_gain": 0.0,
+          "zero_spin_after": 0.29386,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.537544,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_b90a66628e274c4aaad36237023b3d5f"
+    },
+    "train-5-2": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 285.16,\n  \"power\": 0.08,\n  \"side_spin\": 0,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"14\",\n  \"call_pocket\": \"rb\"\n}",
+      "split": "train",
+      "state_index": 5,
+      "state_sha256": "06efe2d4e6dba516aa4c24a30ae1d8085fc79d04732ed06eeac2810c746fc53e",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 285.16,
+            "call_ball": "14",
+            "call_pocket": "rb",
+            "elevation_deg": 0.0,
+            "power": 0.08,
+            "side_spin": 0.0,
+            "top_spin": 0.1
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.95702,
+            0.99825
+          ],
+          "event_count": 13,
+          "first_hit": "14",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "9",
+            "10",
+            "11",
+            "13",
+            "14",
+            "15"
+          ],
+          "phase_before": "regular",
+          "player": 1,
+          "pocket_events": [
+            [
+              "14",
+              "rb"
+            ]
+          ],
+          "pocketed": [
+            "14"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 1,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.392661,
+          "positive_spin_gain": 0.0,
+          "zero_spin_after": 0.392661,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.577064,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_d719caff7043479798397427af90adc6"
+    },
+    "train-5-3": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 285.16,\n  \"power\": 0.08,\n  \"side_spin\": 0,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"14\",\n  \"call_pocket\": \"rb\"\n}",
+      "split": "train",
+      "state_index": 5,
+      "state_sha256": "06efe2d4e6dba516aa4c24a30ae1d8085fc79d04732ed06eeac2810c746fc53e",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 285.16,
+            "call_ball": "14",
+            "call_pocket": "rb",
+            "elevation_deg": 0.0,
+            "power": 0.08,
+            "side_spin": 0.0,
+            "top_spin": 0.1
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.95702,
+            0.99825
+          ],
+          "event_count": 13,
+          "first_hit": "14",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "9",
+            "10",
+            "11",
+            "13",
+            "14",
+            "15"
+          ],
+          "phase_before": "regular",
+          "player": 1,
+          "pocket_events": [
+            [
+              "14",
+              "rb"
+            ]
+          ],
+          "pocketed": [
+            "14"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 1,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.392661,
+          "positive_spin_gain": 0.0,
+          "zero_spin_after": 0.392661,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.577064,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_891e28b3826b414fb114efb83f6b602b"
+    },
+    "train-5-4": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 285.16,\n  \"power\": 0.06,\n  \"side_spin\": 0,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"14\",\n  \"call_pocket\": \"rb\"\n}",
+      "split": "train",
+      "state_index": 5,
+      "state_sha256": "06efe2d4e6dba516aa4c24a30ae1d8085fc79d04732ed06eeac2810c746fc53e",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 285.16,
+            "call_ball": "14",
+            "call_pocket": "rb",
+            "elevation_deg": 0.0,
+            "power": 0.06,
+            "side_spin": 0.0,
+            "top_spin": 0.1
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.89995,
+            1.10785
+          ],
+          "event_count": 13,
+          "first_hit": "14",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "9",
+            "10",
+            "11",
+            "13",
+            "14",
+            "15"
+          ],
+          "phase_before": "regular",
+          "player": 1,
+          "pocket_events": [
+            [
+              "14",
+              "rb"
+            ]
+          ],
+          "pocketed": [
+            "14"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 1,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.29386,
+          "positive_spin_gain": 0.0,
+          "zero_spin_after": 0.29386,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.537544,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_d9e03d706d9447acb9921ef085845157"
+    },
+    "train-5-5": {
+      "finish_reason": "stop",
+      "raw": "{\n  \"intent\": \"pot\",\n  \"angle_deg\": 285.16,\n  \"power\": 0.08,\n  \"side_spin\": 0,\n  \"top_spin\": 0.1,\n  \"elevation_deg\": 0,\n  \"call_ball\": \"14\",\n  \"call_pocket\": \"rb\"\n}",
+      "split": "train",
+      "state_index": 5,
+      "state_sha256": "06efe2d4e6dba516aa4c24a30ae1d8085fc79d04732ed06eeac2810c746fc53e",
+      "submitted": true,
+      "tactical_grade": {
+        "event": {
+          "action": {
+            "angle_deg": 285.16,
+            "call_ball": "14",
+            "call_pocket": "rb",
+            "elevation_deg": 0.0,
+            "power": 0.08,
+            "side_spin": 0.0,
+            "top_spin": 0.1
+          },
+          "called_pot": true,
+          "cue_final": [
+            0.95702,
+            0.99825
+          ],
+          "event_count": 13,
+          "first_hit": "14",
+          "foul": false,
+          "group_before": "stripes",
+          "ignored_separating_cushion_events": 0,
+          "legal_targets_before": [
+            "9",
+            "10",
+            "11",
+            "13",
+            "14",
+            "15"
+          ],
+          "phase_before": "regular",
+          "player": 1,
+          "pocket_events": [
+            [
+              "14",
+              "rb"
+            ]
+          ],
+          "pocketed": [
+            "14"
+          ],
+          "rail_after_contact": true,
+          "scratch": false,
+          "turn_after": 1,
+          "winner_after": null
+        },
+        "invalid_action": null,
+        "kind": "retained_called_pot",
+        "metrics": {
+          "own_after": 0.392661,
+          "positive_spin_gain": 0.0,
+          "zero_spin_after": 0.392661,
+          "zero_spin_called_pot": true,
+          "zero_spin_physics_valid": true
+        },
+        "reward": 0.577064,
+        "schema_valid": true
+      },
+      "trajectory_id": "traj_5294e1a9a14442409da2d51292f5c1ab"
+    }
+  },
+  "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+  "deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+  "planning_allowance_credits": "0.12",
+  "provider_dollar_autostop": false
+}

@@ -1,0 +1,562 @@
+{
+  "tokenizer_path": "/Users/aakulshresth/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/tokenizer.json",
+  "method": "system and user bodies joined by one newline; no chat template",
+  "without_advice": {
+    "count": 75,
+    "v14_total": 88822,
+    "v15_total": 86112,
+    "mean_saving": 36.13333333333333,
+    "min_saving": -46,
+    "max_saving": 67,
+    "rows": [
+      {
+        "id": 0,
+        "scenario": "broad_open",
+        "v14": 1338,
+        "v15": 1291,
+        "saving": 47
+      },
+      {
+        "id": 1,
+        "scenario": "broad_solids",
+        "v14": 1205,
+        "v15": 1140,
+        "saving": 65
+      },
+      {
+        "id": 2,
+        "scenario": "broad_stripes",
+        "v14": 1249,
+        "v15": 1194,
+        "saving": 55
+      },
+      {
+        "id": 3,
+        "scenario": "eight_solids",
+        "v14": 935,
+        "v15": 895,
+        "saving": 40
+      },
+      {
+        "id": 4,
+        "scenario": "eight_stripes",
+        "v14": 891,
+        "v15": 843,
+        "saving": 48
+      },
+      {
+        "id": 5,
+        "scenario": "last1_solids",
+        "v14": 890,
+        "v15": 838,
+        "saving": 52
+      },
+      {
+        "id": 6,
+        "scenario": "last1_stripes",
+        "v14": 967,
+        "v15": 932,
+        "saving": 35
+      },
+      {
+        "id": 7,
+        "scenario": "last2_solids",
+        "v14": 1148,
+        "v15": 1089,
+        "saving": 59
+      },
+      {
+        "id": 8,
+        "scenario": "last2_stripes",
+        "v14": 1235,
+        "v15": 1186,
+        "saving": 49
+      },
+      {
+        "id": 9,
+        "scenario": "bih_open",
+        "v14": 1575,
+        "v15": 1532,
+        "saving": 43
+      },
+      {
+        "id": 10,
+        "scenario": "bih_solids",
+        "v14": 1402,
+        "v15": 1373,
+        "saving": 29
+      },
+      {
+        "id": 11,
+        "scenario": "bih_stripes",
+        "v14": 1357,
+        "v15": 1332,
+        "saving": 25
+      },
+      {
+        "id": 12,
+        "scenario": "hard_no_clear",
+        "v14": 1306,
+        "v15": 1260,
+        "saving": 46
+      },
+      {
+        "id": 13,
+        "scenario": "hard_cut",
+        "v14": 1297,
+        "v15": 1260,
+        "saving": 37
+      },
+      {
+        "id": 14,
+        "scenario": "break",
+        "v14": 820,
+        "v15": 866,
+        "saving": -46
+      },
+      {
+        "id": 15,
+        "scenario": "broad_open",
+        "v14": 1231,
+        "v15": 1180,
+        "saving": 51
+      },
+      {
+        "id": 16,
+        "scenario": "broad_solids",
+        "v14": 1302,
+        "v15": 1254,
+        "saving": 48
+      },
+      {
+        "id": 17,
+        "scenario": "broad_stripes",
+        "v14": 1289,
+        "v15": 1236,
+        "saving": 53
+      },
+      {
+        "id": 18,
+        "scenario": "eight_solids",
+        "v14": 868,
+        "v15": 823,
+        "saving": 45
+      },
+      {
+        "id": 19,
+        "scenario": "eight_stripes",
+        "v14": 912,
+        "v15": 871,
+        "saving": 41
+      },
+      {
+        "id": 20,
+        "scenario": "last1_solids",
+        "v14": 984,
+        "v15": 940,
+        "saving": 44
+      },
+      {
+        "id": 21,
+        "scenario": "last1_stripes",
+        "v14": 902,
+        "v15": 856,
+        "saving": 46
+      },
+      {
+        "id": 22,
+        "scenario": "last2_solids",
+        "v14": 1191,
+        "v15": 1148,
+        "saving": 43
+      },
+      {
+        "id": 23,
+        "scenario": "last2_stripes",
+        "v14": 1264,
+        "v15": 1236,
+        "saving": 28
+      },
+      {
+        "id": 24,
+        "scenario": "bih_open",
+        "v14": 1610,
+        "v15": 1569,
+        "saving": 41
+      },
+      {
+        "id": 25,
+        "scenario": "bih_solids",
+        "v14": 1451,
+        "v15": 1405,
+        "saving": 46
+      },
+      {
+        "id": 26,
+        "scenario": "bih_stripes",
+        "v14": 1441,
+        "v15": 1406,
+        "saving": 35
+      },
+      {
+        "id": 27,
+        "scenario": "hard_no_clear",
+        "v14": 1282,
+        "v15": 1235,
+        "saving": 47
+      },
+      {
+        "id": 28,
+        "scenario": "hard_cut",
+        "v14": 1257,
+        "v15": 1218,
+        "saving": 39
+      },
+      {
+        "id": 29,
+        "scenario": "break",
+        "v14": 820,
+        "v15": 864,
+        "saving": -44
+      },
+      {
+        "id": 30,
+        "scenario": "broad_open",
+        "v14": 1371,
+        "v15": 1335,
+        "saving": 36
+      },
+      {
+        "id": 31,
+        "scenario": "broad_solids",
+        "v14": 1314,
+        "v15": 1276,
+        "saving": 38
+      },
+      {
+        "id": 32,
+        "scenario": "broad_stripes",
+        "v14": 1274,
+        "v15": 1229,
+        "saving": 45
+      },
+      {
+        "id": 33,
+        "scenario": "eight_solids",
+        "v14": 956,
+        "v15": 947,
+        "saving": 9
+      },
+      {
+        "id": 34,
+        "scenario": "eight_stripes",
+        "v14": 874,
+        "v15": 824,
+        "saving": 50
+      },
+      {
+        "id": 35,
+        "scenario": "last1_solids",
+        "v14": 891,
+        "v15": 844,
+        "saving": 47
+      },
+      {
+        "id": 36,
+        "scenario": "last1_stripes",
+        "v14": 950,
+        "v15": 913,
+        "saving": 37
+      },
+      {
+        "id": 37,
+        "scenario": "last2_solids",
+        "v14": 1245,
+        "v15": 1198,
+        "saving": 47
+      },
+      {
+        "id": 38,
+        "scenario": "last2_stripes",
+        "v14": 1247,
+        "v15": 1205,
+        "saving": 42
+      },
+      {
+        "id": 39,
+        "scenario": "bih_open",
+        "v14": 1606,
+        "v15": 1574,
+        "saving": 32
+      },
+      {
+        "id": 40,
+        "scenario": "bih_solids",
+        "v14": 1446,
+        "v15": 1420,
+        "saving": 26
+      },
+      {
+        "id": 41,
+        "scenario": "bih_stripes",
+        "v14": 1402,
+        "v15": 1368,
+        "saving": 34
+      },
+      {
+        "id": 42,
+        "scenario": "hard_no_clear",
+        "v14": 1217,
+        "v15": 1172,
+        "saving": 45
+      },
+      {
+        "id": 43,
+        "scenario": "hard_cut",
+        "v14": 1276,
+        "v15": 1229,
+        "saving": 47
+      },
+      {
+        "id": 44,
+        "scenario": "break",
+        "v14": 820,
+        "v15": 864,
+        "saving": -44
+      },
+      {
+        "id": 45,
+        "scenario": "broad_open",
+        "v14": 1331,
+        "v15": 1282,
+        "saving": 49
+      },
+      {
+        "id": 46,
+        "scenario": "broad_solids",
+        "v14": 1276,
+        "v15": 1237,
+        "saving": 39
+      },
+      {
+        "id": 47,
+        "scenario": "broad_stripes",
+        "v14": 1320,
+        "v15": 1274,
+        "saving": 46
+      },
+      {
+        "id": 48,
+        "scenario": "eight_solids",
+        "v14": 874,
+        "v15": 828,
+        "saving": 46
+      },
+      {
+        "id": 49,
+        "scenario": "eight_stripes",
+        "v14": 938,
+        "v15": 896,
+        "saving": 42
+      },
+      {
+        "id": 50,
+        "scenario": "last1_solids",
+        "v14": 975,
+        "v15": 970,
+        "saving": 5
+      },
+      {
+        "id": 51,
+        "scenario": "last1_stripes",
+        "v14": 953,
+        "v15": 915,
+        "saving": 38
+      },
+      {
+        "id": 52,
+        "scenario": "last2_solids",
+        "v14": 1196,
+        "v15": 1155,
+        "saving": 41
+      },
+      {
+        "id": 53,
+        "scenario": "last2_stripes",
+        "v14": 1238,
+        "v15": 1189,
+        "saving": 49
+      },
+      {
+        "id": 54,
+        "scenario": "bih_open",
+        "v14": 1610,
+        "v15": 1573,
+        "saving": 37
+      },
+      {
+        "id": 55,
+        "scenario": "bih_solids",
+        "v14": 1421,
+        "v15": 1382,
+        "saving": 39
+      },
+      {
+        "id": 56,
+        "scenario": "bih_stripes",
+        "v14": 1310,
+        "v15": 1279,
+        "saving": 31
+      },
+      {
+        "id": 57,
+        "scenario": "hard_no_clear",
+        "v14": 1229,
+        "v15": 1175,
+        "saving": 54
+      },
+      {
+        "id": 58,
+        "scenario": "hard_cut",
+        "v14": 1269,
+        "v15": 1223,
+        "saving": 46
+      },
+      {
+        "id": 59,
+        "scenario": "break",
+        "v14": 820,
+        "v15": 863,
+        "saving": -43
+      },
+      {
+        "id": 60,
+        "scenario": "broad_open",
+        "v14": 1353,
+        "v15": 1301,
+        "saving": 52
+      },
+      {
+        "id": 61,
+        "scenario": "broad_solids",
+        "v14": 1292,
+        "v15": 1229,
+        "saving": 63
+      },
+      {
+        "id": 62,
+        "scenario": "broad_stripes",
+        "v14": 1262,
+        "v15": 1215,
+        "saving": 47
+      },
+      {
+        "id": 63,
+        "scenario": "eight_solids",
+        "v14": 875,
+        "v15": 830,
+        "saving": 45
+      },
+      {
+        "id": 64,
+        "scenario": "eight_stripes",
+        "v14": 886,
+        "v15": 835,
+        "saving": 51
+      },
+      {
+        "id": 65,
+        "scenario": "last1_solids",
+        "v14": 960,
+        "v15": 916,
+        "saving": 44
+      },
+      {
+        "id": 66,
+        "scenario": "last1_stripes",
+        "v14": 965,
+        "v15": 926,
+        "saving": 39
+      },
+      {
+        "id": 67,
+        "scenario": "last2_solids",
+        "v14": 1256,
+        "v15": 1236,
+        "saving": 20
+      },
+      {
+        "id": 68,
+        "scenario": "last2_stripes",
+        "v14": 1174,
+        "v15": 1118,
+        "saving": 56
+      },
+      {
+        "id": 69,
+        "scenario": "bih_open",
+        "v14": 1499,
+        "v15": 1469,
+        "saving": 30
+      },
+      {
+        "id": 70,
+        "scenario": "bih_solids",
+        "v14": 1381,
+        "v15": 1366,
+        "saving": 15
+      },
+      {
+        "id": 71,
+        "scenario": "bih_stripes",
+        "v14": 1403,
+        "v15": 1380,
+        "saving": 23
+      },
+      {
+        "id": 72,
+        "scenario": "hard_no_clear",
+        "v14": 1295,
+        "v15": 1228,
+        "saving": 67
+      },
+      {
+        "id": 73,
+        "scenario": "hard_cut",
+        "v14": 1333,
+        "v15": 1286,
+        "saving": 47
+      },
+      {
+        "id": 74,
+        "scenario": "break",
+        "v14": 820,
+        "v15": 866,
+        "saving": -46
+      }
+    ]
+  },
+  "with_advice": [
+    {
+      "id": 1,
+      "scenario": "broad_solids",
+      "v14": 1721,
+      "v15": 1656,
+      "saving": 65
+    },
+    {
+      "id": 9,
+      "scenario": "bih_open",
+      "v14": 2190,
+      "v15": 2147,
+      "saving": 43
+    },
+    {
+      "id": 13,
+      "scenario": "hard_cut",
+      "v14": 1472,
+      "v15": 1435,
+      "saving": 37
+    }
+  ]
+}

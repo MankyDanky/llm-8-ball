@@ -1,0 +1,61 @@
+{
+  "bench_id": "bm_a1c16958ded947b48f831ef25f51fe74",
+  "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+  "cloud_runtime_content_hash": "f4e4eafe78bd1cb44f0871930e33632f682dfdadcb4c6aee4c07d259f1237454",
+  "diagnostic_pricing": {
+    "approved_projection_credits": "0.8114219040000000384",
+    "current_v4_diagnostic_bills_pending": [
+      "evr_b5b87c16875a4671b67d1ad072b3e4c5",
+      "evr_4e4e53b7e3864d4da587b260ed8da2d7",
+      "evr_1cfdda5b0bb549e1947cea63873d25a0",
+      "evr_3a14e2e89bd24d90bd54817814c6fa3a"
+    ],
+    "eval_run_ids": [
+      "evr_e4ecc9651c0c4faca1a34cfbc95808f7",
+      "evr_1589acd2f5d649ba852b4a1be242d3fd",
+      "evr_455723c156a549489709af61b61c0c01",
+      "evr_af34d13a4cda4085b145b9f08b0417a1"
+    ],
+    "largest_diagnostic_bill_credits": "0.0008637402750000001",
+    "passes_sample_cap": true,
+    "posted_diagnostic_bills_credits": {
+      "evr_1589acd2f5d649ba852b4a1be242d3fd": "0.0008637402750000001",
+      "evr_455723c156a549489709af61b61c0c01": "0.0005832672",
+      "evr_af34d13a4cda4085b145b9f08b0417a1": "0.0007541568",
+      "evr_e4ecc9651c0c4faca1a34cfbc95808f7": "0.0008035296"
+    },
+    "posted_diagnostic_total_credits": "0.0030046938750000001",
+    "price_reference_multiplier": "4",
+    "price_reference_source": "max_posted_v3_v4_same_state_price_only",
+    "projected_256_shot_credits_2x": "0.4057109520000000192",
+    "sample_cap_credits": "2",
+    "weighted_256_shot_reference_credits": "0.2028554760000000096"
+  },
+  "diagnostics": {
+    "0": {
+      "id": "bmd_da6d60d4831845ad889395becd21634d",
+      "local_preflight_failure": "TaskSpec tag exceeded 64 chars before provider call",
+      "submitted": true,
+      "superseded_runtime_sha256": "905fff841640af73cc5c71772e7d9af81548887cbece80538a164a9aef188319"
+    },
+    "1": {
+      "id": "bmd_c8eeab3ef87442edbd81034fa736353c",
+      "submitted": true
+    },
+    "2": {
+      "id": "bmd_7f673b09d29e4eaabd57c4040420faf9",
+      "submitted": true
+    },
+    "3": {
+      "id": "bmd_d0f8e8c945b7492a9e51d9f421bbf6e2",
+      "submitted": true
+    }
+  },
+  "eval_id": "evr_2bf039637d2948869866d5507863e282",
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "project_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+  "runtime_sha256": "a7864583aa44720113cb68e2acb6c9a14be91933544475c8fef216399cbcc6b1",
+  "sample_projection_credits": "0.8114219040000000384",
+  "sample_report_sha256": "e2d16b4ea00a10430f679c1e3f231105f81842eb25eb7dbb681f4db6c79e1698",
+  "spec_name": "eight-ball-diverse-postbreak-fullgame-hybrid-v4"
+}

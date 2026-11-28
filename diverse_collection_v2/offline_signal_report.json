@@ -1,0 +1,725 @@
+{
+  "limitations": [
+    "Selected witness tables are not representative of all games.",
+    "Counterfactuals are deterministic, not Qwen model samples.",
+    "Next-pot opportunity is a geometric proxy, not full-game win probability."
+  ],
+  "position_counterfactual": "same shot with side_spin=0",
+  "protocol": "offline-dense-reward-signal-v2",
+  "rows": [
+    {
+      "counterfactual_kind": "clean_defense",
+      "counterfactual_metrics": {
+        "opponent_after": 0.828015,
+        "opponent_before": 0.723497,
+        "positive_drop": 0.0
+      },
+      "counterfactual_reward": 0.21179,
+      "delta": 0.580622,
+      "scenario": "safety",
+      "split": "train",
+      "state_sha256": "b99e02b172509fc9fb250279f84498d8ae0b13ffc6dc7332db5e995bcd97c30a",
+      "task_id": 1,
+      "witness_kind": "clean_defense",
+      "witness_metrics": {
+        "opponent_after": 0.183829,
+        "opponent_before": 0.723497,
+        "positive_drop": 0.539668
+      },
+      "witness_reward": 0.792412
+    },
+    {
+      "counterfactual_kind": "retained_called_pot",
+      "counterfactual_metrics": {
+        "own_after": 0.036311,
+        "positive_spin_gain": 0.0,
+        "zero_spin_after": 0.036311,
+        "zero_spin_called_pot": true
+      },
+      "counterfactual_reward": 0.434524,
+      "delta": 0.412832,
+      "scenario": "position",
+      "split": "train",
+      "state_sha256": "bbf39a2e3594eb30cf77346faabfe218527da004e93d3bd2fa19ef6cd955097c",
+      "task_id": 2,
+      "witness_kind": "retained_called_pot",
+      "witness_metrics": {
+        "own_after": 0.815239,
+        "positive_spin_gain": 0.778928,
+        "zero_spin_after": 0.036311,
+        "zero_spin_called_pot": true
+      },
+      "witness_reward": 0.847356
+    },
+    {
+      "counterfactual_kind": "clean_defense",
+      "counterfactual_metrics": {
+        "opponent_after": 0.165009,
+        "opponent_before": 0.447347,
+        "positive_drop": 0.282338
+      },
+      "counterfactual_reward": 0.727446,
+      "delta": -0.03119,
+      "scenario": "safety",
+      "split": "train",
+      "state_sha256": "291e6ee2f64d32589b0d9245e1321766d9ee2f77d25029bd0eda005570d3e08d",
+      "task_id": 4,
+      "witness_kind": "clean_defense",
+      "witness_metrics": {
+        "opponent_after": 0.19784,
+        "opponent_before": 0.447347,
+        "positive_drop": 0.249507
+      },
+      "witness_reward": 0.696256
+    },
+    {
+      "counterfactual_kind": "retained_called_pot",
+      "counterfactual_metrics": {
+        "own_after": 0.149455,
+        "positive_spin_gain": 0.0,
+        "zero_spin_after": 0.149455,
+        "zero_spin_called_pot": true
+      },
+      "counterfactual_reward": 0.479782,
+      "delta": 0.099316,
+      "scenario": "position",
+      "split": "train",
+      "state_sha256": "06efe2d4e6dba516aa4c24a30ae1d8085fc79d04732ed06eeac2810c746fc53e",
+      "task_id": 5,
+      "witness_kind": "retained_called_pot",
+      "witness_metrics": {
+        "own_after": 0.336843,
+        "positive_spin_gain": 0.187388,
+        "zero_spin_after": 0.149455,
+        "zero_spin_called_pot": true
+      },
+      "witness_reward": 0.579098
+    },
+    {
+      "counterfactual_kind": "clean_defense",
+      "counterfactual_metrics": {
+        "opponent_after": 0.015634,
+        "opponent_before": 0.411417,
+        "positive_drop": 0.395783
+      },
+      "counterfactual_reward": 0.858573,
+      "delta": -0.080665,
+      "scenario": "safety",
+      "split": "train",
+      "state_sha256": "f23cd1c4506e6d5e1548150088fd5b16ff5201c559fbcd764db4e60b0739afd4",
+      "task_id": 7,
+      "witness_kind": "clean_defense",
+      "witness_metrics": {
+        "opponent_after": 0.100544,
+        "opponent_before": 0.411417,
+        "positive_drop": 0.310873
+      },
+      "witness_reward": 0.777908
+    },
+    {
+      "counterfactual_kind": "retained_called_pot",
+      "counterfactual_metrics": {
+        "own_after": 0.39077,
+        "positive_spin_gain": 0.0,
+        "zero_spin_after": 0.39077,
+        "zero_spin_called_pot": true
+      },
+      "counterfactual_reward": 0.576308,
+      "delta": 0.09121,
+      "scenario": "position",
+      "split": "train",
+      "state_sha256": "d7128bdab099ccc2690b9838a5f93ed40a8892a4e7385bbc6f0bb2d719e49739",
+      "task_id": 8,
+      "witness_kind": "retained_called_pot",
+      "witness_metrics": {
+        "own_after": 0.562865,
+        "positive_spin_gain": 0.172095,
+        "zero_spin_after": 0.39077,
+        "zero_spin_called_pot": true
+      },
+      "witness_reward": 0.667518
+    },
+    {
+      "counterfactual_kind": "foul_or_loss",
+      "counterfactual_metrics": {},
+      "counterfactual_reward": 0.0,
+      "delta": 0.545456,
+      "scenario": "safety",
+      "split": "train",
+      "state_sha256": "059330e13471559f2515907d13450b061edab149e759a592ad39ece033591dbd",
+      "task_id": 10,
+      "witness_kind": "clean_defense",
+      "witness_metrics": {
+        "opponent_after": 0.409367,
+        "opponent_before": 0.614514,
+        "positive_drop": 0.205147
+      },
+      "witness_reward": 0.545456
+    },
+    {
+      "counterfactual_kind": "retained_called_pot",
+      "counterfactual_metrics": {
+        "own_after": 0.383968,
+        "positive_spin_gain": 0.0,
+        "zero_spin_after": 0.383968,
+        "zero_spin_called_pot": true
+      },
+      "counterfactual_reward": 0.573587,
+      "delta": 0.179092,
+      "scenario": "position",
+      "split": "train",
+      "state_sha256": "7b200795aba7706e269603bd55ddd9b82d3e0573e001e17971eecafd8158a5f2",
+      "task_id": 11,
+      "witness_kind": "retained_called_pot",
+      "witness_metrics": {
+        "own_after": 0.721877,
+        "positive_spin_gain": 0.337909,
+        "zero_spin_after": 0.383968,
+        "zero_spin_called_pot": true
+      },
+      "witness_reward": 0.752679
+    },
+    {
+      "counterfactual_kind": "foul_or_loss",
+      "counterfactual_metrics": {},
+      "counterfactual_reward": 0.0,
+      "delta": 0.519475,
+      "scenario": "safety",
+      "split": "train",
+      "state_sha256": "9a405c9eb9dd108768be3e38768d4de0d5b67a1a3b3c714b12561abe214786ae",
+      "task_id": 13,
+      "witness_kind": "clean_defense",
+      "witness_metrics": {
+        "opponent_after": 0.441424,
+        "opponent_before": 0.629425,
+        "positive_drop": 0.188001
+      },
+      "witness_reward": 0.519475
+    },
+    {
+      "counterfactual_kind": "retained_called_pot",
+      "counterfactual_metrics": {
+        "own_after": 0.420015,
+        "positive_spin_gain": 0.0,
+        "zero_spin_after": 0.420015,
+        "zero_spin_called_pot": true
+      },
+      "counterfactual_reward": 0.588006,
+      "delta": 0.109392,
+      "scenario": "position",
+      "split": "train",
+      "state_sha256": "7e5770fd0cd76f47205b559a5110776db5b3dc2b9ff918aad54917ca868bf1b9",
+      "task_id": 14,
+      "witness_kind": "retained_called_pot",
+      "witness_metrics": {
+        "own_after": 0.626415,
+        "positive_spin_gain": 0.2064,
+        "zero_spin_after": 0.420015,
+        "zero_spin_called_pot": true
+      },
+      "witness_reward": 0.697398
+    },
+    {
+      "counterfactual_kind": "foul_or_loss",
+      "counterfactual_metrics": {},
+      "counterfactual_reward": 0.0,
+      "delta": 0.677033,
+      "scenario": "safety",
+      "split": "train",
+      "state_sha256": "bebddf6234298a9b55d2bda25acd1361a175a2daaaf36401071e4ed2466ea6df",
+      "task_id": 16,
+      "witness_kind": "clean_defense",
+      "witness_metrics": {
+        "opponent_after": 0.221309,
+        "opponent_before": 0.45759,
+        "positive_drop": 0.236281
+      },
+      "witness_reward": 0.677033
+    },
+    {
+      "counterfactual_kind": "retained_called_pot",
+      "counterfactual_metrics": {
+        "own_after": 0.357458,
+        "positive_spin_gain": 0.0,
+        "zero_spin_after": 0.357458,
+        "zero_spin_called_pot": true
+      },
+      "counterfactual_reward": 0.562983,
+      "delta": 0.100792,
+      "scenario": "position",
+      "split": "train",
+      "state_sha256": "0f8739a0dc8443f10cb7b9d2192590f937fcb205fc722615802cd4a5f419b5c2",
+      "task_id": 17,
+      "witness_kind": "retained_called_pot",
+      "witness_metrics": {
+        "own_after": 0.547631,
+        "positive_spin_gain": 0.190173,
+        "zero_spin_after": 0.357458,
+        "zero_spin_called_pot": true
+      },
+      "witness_reward": 0.663775
+    },
+    {
+      "counterfactual_kind": "clean_defense",
+      "counterfactual_metrics": {
+        "opponent_after": 0.27752,
+        "opponent_before": 0.652128,
+        "positive_drop": 0.374608
+      },
+      "counterfactual_reward": 0.681994,
+      "delta": -0.130123,
+      "scenario": "safety",
+      "split": "train",
+      "state_sha256": "0545226e6aa67ee546d8f4208e4a0d6c4de12dc52c30816ee599fcffe73cb2d0",
+      "task_id": 19,
+      "witness_kind": "clean_defense",
+      "witness_metrics": {
+        "opponent_after": 0.414492,
+        "opponent_before": 0.652128,
+        "positive_drop": 0.237636
+      },
+      "witness_reward": 0.551871
+    },
+    {
+      "counterfactual_kind": "retained_called_pot",
+      "counterfactual_metrics": {
+        "own_after": 0.412786,
+        "positive_spin_gain": 0.0,
+        "zero_spin_after": 0.412786,
+        "zero_spin_called_pot": true
+      },
+      "counterfactual_reward": 0.585114,
+      "delta": 0.095287,
+      "scenario": "position",
+      "split": "train",
+      "state_sha256": "38472c9cf59b787c7baa5a1fdbe5c6a09381de823e8547cfb7349388428583d6",
+      "task_id": 20,
+      "witness_kind": "retained_called_pot",
+      "witness_metrics": {
+        "own_after": 0.592572,
+        "positive_spin_gain": 0.179786,
+        "zero_spin_after": 0.412786,
+        "zero_spin_called_pot": true
+      },
+      "witness_reward": 0.680401
+    },
+    {
+      "counterfactual_kind": "clean_defense",
+      "counterfactual_metrics": {
+        "opponent_after": 0.630075,
+        "opponent_before": 0.588743,
+        "positive_drop": 0.0
+      },
+      "counterfactual_reward": 0.340451,
+      "delta": 0.259209,
+      "scenario": "safety",
+      "split": "train",
+      "state_sha256": "1d78ed7f6194b1c218c0b56d2d870caf8c00bb0198b073a8d47b45769ce4ab40",
+      "task_id": 22,
+      "witness_kind": "clean_defense",
+      "witness_metrics": {
+        "opponent_after": 0.344172,
+        "opponent_before": 0.588743,
+        "positive_drop": 0.244571
+      },
+      "witness_reward": 0.59966
+    },
+    {
+      "counterfactual_kind": "retained_called_pot",
+      "counterfactual_metrics": {
+        "own_after": 0.376194,
+        "positive_spin_gain": 0.0,
+        "zero_spin_after": 0.376194,
+        "zero_spin_called_pot": true
+      },
+      "counterfactual_reward": 0.570478,
+      "delta": 0.176555,
+      "scenario": "position",
+      "split": "train",
+      "state_sha256": "0b8443248279c862a1c89aff5581dbab905c4aa8aa1f4bc7cc644d3f69e7f682",
+      "task_id": 23,
+      "witness_kind": "retained_called_pot",
+      "witness_metrics": {
+        "own_after": 0.709317,
+        "positive_spin_gain": 0.333123,
+        "zero_spin_after": 0.376194,
+        "zero_spin_called_pot": true
+      },
+      "witness_reward": 0.747033
+    },
+    {
+      "counterfactual_kind": "clean_defense",
+      "counterfactual_metrics": {
+        "opponent_after": 0.0,
+        "opponent_before": 0.38093,
+        "positive_drop": 0.38093
+      },
+      "counterfactual_reward": 0.864279,
+      "delta": -0.004997,
+      "scenario": "safety",
+      "split": "train",
+      "state_sha256": "af99078ae7293dad0c29b98c6ab9dc4c05985cc32af0378440593acb027b9f38",
+      "task_id": 25,
+      "witness_kind": "clean_defense",
+      "witness_metrics": {
+        "opponent_after": 0.00526,
+        "opponent_before": 0.38093,
+        "positive_drop": 0.37567
+      },
+      "witness_reward": 0.859282
+    },
+    {
+      "counterfactual_kind": "retained_called_pot",
+      "counterfactual_metrics": {
+        "own_after": 0.283337,
+        "positive_spin_gain": 0.0,
+        "zero_spin_after": 0.283337,
+        "zero_spin_called_pot": true
+      },
+      "counterfactual_reward": 0.533335,
+      "delta": 0.133155,
+      "scenario": "position",
+      "split": "train",
+      "state_sha256": "fd2c5459965e62de33e05a68b912deba7483ed432ae0003d539c7808f49a2a88",
+      "task_id": 26,
+      "witness_kind": "retained_called_pot",
+      "witness_metrics": {
+        "own_after": 0.534573,
+        "positive_spin_gain": 0.251236,
+        "zero_spin_after": 0.283337,
+        "zero_spin_called_pot": true
+      },
+      "witness_reward": 0.66649
+    },
+    {
+      "counterfactual_kind": "clean_defense",
+      "counterfactual_metrics": {
+        "opponent_after": 0.222237,
+        "opponent_before": 0.519972,
+        "positive_drop": 0.297735
+      },
+      "counterfactual_reward": 0.694866,
+      "delta": -0.055955,
+      "scenario": "safety",
+      "split": "train",
+      "state_sha256": "3e68c531978948c2351ad4664628b705549dfaeb9eb02a4d46aac3f7ba49b9d3",
+      "task_id": 28,
+      "witness_kind": "clean_defense",
+      "witness_metrics": {
+        "opponent_after": 0.281137,
+        "opponent_before": 0.519972,
+        "positive_drop": 0.238835
+      },
+      "witness_reward": 0.638911
+    },
+    {
+      "counterfactual_kind": "retained_called_pot",
+      "counterfactual_metrics": {
+        "own_after": 0.45016,
+        "positive_spin_gain": 0.0,
+        "zero_spin_after": 0.45016,
+        "zero_spin_called_pot": true
+      },
+      "counterfactual_reward": 0.600064,
+      "delta": 0.161124,
+      "scenario": "position",
+      "split": "train",
+      "state_sha256": "67edd0e568ea871a568cd5e2e0bf76ac06314ed7576eba4901aedb85344a5a9c",
+      "task_id": 29,
+      "witness_kind": "retained_called_pot",
+      "witness_metrics": {
+        "own_after": 0.754168,
+        "positive_spin_gain": 0.304008,
+        "zero_spin_after": 0.45016,
+        "zero_spin_called_pot": true
+      },
+      "witness_reward": 0.761188
+    },
+    {
+      "counterfactual_kind": "clean_defense",
+      "counterfactual_metrics": {
+        "opponent_after": 0.509977,
+        "opponent_before": 0.722088,
+        "positive_drop": 0.212111
+      },
+      "counterfactual_reward": 0.482148,
+      "delta": 0.457852,
+      "scenario": "safety",
+      "split": "train",
+      "state_sha256": "9c1cb66f7b9fe3091c2c145e05477db6bd21b5f492eef913ff76fd582c97b96c",
+      "task_id": 31,
+      "witness_kind": "clean_defense",
+      "witness_metrics": {
+        "opponent_after": 0.0,
+        "opponent_before": 0.722088,
+        "positive_drop": 0.722088
+      },
+      "witness_reward": 0.94
+    },
+    {
+      "counterfactual_kind": "retained_called_pot",
+      "counterfactual_metrics": {
+        "own_after": 0.573539,
+        "positive_spin_gain": 0.0,
+        "zero_spin_after": 0.573539,
+        "zero_spin_called_pot": true
+      },
+      "counterfactual_reward": 0.649416,
+      "delta": 0.0899,
+      "scenario": "position",
+      "split": "train",
+      "state_sha256": "d0be0b9748842b444fe2c6703bba44c59452525f399a41859458c311093c25f1",
+      "task_id": 32,
+      "witness_kind": "retained_called_pot",
+      "witness_metrics": {
+        "own_after": 0.743162,
+        "positive_spin_gain": 0.169623,
+        "zero_spin_after": 0.573539,
+        "zero_spin_called_pot": true
+      },
+      "witness_reward": 0.739316
+    },
+    {
+      "counterfactual_kind": "foul_or_loss",
+      "counterfactual_metrics": {},
+      "counterfactual_reward": 0.0,
+      "delta": 0.627687,
+      "scenario": "safety",
+      "split": "train",
+      "state_sha256": "8daa1417f887bb4a0c2b252afc1c4bdfb98d456ec8ee9bb5fce4d6ce58fc02f4",
+      "task_id": 34,
+      "witness_kind": "clean_defense",
+      "witness_metrics": {
+        "opponent_after": 0.307838,
+        "opponent_before": 0.567109,
+        "positive_drop": 0.259271
+      },
+      "witness_reward": 0.627687
+    },
+    {
+      "counterfactual_kind": "retained_called_pot",
+      "counterfactual_metrics": {
+        "own_after": 0.281815,
+        "positive_spin_gain": 0.0,
+        "zero_spin_after": 0.281815,
+        "zero_spin_called_pot": true
+      },
+      "counterfactual_reward": 0.532726,
+      "delta": 0.27453,
+      "scenario": "position",
+      "split": "train",
+      "state_sha256": "705fdb562278d313a28de5ddc4c489eeaf2ec9b014e4e3a73047fb50243d5daf",
+      "task_id": 35,
+      "witness_kind": "retained_called_pot",
+      "witness_metrics": {
+        "own_after": 0.799796,
+        "positive_spin_gain": 0.517981,
+        "zero_spin_after": 0.281815,
+        "zero_spin_called_pot": true
+      },
+      "witness_reward": 0.807256
+    },
+    {
+      "counterfactual_kind": "clean_defense",
+      "counterfactual_metrics": {
+        "opponent_after": 0.89255,
+        "opponent_before": 0.64403,
+        "positive_drop": 0.0
+      },
+      "counterfactual_reward": 0.169843,
+      "delta": 0.359975,
+      "scenario": "safety",
+      "split": "test",
+      "state_sha256": "ce35a3e901b2454082a4f3769107039b6a9bbd3fcbef999349fdbce2208602bd",
+      "task_id": 1,
+      "witness_kind": "clean_defense",
+      "witness_metrics": {
+        "opponent_after": 0.435148,
+        "opponent_before": 0.64403,
+        "positive_drop": 0.208882
+      },
+      "witness_reward": 0.529818
+    },
+    {
+      "counterfactual_kind": "retained_called_pot",
+      "counterfactual_metrics": {
+        "own_after": 0.194866,
+        "positive_spin_gain": 0.0,
+        "zero_spin_after": 0.194866,
+        "zero_spin_called_pot": true
+      },
+      "counterfactual_reward": 0.497946,
+      "delta": 0.192856,
+      "scenario": "position",
+      "split": "test",
+      "state_sha256": "2b9a70c0552750084e346618f6c909772c3fc3230ea4299e2adeebff835fc36c",
+      "task_id": 2,
+      "witness_kind": "retained_called_pot",
+      "witness_metrics": {
+        "own_after": 0.558745,
+        "positive_spin_gain": 0.363879,
+        "zero_spin_after": 0.194866,
+        "zero_spin_called_pot": true
+      },
+      "witness_reward": 0.690802
+    },
+    {
+      "counterfactual_kind": "clean_defense",
+      "counterfactual_metrics": {
+        "opponent_after": 0.021377,
+        "opponent_before": 0.365025,
+        "positive_drop": 0.343648
+      },
+      "counterfactual_reward": 0.839199,
+      "delta": -0.007181,
+      "scenario": "safety",
+      "split": "test",
+      "state_sha256": "6465e73ff20325f7bc35193b459d715fc86d396f366e9fcb278c208cf792d044",
+      "task_id": 4,
+      "witness_kind": "clean_defense",
+      "witness_metrics": {
+        "opponent_after": 0.028936,
+        "opponent_before": 0.365025,
+        "positive_drop": 0.336089
+      },
+      "witness_reward": 0.832018
+    },
+    {
+      "counterfactual_kind": "retained_called_pot",
+      "counterfactual_metrics": {
+        "own_after": 0.378484,
+        "positive_spin_gain": 0.0,
+        "zero_spin_after": 0.378484,
+        "zero_spin_called_pot": true
+      },
+      "counterfactual_reward": 0.571394,
+      "delta": 0.088223,
+      "scenario": "position",
+      "split": "test",
+      "state_sha256": "787150e72ecf8464a6a76684152a755e958e9a0301c7dfd6487915cce332f0db",
+      "task_id": 5,
+      "witness_kind": "retained_called_pot",
+      "witness_metrics": {
+        "own_after": 0.544943,
+        "positive_spin_gain": 0.166459,
+        "zero_spin_after": 0.378484,
+        "zero_spin_called_pot": true
+      },
+      "witness_reward": 0.659617
+    },
+    {
+      "counterfactual_kind": "foul_or_loss",
+      "counterfactual_metrics": {},
+      "counterfactual_reward": 0.0,
+      "delta": 0.536462,
+      "scenario": "safety",
+      "split": "test",
+      "state_sha256": "9f17e83fcc968d86bf9b173d723a3ac23d665803a3bad26aeae821aa124e5eec",
+      "task_id": 7,
+      "witness_kind": "clean_defense",
+      "witness_metrics": {
+        "opponent_after": 0.454443,
+        "opponent_before": 0.727275,
+        "positive_drop": 0.272832
+      },
+      "witness_reward": 0.536462
+    },
+    {
+      "counterfactual_kind": "retained_called_pot",
+      "counterfactual_metrics": {
+        "own_after": 0.433983,
+        "positive_spin_gain": 0.0,
+        "zero_spin_after": 0.433983,
+        "zero_spin_called_pot": true
+      },
+      "counterfactual_reward": 0.593593,
+      "delta": 0.179809,
+      "scenario": "position",
+      "split": "test",
+      "state_sha256": "edf1f6559b22a2693f7b17a80b40c2fe90f9848fc092b3c46d257a399e99972b",
+      "task_id": 8,
+      "witness_kind": "retained_called_pot",
+      "witness_metrics": {
+        "own_after": 0.773245,
+        "positive_spin_gain": 0.339262,
+        "zero_spin_after": 0.433983,
+        "zero_spin_called_pot": true
+      },
+      "witness_reward": 0.773402
+    },
+    {
+      "counterfactual_kind": "foul_or_loss",
+      "counterfactual_metrics": {},
+      "counterfactual_reward": 0.0,
+      "delta": 0.602618,
+      "scenario": "safety",
+      "split": "test",
+      "state_sha256": "7bf486ae1a0a5cc4d7f1ab10a334297783962a20fe7b96d28d7aed955daf1de2",
+      "task_id": 10,
+      "witness_kind": "clean_defense",
+      "witness_metrics": {
+        "opponent_after": 0.370874,
+        "opponent_before": 0.68316,
+        "positive_drop": 0.312286
+      },
+      "witness_reward": 0.602618
+    },
+    {
+      "counterfactual_kind": "retained_called_pot",
+      "counterfactual_metrics": {
+        "own_after": 0.511906,
+        "positive_spin_gain": 0.0,
+        "zero_spin_after": 0.511906,
+        "zero_spin_called_pot": true
+      },
+      "counterfactual_reward": 0.624762,
+      "delta": 0.094411,
+      "scenario": "position",
+      "split": "test",
+      "state_sha256": "0ba919219c4d4e0d3d030f63ecc02988439aa8944b30539844932f16b596bb76",
+      "task_id": 11,
+      "witness_kind": "retained_called_pot",
+      "witness_metrics": {
+        "own_after": 0.690039,
+        "positive_spin_gain": 0.178133,
+        "zero_spin_after": 0.511906,
+        "zero_spin_called_pot": true
+      },
+      "witness_reward": 0.719173
+    }
+  ],
+  "safety_counterfactual": "same shot with angle+12deg",
+  "summary": {
+    "position": {
+      "counterfactual_better": 0,
+      "counterfactual_kinds": {
+        "retained_called_pot": 16
+      },
+      "counterfactual_mean": 0.560876,
+      "mean_delta": 0.154905,
+      "states": 16,
+      "witness_better": 16,
+      "witness_kinds": {
+        "retained_called_pot": 16
+      },
+      "witness_mean": 0.715781,
+      "witness_tied": 0
+    },
+    "safety": {
+      "counterfactual_better": 6,
+      "counterfactual_kinds": {
+        "clean_defense": 10,
+        "foul_or_loss": 6
+      },
+      "counterfactual_mean": 0.366912,
+      "mean_delta": 0.303517,
+      "states": 16,
+      "witness_better": 10,
+      "witness_kinds": {
+        "clean_defense": 16
+      },
+      "witness_mean": 0.670429,
+      "witness_tied": 0
+    }
+  }
+}

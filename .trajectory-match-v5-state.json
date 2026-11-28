@@ -1,0 +1,23 @@
+{
+  "deployments": {
+    "dpy_03a842c9aa154fc48ab6e6334adb1896": {
+      "bench_id": "bm_85305dea552e4a2bb7f747d893462b48",
+      "diagnostics": {
+        "0": "bmd_7a4f073417474942998645fcfacd4085",
+        "1": "bmd_ca09c5e97d6e4b7592c581bf0fd6af7b"
+      },
+      "evals": {
+        "claude": "evr_8f89c7eb98fe49998552b9dc4ab77713",
+        "gpt": "evr_9f57942b50d14f198c41e9cb1a3eb42d"
+      }
+    },
+    "dpy_985a08d1b4364e8a88cc9fe3659bc532": {
+      "bench_id": "bm_a4bca23711694ed5a98cd4ac3916c92c",
+      "evals": {
+        "claude": "evr_a28ad05807284ee2813d8a55fb031c40",
+        "gpt": "evr_a552a5a7bc9e43f290c9f776507e759c"
+      }
+    }
+  },
+  "runtime_sha256": "a38a2368986b6904090ce3f90b288e2bebb6f4c65ebc8e581c9c16a5c3c6fbf5"
+}

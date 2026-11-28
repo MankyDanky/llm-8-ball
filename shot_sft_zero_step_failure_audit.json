@@ -1,0 +1,43 @@
+{
+  "version": "shot-sft-zero-step-failure-audit-v1",
+  "audited_at_utc": "2026-11-26T18:53:06Z",
+  "organization_key": "sf-hackathon",
+  "baseline_run_id": "trn_7a9c5206ed11476a8d15aaaffdaf4a54",
+  "baseline_run_status": "failed",
+  "baseline_failure": {
+    "type": "api_error",
+    "code": "run_failed",
+    "message": "The run failed because of an internal error. Details have been reported for investigation.",
+    "context": {"stage": "training"}
+  },
+  "baseline_completed_steps": 0,
+  "baseline_step_metrics": 0,
+  "baseline_heldout_loss_points": 0,
+  "baseline_step_zero_checkpoint_id": "cpt_d3de15c0-6fa3-42af-b1f0-8444d74d1e90",
+  "baseline_step_zero_checkpoint_deployable": true,
+  "dataset_id": "dset_a17f586721ce6fe0c995996f921fdd3b",
+  "dataset_status": "finalized",
+  "dataset_train_count": 11726,
+  "dataset_heldout_count": 621,
+  "heldout_source_eval_run_id": "evr_510b48b98d3b45b98d959d870c7dd51a",
+  "heldout_source_eval_trajectories": 1200,
+  "selected_heldout_count": 621,
+  "selection": "completed, ENV_DONE, reward >= 0.78",
+  "payload_audit": {
+    "trajectories_retrieved_with_steps": 621,
+    "exactly_one_step": 621,
+    "exactly_system_user_assistant_roles": 621,
+    "nonempty_json_object_assistant_answers": 621,
+    "assistant_finish_reason_stop": 621,
+    "assistant_prompt_and_completion_token_metadata_present": 621,
+    "tool_call_anomalies": 0,
+    "malformed_or_empty_message_anomalies": 0,
+    "turns_over_or_equal_to_4096_tokens": 0,
+    "max_prompt_plus_completion_tokens": 1696,
+    "max_token_trajectory_id": "traj_828d02ead4df471fb9808e2ed1e2b9db",
+    "max_token_prompt_tokens": 1582,
+    "max_token_completion_tokens": 114
+  },
+  "interpretation": "The public run failure is generic. The completed payload audit finds no malformed, empty, or over-limit heldout turn. This does not identify whether the trainer, validation implementation, parent checkpoint loading, or an internal service failed.",
+  "next_diagnostic": "A separately keyed one-step, batch-one, validation-disabled SFT probe on the finalized dataset and original playable parent checkpoint isolates whether a training update can complete; verify an actual step-one metric and checkpoint before any larger run."
+}

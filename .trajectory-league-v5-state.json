@@ -1,0 +1,194 @@
+{
+  "operations": {
+    "09efb3cee61dca51402364b02e3bd8293f2ce934a468e77e3ecc8dfb00e97570": {
+      "bench_id": "bm_9309a69ca94d4063a503aa163e330a2d",
+      "idempotency_key": "8ac30339-ed03-50a1-b687-18a91d999472",
+      "operation_id": "iop_0c8c9a2d400c900c366e5cbd2d98a3ec",
+      "request": {
+        "kind": "upload",
+        "project_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "spec": {
+          "deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+          "opponent": "frozen",
+          "runtime_digest": "c27086fb21b60ffd43eabf1a1f0ee027002271e43d08a1df9cad2bdd4fa01b22",
+          "search_simulations": null,
+          "spec_name": "eight-ball-post-break-league-v5-prompt",
+          "test_games": 80,
+          "train_games": 1000
+        }
+      }
+    },
+    "4adf410870cc8b33b4e858ff294f7c492ec05352e01bc9425210b2a57ca8d34c": {
+      "diagnostic_id": "bmd_8a3a3446775e4c1992a28a469fd35256",
+      "idempotency_key": "50686ca0-728f-5982-a1a3-4aa4f4137b5b",
+      "request": {
+        "episode_id": 0,
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "spec": {
+          "deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+          "opponent": "frozen",
+          "runtime_digest": "c27086fb21b60ffd43eabf1a1f0ee027002271e43d08a1df9cad2bdd4fa01b22",
+          "search_simulations": null,
+          "spec_name": "eight-ball-post-break-league-v5-prompt",
+          "test_games": 80,
+          "train_games": 1000
+        }
+      },
+      "submitted": true
+    },
+    "4e3006b24efb4fc9efde6b8d3fe69918446eb2a69b5b3cc2b2449aa6dcac94f5": {
+      "idempotency_key": "66aca9c4-b502-5424-bde5-6601d16e7917",
+      "request": {
+        "bench_id": "bm_9309a69ca94d4063a503aa163e330a2d",
+        "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+        "kind": "baseline",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "primary",
+        "task_count": 80,
+        "task_split": "test"
+      },
+      "run_id": "evr_067c9e1174034749a3d5adc8722b84a3"
+    },
+    "a3b7f3458b8c436ed16451d93dc446379523f5532d13d37f244325bae299397d": {
+      "diagnostic_id": "bmd_9090002df8054c13b41f502ed3bb18a1",
+      "idempotency_key": "36419790-a2f7-5633-a8c8-5a74a4099996",
+      "request": {
+        "episode_id": 1,
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "spec": {
+          "deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+          "opponent": "frozen",
+          "runtime_digest": "c27086fb21b60ffd43eabf1a1f0ee027002271e43d08a1df9cad2bdd4fa01b22",
+          "search_simulations": null,
+          "spec_name": "eight-ball-post-break-league-v5-prompt",
+          "test_games": 80,
+          "train_games": 1000
+        }
+      },
+      "submitted": true
+    },
+    "c2fab33d1596e5da20f063381241da2df6446227e5e4ce487bc9599464bb0be0": {
+      "idempotency_key": "b362f4ef-997c-5668-ac9c-1cc0da0b7722",
+      "request": {
+        "bench_id": "bm_a0233a4c21c84f0b8e931fffd7a2aab6",
+        "checkpoint_id": "cpt_1bd844a8-dc88-47e9-8163-04062e6c27d0",
+        "kind": "baseline",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "replicate": "primary",
+        "task_count": 80,
+        "task_split": "test"
+      },
+      "run_id": "evr_666dfdadcd6345888f0ca119e43a097b"
+    },
+    "c88c067fc38a5ce1f181f09d88c79d1ba93cff877b869104d13ca82e44ca6b21": {
+      "diagnostic_id": "bmd_7639152188d54ba6810c0bf2c9720d5b",
+      "idempotency_key": "7133e35e-4c6d-520e-912f-00953a973366",
+      "request": {
+        "episode_id": 0,
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "spec": {
+          "deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+          "opponent": "frozen",
+          "runtime_digest": "e7a14067c89f4313919b9352362e8e95f889ffc5eae21e36cbf5a3bf97fe0eed",
+          "search_simulations": null,
+          "spec_name": "eight-ball-post-break-league-v5-prompt",
+          "test_games": 80,
+          "train_games": 1000
+        }
+      },
+      "submitted": true
+    },
+    "ecef7136b26ff0567be49c3a856c56a53819155ea68af1af91665281bbef5306": {
+      "diagnostic_id": "bmd_cb5dad1abbac4f81959312a601fb297f",
+      "idempotency_key": "a733adb4-acda-55f1-80be-9776c852026e",
+      "request": {
+        "episode_id": 1,
+        "kind": "diagnose",
+        "model": "Qwen/Qwen3.6-35B-A3B",
+        "options": {
+          "max_output_tokens_per_trajectory": 81920,
+          "max_output_tokens_per_turn": 1024,
+          "max_turns_per_trajectory": 200,
+          "reasoning_effort": "off",
+          "temperature": 0.0,
+          "trajectory_timeout_seconds": 7200
+        },
+        "spec": {
+          "deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+          "opponent": "frozen",
+          "runtime_digest": "e7a14067c89f4313919b9352362e8e95f889ffc5eae21e36cbf5a3bf97fe0eed",
+          "search_simulations": null,
+          "spec_name": "eight-ball-post-break-league-v5-prompt",
+          "test_games": 80,
+          "train_games": 1000
+        }
+      },
+      "submitted": true
+    },
+    "fef05a6d20d64c7d770c62aee206301ad7942922238bb350d511deb840d3023e": {
+      "bench_id": "bm_a0233a4c21c84f0b8e931fffd7a2aab6",
+      "idempotency_key": "8e0e95a0-ccfa-572d-8bc5-8214ac4d0f3e",
+      "operation_id": "iop_8068e9a288b955b2af927084f5b8eea2",
+      "request": {
+        "kind": "upload",
+        "project_id": "agt_3cba480f6c9941af8108360e76ac4be5",
+        "spec": {
+          "deployment_id": "dpy_03a842c9aa154fc48ab6e6334adb1896",
+          "opponent": "frozen",
+          "runtime_digest": "e7a14067c89f4313919b9352362e8e95f889ffc5eae21e36cbf5a3bf97fe0eed",
+          "search_simulations": null,
+          "spec_name": "eight-ball-post-break-league-v5-prompt",
+          "test_games": 80,
+          "train_games": 1000
+        }
+      }
+    }
+  },
+  "specs": {
+    "8a407536d97841e9a3d58e9537d6f8b135e39a4ea3fc1e97dd791cea12bf2902": "bm_9309a69ca94d4063a503aa163e330a2d",
+    "ff117e5b5c8125ada178deeed3eab2bd87480341c4dad8537d0024afe3cf045c": "bm_a0233a4c21c84f0b8e931fffd7a2aab6"
+  }
+}

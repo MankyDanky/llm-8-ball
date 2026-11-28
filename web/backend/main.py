@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import hmac
 import json
 import os
 
@@ -72,17 +71,6 @@ async def _payload(request: Request) -> dict:
     return result
 
 
-def _access(request: Request) -> None:
-    expected = os.environ.get("GAME_ACCESS_CODE")
-    if ((os.environ.get("VERCEL") or os.environ.get("VERCEL_ENV")) and
-            not expected and os.environ.get("PUBLIC_GAME") != "1"):
-        raise HTTPException(503, "Set GAME_ACCESS_CODE or PUBLIC_GAME=1 on Vercel")
-    if expected and not hmac.compare_digest(
-        request.headers.get("x-game-access-code", ""), expected
-    ):
-        raise HTTPException(401, "Invalid access code")
-
-
 def _deployment_id() -> str:
     value = os.environ.get("TRAJECTORY_DEPLOYMENT_ID", DEFAULT_DEPLOYMENT_ID)
     if not value.startswith("dpy_") or len(value) > 100:
@@ -105,16 +93,11 @@ def health() -> dict:
         _deployment_id()
     except RuntimeError as exc:
         raise HTTPException(503, str(exc)) from exc
-    if ((os.environ.get("VERCEL") or os.environ.get("VERCEL_ENV")) and
-            not os.environ.get("GAME_ACCESS_CODE") and
-            os.environ.get("PUBLIC_GAME") != "1"):
-        raise HTTPException(503, "Set GAME_ACCESS_CODE or PUBLIC_GAME=1 on Vercel")
     return {"ok": True}
 
 
 @app.post("/api/reset")
 async def reset(request: Request) -> dict:
-    _access(request)
     payload = await _payload(request)
     if set(payload) - {"rack_seed"}:
         raise HTTPException(400, "Reset accepts only an optional rack_seed")
@@ -159,7 +142,6 @@ async def shot(request: Request) -> dict:
 
 @app.post("/api/bot")
 async def bot(request: Request) -> dict:
-    _access(request)
     payload = await _payload(request)
     if set(payload) != {"session"}:
         raise HTTPException(400, "Bot requires session")

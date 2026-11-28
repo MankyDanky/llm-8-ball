@@ -14,11 +14,8 @@ let lastAnimation = null;
 let generation = 0;
 let callMenuOpen = false;
 let lastPocketClipKey = null;
-let accessCodePromise = null;
-let finishAccessPrompt = null;
 
 const GAME_STORAGE_KEY = 'pool-game-v1';
-const ACCESS_CODE_KEY = 'pool-access-code';
 
 const byId = (id) => document.getElementById(id);
 const canvas = byId('table');
@@ -783,59 +780,21 @@ function restoreGame() {
   return null;
 }
 
-function accessCode() {
-  try { return sessionStorage.getItem(ACCESS_CODE_KEY) || ''; }
-  catch (_) { return ''; }
-}
-
-function forgetAccessCode() {
-  try { sessionStorage.removeItem(ACCESS_CODE_KEY); } catch (_) { /* Ignore. */ }
-}
-
-function askForAccessCode(message = '') {
-  if (accessCodePromise) return accessCodePromise;
-  byId('accessError').textContent = message;
-  byId('accessCode').value = '';
-  byId('accessDialog').showModal();
-  byId('accessCode').focus();
-  accessCodePromise = new Promise((resolve) => { finishAccessPrompt = resolve; });
-  return accessCodePromise;
-}
-
-function closeAccessPrompt(code = null) {
-  if (!accessCodePromise) return;
-  byId('accessDialog').close();
-  const resolve = finishAccessPrompt;
-  finishAccessPrompt = null;
-  accessCodePromise = null;
-  resolve(code);
-}
-
 async function post(path, payload = {}) {
   const body = path === 'reset' ? payload : path === 'shot' ?
     { session: state.session, action: payload } : { session: state.session };
-  while (true) {
-    const headers = { 'Content-Type': 'application/json' };
-    const code = accessCode();
-    if (code) headers['X-Game-Access-Code'] = code;
-    const response = await fetch(`/api/${path}`, {
-      method: 'POST', headers, body: JSON.stringify(body),
-    });
-    let data;
-    try { data = await response.json(); }
-    catch (_) { throw new Error(`Request failed (${response.status})`); }
-    if (response.status === 401) {
-      forgetAccessCode();
-      const entered = await askForAccessCode(code ? 'That access code did not work.' : '');
-      if (entered === null) throw new Error('An access code is required to play.');
-      try { sessionStorage.setItem(ACCESS_CODE_KEY, entered); } catch (_) { /* Ignore. */ }
-      continue;
-    }
-    if (!response.ok) throw new Error(data.error ||
-      (typeof data.detail === 'string' ? data.detail : '') ||
-      `Request failed (${response.status})`);
-    return data;
-  }
+  const response = await fetch(`/api/${path}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  });
+  let data;
+  try { data = await response.json(); }
+  catch (_) { throw new Error(`Request failed (${response.status})`); }
+  if (!response.ok) throw new Error(data?.error ||
+    (typeof data?.detail === 'string' ? data.detail : '') ||
+    `Request failed (${response.status})`);
+  return data;
 }
 
 function scheduleBot(token) {
@@ -1074,16 +1033,6 @@ byId('helpOpen').onclick = () => byId('helpDialog').showModal();
 byId('helpClose').onclick = () => byId('helpDialog').close();
 byId('helpDialog').addEventListener('click', (event) => {
   if (event.target === byId('helpDialog')) byId('helpDialog').close();
-});
-byId('accessForm').addEventListener('submit', (event) => {
-  event.preventDefault();
-  const code = byId('accessCode').value.trim();
-  if (code) closeAccessPrompt(code);
-});
-byId('accessCancel').onclick = () => closeAccessPrompt();
-byId('accessDialog').addEventListener('cancel', (event) => {
-  event.preventDefault();
-  closeAccessPrompt();
 });
 window.addEventListener('resize', draw);
 window.addEventListener('scroll', draw, { passive: true });

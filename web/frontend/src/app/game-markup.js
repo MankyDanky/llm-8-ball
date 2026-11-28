@@ -51,14 +51,4 @@ export const gameMarkup = `
     <details class="shot-history"><summary>Shot log</summary><div class="shot-history-content" id="shotHistory">No shots yet.</div></details>
   </div>
 </dialog>
-<dialog class="access-dialog" id="accessDialog" aria-labelledby="accessTitle">
-  <form id="accessForm" method="dialog">
-    <h2 id="accessTitle">Enter access code</h2>
-    <p>This game needs an access code.</p>
-    <label for="accessCode">Access code</label>
-    <input id="accessCode" type="password" autocomplete="off" required>
-    <p class="access-error" id="accessError" role="alert"></p>
-    <div class="access-actions"><button class="text-button" id="accessCancel" type="button">Cancel</button><button class="new-button" type="submit">Continue</button></div>
-  </form>
-</dialog>
 `;

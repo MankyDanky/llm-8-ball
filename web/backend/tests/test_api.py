@@ -101,7 +101,7 @@ def test_independent_games_and_multishot_round_trip(monkeypatch):
         assert untouched["history"] == []
 
 
-def test_tamper_bad_seed_and_access_code(monkeypatch):
+def test_tamper_bad_seed_and_invalid_bot_session(monkeypatch):
     monkeypatch.setenv("POOL_SESSION_SECRET", "offline-tests-use-this-long-secret-12345")
     with TestClient(app) as client:
         assert client.post("/api/reset", json={"rack_seed": None}).status_code == 400
@@ -114,14 +114,8 @@ def test_tamper_bad_seed_and_access_code(monkeypatch):
         assert response.status_code == 400
         assert "session" in response.json()["error"].lower()
 
-    monkeypatch.setenv("GAME_ACCESS_CODE", "private-test-code")
     with TestClient(app) as client:
-        assert client.post("/api/reset", json={}).status_code == 401
-        approved = client.post("/api/reset", json={},
-                               headers={"X-Game-Access-Code": "private-test-code"})
-        assert approved.status_code == 200
-        bad_token = client.post("/api/bot", json={"session": "bad"},
-                                headers={"X-Game-Access-Code": "private-test-code"})
+        bad_token = client.post("/api/bot", json={"session": "bad"})
         assert bad_token.status_code == 400
 
 
@@ -183,21 +177,14 @@ def test_bot_uses_deployed_v3_completion_without_network(monkeypatch):
     assert records["endings"] == [("offline-trajectory", "ENV_DONE")]
 
 
-def test_production_requires_secret_and_access_setting(monkeypatch):
+def test_production_requires_session_secret_but_is_public(monkeypatch):
     monkeypatch.setenv("VERCEL", "1")
     monkeypatch.delenv("POOL_SESSION_SECRET", raising=False)
-    monkeypatch.delenv("GAME_ACCESS_CODE", raising=False)
-    monkeypatch.delenv("PUBLIC_GAME", raising=False)
     with TestClient(app) as client:
         assert client.get("/api/health").status_code == 503
         assert client.post("/api/reset", json={}).status_code == 503
 
     monkeypatch.setenv("POOL_SESSION_SECRET", "offline-tests-use-this-long-secret-12345")
-    with TestClient(app) as client:
-        assert client.get("/api/health").status_code == 503
-        assert client.post("/api/reset", json={}).status_code == 503
-
-    monkeypatch.setenv("PUBLIC_GAME", "1")
     with TestClient(app) as client:
         assert client.get("/api/health").status_code == 200
         assert client.post("/api/reset", json={}).status_code == 200

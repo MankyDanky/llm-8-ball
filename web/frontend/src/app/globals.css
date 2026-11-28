@@ -88,9 +88,6 @@ button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visi
 .help-body .help-note{font-size:.75rem;color:#66746a;margin-top:12px}
 .shot-history{border-top:1px solid #dce2d5;margin-top:20px;padding-top:14px}.shot-history summary{cursor:pointer;font-size:.84rem;font-weight:700;color:#25352b}
 .shot-history-content{max-height:230px;overflow:auto;margin-top:9px}.shot-entry{padding:7px 0;border-bottom:1px solid #e0e4dc;font-size:.78rem;line-height:1.4;color:#435247}.shot-entry strong{color:#254b35}.shot-entry.bot strong{color:#355f76}
-.access-dialog{width:min(390px,calc(100vw - 28px));padding:24px;border:1px solid #8d9d87;border-radius:18px;background:#f7f4e8;color:#25352b;box-shadow:0 25px 70px #000a}
-.access-dialog::backdrop{background:#061510c9;backdrop-filter:blur(3px)}
-.access-dialog h2{font-size:1.2rem;margin:0 0 8px}.access-dialog p{font-size:.85rem;line-height:1.4;margin:0 0 16px}.access-dialog label{display:block;font-size:.8rem;font-weight:700;margin-bottom:7px}.access-dialog input{width:100%;border:1px solid #9aab98;border-radius:8px;padding:10px;background:white;color:#25352b}.access-dialog .access-error{min-height:20px;color:#a13020;margin:7px 0;font-size:.78rem}.access-actions{display:flex;align-items:center;justify-content:flex-end;gap:20px}.access-actions .text-button{color:#315941}
 @media(min-width:761px) and (max-width:900px){
   .shell{width:min(100%,960px);grid-template-columns:minmax(320px,1fr) minmax(280px,330px);grid-template-areas:"header header" "table hud" "table panel" "moves .";grid-template-rows:auto auto 1fr auto;column-gap:24px}
   .recent-calls ol{max-height:220px}

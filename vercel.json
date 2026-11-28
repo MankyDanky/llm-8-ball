@@ -8,8 +8,7 @@
     "backend": {
       "root": "web/backend/",
       "framework": "fastapi",
-      "entrypoint": "main:app",
-      "maxDuration": 60
+      "entrypoint": "main:app"
     }
   },
   "rewrites": [
